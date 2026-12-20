@@ -1,0 +1,35 @@
+name: Lighthouse
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm install -g pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile && pnpm build
+      - run: |
+          pnpm start -p 3100 &
+          curl --retry 15 --retry-all-errors --retry-delay 2 -fsS http://localhost:3100/ >/dev/null
+          npx --yes lighthouse@13 http://localhost:3100/ --chrome-flags="--headless" --output=json --output-path=./report.json
+          node - <<'JS'
+          const report = require('./report.json');
+          for (const [key, min] of Object.entries({performance:.95,accessibility:.98,'best-practices':.95,seo:.95})) {
+            const score = report.categories[key].score;
+            console.log(key, score);
+            if (!(score >= min)) process.exitCode = 1;
+          }
+          if (!(report.audits['cumulative-layout-shift'].numericValue <= .05)) process.exitCode = 1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-report
+          path: frontend/report.json

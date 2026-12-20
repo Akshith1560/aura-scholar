@@ -1,6 +1,6 @@
-import { test } from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
-import { allocate } from "./src/plan.ts";
+import { allocate } from "./plan";
 
 test("every study budget preserves whole minutes and the exam split", () => {
   for (let minutes = 24; minutes <= 240; minutes += 8) {

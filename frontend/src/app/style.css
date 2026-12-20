@@ -141,3 +141,40 @@ footer {
   text-align: center;
   margin: 26px auto;
 }
+.catalogue {
+  margin-top: 20px;
+  min-height: 337px;
+}
+summary,
+button {
+  padding: 14px 0;
+  cursor: pointer;
+  border-bottom: 1px solid #8886;
+}
+li {
+  padding: 12px 0;
+  overflow-wrap: anywhere;
+}
+li div {
+  font-size: 15px;
+  margin-top: 4px;
+}
+select,
+input,
+button {
+  min-height: 44px;
+  font-size: 16px;
+}
+p,
+header,
+summary {
+  overflow-wrap: anywhere;
+}
+p svg,
+i {
+  flex-shrink: 0;
+}
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}

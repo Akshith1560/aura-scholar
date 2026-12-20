@@ -38,8 +38,15 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
-      - run: npm ci
-      - run: node --test plan.test.mjs
-      - run: npm run lint
-      - run: npx tsc --noEmit
-      - run: npm run build
+      - run: npm install -g pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+      - run: cmp src/lib/syllabus.json ../backend/app/seeds/syllabus.json
+      - run: pnpm typecheck && pnpm lint && pnpm test:unit
+      - run: pnpm build
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:e2e
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: planner-screenshots
+          path: frontend/test-results

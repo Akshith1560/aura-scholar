@@ -1,4 +1,6 @@
 "use client";
+import { Catalogue, branches } from "./catalogue";
+import { env } from "../lib/env";
 import { allocate, marks } from "../plan";
 import { useState } from "react";
 import {
@@ -14,13 +16,23 @@ import {
 } from "lucide-react";
 
 export default function Home() {
-  const [branch, setBranch] = useState("ECE");
+  const [branch, setBranch] = useState<(typeof branches)[number]>("ECE");
   const [minutes, setMinutes] = useState(120);
   const sections = [
-    { name: branch + " Engineering", marks: marks[0], color: "#aa90ff", Icon: Cpu },
+    {
+      name: branch + " Engineering",
+      marks: marks[0],
+      color: "#aa90ff",
+      Icon: Cpu,
+    },
     { name: "Mathematics", marks: marks[1], color: "#67d5ff", Icon: Sigma },
     { name: "Physics", marks: marks[2], color: "#60eac6", Icon: Atom },
-    { name: "Chemistry", marks: marks[3], color: "#ffae82", Icon: FlaskConical },
+    {
+      name: "Chemistry",
+      marks: marks[3],
+      color: "#ffae82",
+      Icon: FlaskConical,
+    },
   ];
   const times = allocate(minutes);
   const plan = sections.map((s, i) => ({ ...s, time: times[i] }));
@@ -32,17 +44,15 @@ export default function Home() {
     <main>
       <header>
         <Orbit size={32} color="#bbaaff" />
-        Aura Scholar
+        {env.name}
         <select
           aria-label="Diploma branch"
           value={branch}
-          onChange={(e) => setBranch(e.target.value)}
+          onChange={(e) => setBranch(branches[e.target.selectedIndex])}
         >
-          {["ECE", "CSE", "EEE", "Mechanical", "Civil", "Chemical", "EIE"].map(
-            (b) => (
-              <option key={b}>{b}</option>
-            ),
-          )}
+          {branches.map((b) => (
+            <option key={b}>{b}</option>
+          ))}
         </select>
       </header>
       <small>DIPLOMA ENGINEERING</small>
@@ -114,6 +124,7 @@ export default function Home() {
           </a>
         </section>
       </div>
+      <Catalogue key={branch} branch={branch} />
       <footer>
         54 seconds per question on average · +1 for each correct answer · No
         negative marking
