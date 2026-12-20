@@ -27,6 +27,21 @@ for (const width of [320, 390, 1280]) {
       expect(
         await page.evaluate(() => document.documentElement.scrollWidth),
       ).toBe(width);
+      const spareSpace = await page
+        .getByLabel("Diploma branch")
+        .evaluate((select: HTMLSelectElement) => {
+          const context = document.createElement("canvas").getContext("2d")!;
+          const css = getComputedStyle(select);
+          context.font = css.font;
+          const text = select.selectedOptions[0].text;
+          return (
+            select.clientWidth -
+            parseFloat(css.paddingLeft) -
+            parseFloat(css.paddingRight) -
+            context.measureText(text).width
+          );
+        });
+      expect(spareSpace).toBeGreaterThanOrEqual(20);
       const audit = await new AxeBuilder({ page }).analyze();
       expect(
         audit.violations
@@ -40,3 +55,26 @@ for (const width of [320, 390, 1280]) {
     },
   );
 }
+test("theme and glass preferences survive reload and pass Axe", async ({
+  page,
+}) => {
+  await page.goto("/");
+  for (const theme of ["light", "dark", "contrast"]) {
+    for (const glass of ["regular", "clear", "tinted"]) {
+      await page.getByRole("button", { name: "Appearance" }).click();
+      await page.getByLabel("Theme").selectOption(theme);
+      await page.getByLabel("Glass").selectOption(glass);
+      await page.getByRole("button", { name: "Done" }).click();
+      await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
+      const audit = await new AxeBuilder({ page }).analyze();
+      expect(
+        audit.violations
+          .filter((v) => ["critical", "serious"].includes(v.impact ?? ""))
+          .map((v) => v.id),
+      ).toEqual([]);
+    }
+  }
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "contrast");
+  await expect(page.locator("html")).toHaveAttribute("data-glass", "tinted");
+});

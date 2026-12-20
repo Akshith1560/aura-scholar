@@ -1,4 +1,5 @@
 "use client";
+import { Preferences } from "./preferences";
 import { Catalogue, branches } from "./catalogue";
 import { env } from "../lib/env";
 import { allocate, marks } from "../plan";
@@ -22,15 +23,20 @@ export default function Home() {
     {
       name: branch + " Engineering",
       marks: marks[0],
-      color: "#aa90ff",
+      color: "var(--tone-0)",
       Icon: Cpu,
     },
-    { name: "Mathematics", marks: marks[1], color: "#67d5ff", Icon: Sigma },
-    { name: "Physics", marks: marks[2], color: "#60eac6", Icon: Atom },
+    {
+      name: "Mathematics",
+      marks: marks[1],
+      color: "var(--tone-1)",
+      Icon: Sigma,
+    },
+    { name: "Physics", marks: marks[2], color: "var(--tone-2)", Icon: Atom },
     {
       name: "Chemistry",
       marks: marks[3],
-      color: "#ffae82",
+      color: "var(--tone-3)",
       Icon: FlaskConical,
     },
   ];
@@ -43,8 +49,8 @@ export default function Home() {
   return (
     <main>
       <header>
-        <Orbit size={32} color="#bbaaff" />
-        {env.name}
+        <Orbit size={32} color="var(--tone-4)" />
+        <span className="brand">{env.name}</span>
         <select
           aria-label="Diploma branch"
           value={branch}
@@ -54,6 +60,7 @@ export default function Home() {
             <option key={b}>{b}</option>
           ))}
         </select>
+        <Preferences />
       </header>
       <small>DIPLOMA ENGINEERING</small>
       <h1>

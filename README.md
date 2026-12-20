@@ -68,3 +68,9 @@ uv run alembic check
 uv run python -m app.seeds.tg_ecet_seed
 RUN_DB_TESTS=1 uv run python -m pytest
 ```
+
+## Learning engines and appearance
+
+The Python functions under `backend/app/engines` calculate mastery, recall, review dates, priorities, study blocks and score projections. The current browser time slider still uses the section split. Personal histories and adaptive plans are not connected to the browser yet.
+
+Select **Appearance** in the planner header to change theme or header transparency. Preferences stay in the current browser. High contrast and system settings that reduce transparency override the glass effect.
