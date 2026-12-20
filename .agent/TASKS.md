@@ -4,7 +4,7 @@
 - [x] Validate hosted Phase 0 CI
 - [x] Phase 1 schema, seven 2026 syllabus trees and sourced 2025 samples
 - [ ] Expand selected subtopics and replace planning estimates after tagging complete past papers. Check 2027 syllabus when released.
-- [ ] Phase 2 deterministic learning engines
+- [x] Phase 2 deterministic learning engines
 - [ ] Phase 3 auth, storage and ingestion
 - [ ] Phase 4 tutor
 - [ ] Phase 5 simulator and review APIs

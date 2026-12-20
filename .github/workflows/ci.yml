@@ -14,7 +14,7 @@ jobs:
         run: |
           uv sync --locked --python 3.12
           uv run ruff check app tests
-          uv run python -m pytest
+          uv run python -m pytest --cov=app.engines --cov-fail-under=91
       - run: |
           docker compose up --build -d
           curl --fail --retry 12 --retry-all-errors --retry-delay 3 http://localhost:18000/health

@@ -9,6 +9,12 @@ dependencies = [
     "asyncpg<1",
     "alembic<2",
     "pgvector>=0.5.1",
+    "fsrs>=5,<6",
 ]
 [dependency-groups]
-dev = ["pytest","ruff","httpx"]
+dev = [
+    "pytest",
+    "ruff",
+    "httpx",
+    "pytest-cov>=7.1.0",
+]
