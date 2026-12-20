@@ -1,0 +1,771 @@
+{
+  "syllabi": {
+    "Chemical": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Chemical%20Engineering.pdf",
+    "CSE": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Computer%20Science%20Engineering.pdf",
+    "ECE": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Electronics%20and%20Communiaction%20Engineering.pdf",
+    "EEE": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Electrical%20and%20Electronics%20Engineering.pdf",
+    "EIE": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Electronics%20and%20Instrumentation%20Engineering.pdf",
+    "Mechanical": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Mechanical%20Engineering.pdf",
+    "Civil": "https://ecet.tgche.ac.in/UI/Syllabus%20Documents/2026/Civil%20Engineering.pdf"
+  },
+  "papers": {
+    "Chemical": "https://docs.aglasem.com/view/396e7040-38a0-11f0-ae13-0a5e36bc6706",
+    "Civil": "https://docs.aglasem.com/view/398ca6e6-38a0-11f0-9b4b-0a5e36bc6706",
+    "CSE": "https://docs.aglasem.com/view/39f3aada-38a0-11f0-a868-0a5e36bc6706",
+    "EEE": "https://docs.aglasem.com/view/39d19346-38a0-11f0-a4b2-0a5e36bc6706",
+    "ECE": "https://docs.aglasem.com/view/3faea57e-38a0-11f0-a200-0a5e36bc6706",
+    "EIE": "https://docs.aglasem.com/view/443b4d72-38a0-11f0-b6bd-0a5e36bc6706",
+    "Mechanical": "https://docs.aglasem.com/view/466f4526-38a0-11f0-b51e-0a5e36bc6706"
+  },
+  "units": {
+    "Chemical": [
+      {
+        "name": "MATERIAL TECHNOLOGY",
+        "topics": [
+          "Metals",
+          "Alloys"
+        ]
+      },
+      {
+        "name": "MATERIAL AND ENERGY BALANCES",
+        "topics": [
+          "Material balance",
+          "Energy balance"
+        ]
+      },
+      {
+        "name": "ORGANIC CHEMICAL TECHNOLOGY",
+        "topics": [
+          "Organic products",
+          "Manufacturing processes"
+        ]
+      },
+      {
+        "name": "Inorganic Chemical Technology",
+        "topics": [
+          "Acids",
+          "Fertilisers"
+        ]
+      },
+      {
+        "name": "FLUID MECHANICS",
+        "topics": [
+          "Fluid flow",
+          "Pressure drop"
+        ]
+      },
+      {
+        "name": "HEAT TRANSFER",
+        "topics": [
+          "Conduction",
+          "Heat exchangers"
+        ]
+      },
+      {
+        "name": "MECHANICAL UNIT OPERATIONS",
+        "topics": [
+          "Size reduction",
+          "Filtration"
+        ]
+      },
+      {
+        "name": "THERMODYNAMICS AND REACTION ENGINEERING",
+        "topics": [
+          "Thermodynamic laws",
+          "Reaction kinetics"
+        ]
+      },
+      {
+        "name": "MASS TRANSFER OPERATIONS",
+        "topics": [
+          "Distillation",
+          "Absorption"
+        ]
+      },
+      {
+        "name": "INSTRUMENTATION & PROCESS CONTROL",
+        "topics": [
+          "Process variables",
+          "Feedback control"
+        ]
+      }
+    ],
+    "Mathematics": [
+      {
+        "name": "MATRICES AND DETERMINANTS",
+        "topics": [
+          "Matrix inversion",
+          "Determinants",
+          "Partial fractions",
+          "Logarithms"
+        ]
+      },
+      {
+        "name": "TRIGONOMETRY",
+        "topics": [
+          "Identities",
+          "Inverse trigonometry"
+        ]
+      },
+      {
+        "name": "ANALYTICAL GEOMETRY",
+        "topics": [
+          "Straight lines",
+          "Conic sections"
+        ]
+      },
+      {
+        "name": "DIFFERENTIATION AND ITS APPLICATIONS",
+        "topics": [
+          "Derivatives",
+          "Maxima and minima"
+        ]
+      },
+      {
+        "name": "INTEGRATION AND ITS APPLICATIONS",
+        "topics": [
+          "Definite integrals",
+          "Areas"
+        ]
+      },
+      {
+        "name": "DIFFERENTIAL EQUATIONS",
+        "topics": [
+          "First-order equations",
+          "Linear equations"
+        ]
+      },
+      {
+        "name": "LAPLACE TRANSFORMS",
+        "topics": [
+          "Transforms",
+          "Inverse transforms"
+        ]
+      },
+      {
+        "name": "FOURIER SERIES",
+        "topics": [
+          "Fourier coefficients",
+          "Half-range expansions"
+        ]
+      }
+    ],
+    "Physics": [
+      {
+        "name": "UNITS, DIMENSIONS AND MEASUREMENTS",
+        "topics": [
+          "Dimensional analysis",
+          "Measurement errors"
+        ]
+      },
+      {
+        "name": "VECTORS",
+        "topics": [
+          "Vector addition",
+          "Scalar and vector products"
+        ]
+      },
+      {
+        "name": "MECHANICS",
+        "topics": [
+          "Motion",
+          "Friction"
+        ]
+      },
+      {
+        "name": "PROPERTIES OF MATTER",
+        "topics": [
+          "Elasticity",
+          "Viscosity"
+        ]
+      },
+      {
+        "name": "CONSERVATION LAWS AND ENERGY SOURCES",
+        "topics": [
+          "Momentum",
+          "Energy sources"
+        ]
+      },
+      {
+        "name": "HEAT",
+        "topics": [
+          "Thermal expansion",
+          "Heat transfer"
+        ]
+      },
+      {
+        "name": "SIMPLE HARMONIC MOTION",
+        "topics": [
+          "Period",
+          "Oscillations"
+        ]
+      },
+      {
+        "name": "SOUND",
+        "topics": [
+          "Waves",
+          "Resonance"
+        ]
+      },
+      {
+        "name": "MAGNETISM AND ELECTRICITY",
+        "topics": [
+          "Magnetic fields",
+          "Electric current"
+        ]
+      },
+      {
+        "name": "OPTICS",
+        "topics": [
+          "Reflection",
+          "Refraction"
+        ]
+      },
+      {
+        "name": "MODERN PHYSICS",
+        "topics": [
+          "Photoelectric effect",
+          "Atomic structure"
+        ]
+      },
+      {
+        "name": "SEMICONDUCTOR PHYSICS",
+        "topics": [
+          "Doping",
+          "PN junctions"
+        ]
+      }
+    ],
+    "Chemistry": [
+      {
+        "name": "FUNDAMENTALS OF CHEMISTRY",
+        "topics": [
+          "Atomic structure",
+          "Chemical bonding"
+        ]
+      },
+      {
+        "name": "SOLUTIONS AND COLLOIDS",
+        "topics": [
+          "Concentration",
+          "Colloids"
+        ]
+      },
+      {
+        "name": "ACIDS AND BASES",
+        "topics": [
+          "pH",
+          "Buffers"
+        ]
+      },
+      {
+        "name": "ENVIRONMENTAL SCIENCE",
+        "topics": [
+          "Ecosystems",
+          "Biodiversity"
+        ]
+      },
+      {
+        "name": "WATER TECHNOLOGY",
+        "topics": [
+          "Hardness",
+          "Softening"
+        ]
+      },
+      {
+        "name": "ELECTROCHEMISTRY",
+        "topics": [
+          "Electrolysis",
+          "Conductance"
+        ]
+      },
+      {
+        "name": "METALLURGY",
+        "topics": [
+          "Ores",
+          "Extraction"
+        ]
+      },
+      {
+        "name": "CORROSION",
+        "topics": [
+          "Corrosion mechanisms",
+          "Protective coatings"
+        ]
+      },
+      {
+        "name": "POLYMERS",
+        "topics": [
+          "Polymerisation",
+          "Plastics"
+        ]
+      },
+      {
+        "name": "FUELS AND LUBRICANTS",
+        "topics": [
+          "Calorific value",
+          "Lubrication"
+        ]
+      },
+      {
+        "name": "ELECTROCHEMICAL CELL - BATTERIES",
+        "topics": [
+          "Primary cells",
+          "Secondary cells"
+        ]
+      },
+      {
+        "name": "ENVIRONMENTAL STUDIES",
+        "topics": [
+          "Air pollution",
+          "Water pollution"
+        ]
+      }
+    ],
+    "CSE": [
+      {
+        "name": "DIGITAL ELECTRONICS",
+        "topics": [
+          "Number systems",
+          "Logic gates"
+        ]
+      },
+      {
+        "name": "COMPUTER ARCHITECTURE",
+        "topics": [
+          "CPU",
+          "Memory"
+        ]
+      },
+      {
+        "name": "C PROGRAMMING AND DATA STRUCTURES",
+        "topics": [
+          "Arrays",
+          "Stacks",
+          "Queues"
+        ]
+      },
+      {
+        "name": "OBJECT ORIENTED PROGRAMMING THROUGH C++",
+        "topics": [
+          "Classes",
+          "Inheritance"
+        ]
+      },
+      {
+        "name": "RELATIONAL DATABASE MANAGEMENT SYSTEMS",
+        "topics": [
+          "SQL",
+          "Normalisation"
+        ]
+      },
+      {
+        "name": "COMPUTER HARDWARE & NETWORKING",
+        "topics": [
+          "Computer components",
+          "Network protocols"
+        ]
+      },
+      {
+        "name": "OPERATING SYSTEMS",
+        "topics": [
+          "Processes",
+          "Memory management"
+        ]
+      },
+      {
+        "name": "JAVA PROGRAMMING",
+        "topics": [
+          "Classes",
+          "Exceptions"
+        ]
+      },
+      {
+        "name": "PYTHON PROGRAMMING",
+        "topics": [
+          "Data types",
+          "Functions"
+        ]
+      },
+      {
+        "name": "WEB TECHNOLOGIES",
+        "topics": [
+          "HTML",
+          "CSS"
+        ]
+      }
+    ],
+    "ECE": [
+      {
+        "name": "ELECTRONIC DEVICES AND CIRCUITS",
+        "topics": [
+          "Diodes",
+          "Transistors",
+          "Field-effect transistors"
+        ]
+      },
+      {
+        "name": "CIRCUIT THEORY",
+        "topics": [
+          "Network theorems",
+          "AC circuits"
+        ]
+      },
+      {
+        "name": "INDUSTRIAL ELECTRONICS",
+        "topics": [
+          "Thyristors",
+          "Power control"
+        ]
+      },
+      {
+        "name": "COMMUNICATION SYSTEMS",
+        "topics": [
+          "Modulation",
+          "Receivers"
+        ]
+      },
+      {
+        "name": "DIGITAL ELECTRONICS",
+        "topics": [
+          "Logic gates",
+          "Counters"
+        ]
+      },
+      {
+        "name": "MICROCONTROLLERS, PROGRAMMING, INTERFACING & APPLICATIONS",
+        "topics": [
+          "Instruction sets",
+          "Interfacing"
+        ]
+      },
+      {
+        "name": "CONSUMER ELECTRONICS",
+        "topics": [
+          "Television",
+          "Audio systems"
+        ]
+      },
+      {
+        "name": "DATA COMMUNICATIONS AND COMPUTER NETWORKS",
+        "topics": [
+          "Transmission media",
+          "Network topologies"
+        ]
+      }
+    ],
+    "EEE": [
+      {
+        "name": "BASIC ELECTRICAL ENGINEERING",
+        "topics": [
+          "Ohm’s law",
+          "Kirchhoff’s laws",
+          "Superposition"
+        ]
+      },
+      {
+        "name": "ELECTRICAL & ELECTRONIC MEASURING INSTRUMENTS",
+        "topics": [
+          "Meters",
+          "Measurement errors"
+        ]
+      },
+      {
+        "name": "D.C. MACHINES",
+        "topics": [
+          "Generators",
+          "Motors"
+        ]
+      },
+      {
+        "name": "A.C. CIRCUITS",
+        "topics": [
+          "Impedance",
+          "Power factor"
+        ]
+      },
+      {
+        "name": "TRANSFORMERS",
+        "topics": [
+          "Turns ratio",
+          "Losses"
+        ]
+      },
+      {
+        "name": "A.C. MACHINES",
+        "topics": [
+          "Induction motors",
+          "Alternators"
+        ]
+      },
+      {
+        "name": "ELECTRICAL POWER SYSTEMS",
+        "topics": [
+          "Generation",
+          "Transmission"
+        ]
+      },
+      {
+        "name": "PROTECTION OF POWER SYSTEMS",
+        "topics": [
+          "Relays",
+          "Circuit breakers"
+        ]
+      },
+      {
+        "name": "ELECTRICAL ESTIMATION AND UTILISATION",
+        "topics": [
+          "Wiring",
+          "Illumination"
+        ]
+      },
+      {
+        "name": "BASIC ELECTRONICS",
+        "topics": [
+          "Diodes",
+          "Transistors"
+        ]
+      },
+      {
+        "name": "DIGITAL ELECTRONICS",
+        "topics": [
+          "Logic gates",
+          "Flip-flops"
+        ]
+      },
+      {
+        "name": "POWER ELECTRONICS",
+        "topics": [
+          "Rectifiers",
+          "Inverters"
+        ]
+      },
+      {
+        "name": "PLC AND C LANGUAGE",
+        "topics": [
+          "PLC programming",
+          "C fundamentals"
+        ]
+      },
+      {
+        "name": "ELECTRICAL VEHICLES",
+        "topics": [
+          "Batteries",
+          "Electric drives"
+        ]
+      }
+    ],
+    "EIE": [
+      {
+        "name": "Electrical Engineering",
+        "topics": [
+          "Ohm’s law",
+          "Kirchhoff’s laws",
+          "Source transformation"
+        ]
+      },
+      {
+        "name": "Electronics",
+        "topics": [
+          "Passive components",
+          "Semiconductors"
+        ]
+      },
+      {
+        "name": "DIGITAL ELECTRONICS",
+        "topics": [
+          "Logic gates",
+          "Counters"
+        ]
+      },
+      {
+        "name": "PROCESS INSTRUMENTATION",
+        "topics": [
+          "Pressure measurement",
+          "Flow measurement"
+        ]
+      },
+      {
+        "name": "Control Engineering",
+        "topics": [
+          "Feedback",
+          "Transfer functions"
+        ]
+      },
+      {
+        "name": "LINEAR IC APPLICATIONS",
+        "topics": [
+          "Operational amplifiers",
+          "Timers"
+        ]
+      },
+      {
+        "name": "MICROCONTROLLER AND PLC’S",
+        "topics": [
+          "Interfacing",
+          "Programmable controllers"
+        ]
+      },
+      {
+        "name": "ELECTRONIC MEASURING INSTRUMENTS",
+        "topics": [
+          "Oscilloscopes",
+          "Digital meters"
+        ]
+      },
+      {
+        "name": "ANALYTICAL AND BIO-MEDICAL INSTRUMENTATION",
+        "topics": [
+          "Analytical instruments",
+          "Biomedical sensors"
+        ]
+      }
+    ],
+    "Mechanical": [
+      {
+        "name": "BASIC MANUFACTURING TECHNOLOGY",
+        "topics": [
+          "Casting",
+          "Welding",
+          "Riveting"
+        ]
+      },
+      {
+        "name": "ADVANCED MANUFACTURING TECHNOLOGY",
+        "topics": [
+          "Machining",
+          "Machine tools"
+        ]
+      },
+      {
+        "name": "ENGINEERING MATERIALS",
+        "topics": [
+          "Alloys",
+          "Heat treatment"
+        ]
+      },
+      {
+        "name": "CAD/CAM",
+        "topics": [
+          "Computer aided design",
+          "CNC"
+        ]
+      },
+      {
+        "name": "INDUSTRIAL MANAGEMENT",
+        "topics": [
+          "Production planning",
+          "Inventory"
+        ]
+      },
+      {
+        "name": "THERMODYNAMICS",
+        "topics": [
+          "Gas laws",
+          "Thermodynamic processes"
+        ]
+      },
+      {
+        "name": "HEAT POWER ENGINEERING",
+        "topics": [
+          "Engines",
+          "Boilers"
+        ]
+      },
+      {
+        "name": "REFRIGERATION AND AIR CONDITIONING",
+        "topics": [
+          "Refrigeration cycles",
+          "Air conditioning"
+        ]
+      },
+      {
+        "name": "FLUID MECHANICS AND HYDRAULIC MACHINERY",
+        "topics": [
+          "Flow",
+          "Pumps"
+        ]
+      },
+      {
+        "name": "SOLID MECHANICS",
+        "topics": [
+          "Stress and strain",
+          "Bending"
+        ]
+      },
+      {
+        "name": "DESIGN OF MACHINE ELEMENTS",
+        "topics": [
+          "Shafts",
+          "Fasteners"
+        ]
+      }
+    ],
+    "Civil": [
+      {
+        "name": "ENGINEERING MECHANICS",
+        "topics": [
+          "Forces",
+          "Equilibrium",
+          "Centroids"
+        ]
+      },
+      {
+        "name": "STRENGTH OF MATERIALS",
+        "topics": [
+          "Stress and strain",
+          "Beams"
+        ]
+      },
+      {
+        "name": "REINFORCED CONCRETE STRUCTURES",
+        "topics": [
+          "Concrete design",
+          "Reinforcement"
+        ]
+      },
+      {
+        "name": "SURVEYING",
+        "topics": [
+          "Levelling",
+          "Traversing"
+        ]
+      },
+      {
+        "name": "HYDRAULICS",
+        "topics": [
+          "Fluid pressure",
+          "Pipe flow"
+        ]
+      },
+      {
+        "name": "IRRIGATION ENGINEERING",
+        "topics": [
+          "Canals",
+          "Dams"
+        ]
+      },
+      {
+        "name": "TRANSPORTATION ENGINEERING",
+        "topics": [
+          "Highways",
+          "Railways"
+        ]
+      },
+      {
+        "name": "WATER SUPPLY AND SANITARY ENGINEERING",
+        "topics": [
+          "Water treatment",
+          "Sewerage"
+        ]
+      },
+      {
+        "name": "BUILDING MATERIALS AND CONSTRUCTION PRACTICE",
+        "topics": [
+          "Cement",
+          "Masonry"
+        ]
+      }
+    ]
+  }
+}

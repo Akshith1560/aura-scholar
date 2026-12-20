@@ -1,8 +1,9 @@
 # Tasks
 - [x] Phase 0 local scaffolding
 - [x] Publish to the user-created public GitHub repository
-- [ ] Validate hosted workflows
-- [ ] Phase 1 relational schema and sourced TG ECET syllabus, weightages and papers for seven branches
+- [x] Validate hosted Phase 0 CI
+- [x] Phase 1 schema, seven 2026 syllabus trees and sourced 2025 samples
+- [ ] Expand selected subtopics and replace planning estimates after tagging complete past papers. Check 2027 syllabus when released.
 - [ ] Phase 2 deterministic learning engines
 - [ ] Phase 3 auth, storage and ingestion
 - [ ] Phase 4 tutor

@@ -11,7 +11,11 @@ from alembic import context
 # access to the values within the .ini file in use.
 config = context.config
 from app.database import database_url
-config.set_main_option("sqlalchemy.url", database_url(True).render_as_string(hide_password=False).replace("%","%%"))
+
+config.set_main_option(
+    "sqlalchemy.url",
+    database_url(True).render_as_string(hide_password=False).replace("%", "%%"),
+)
 
 # Interpret the config file for Python logging.
 # This line sets up loggers basically.
@@ -22,7 +26,9 @@ if config.config_file_name is not None:
 # for 'autogenerate' support
 # from myapp import mymodel
 # target_metadata = mymodel.Base.metadata
-target_metadata = None
+from app.models import Base
+
+target_metadata = Base.metadata
 
 # other values from the config, defined by the needs of env.py,
 # can be acquired:
