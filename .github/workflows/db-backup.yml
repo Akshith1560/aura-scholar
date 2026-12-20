@@ -1,0 +1,26 @@
+name: Database backup
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  backup:
+    if: vars.ENABLE_BACKUPS == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Encrypt database dump
+        shell: bash
+        env:
+          PGDATABASE: ${{ secrets.DIRECT_DATABASE_URL }}
+          KEY: ${{ secrets.BACKUP_GPG_PASSPHRASE }}
+        run: |
+          set -euo pipefail
+          test -n "$PGDATABASE" && test -n "$KEY" || exit 1
+          docker run --rm -e PGDATABASE postgres:18 pg_dump -Fc --no-owner |
+            gpg --batch --pinentry-mode loopback --passphrase-fd 3 --symmetric --cipher-algo AES256 -o aura.dump.gpg 3<<<"$KEY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: encrypted-database
+          path: aura.dump.gpg
+          retention-days: 14

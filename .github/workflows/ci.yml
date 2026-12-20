@@ -1,0 +1,33 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - working-directory: backend
+        run: |
+          uv sync --locked --python 3.12
+          uv run ruff check app tests
+          uv run python -m pytest
+      - run: |
+          docker compose up --build -d
+          curl --fail --retry 12 --retry-connrefused --retry-delay 3 http://localhost:18000/health
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: node --test plan.test.mjs
+      - run: npm run lint
+      - run: npx tsc --noEmit
+      - run: npm run build
