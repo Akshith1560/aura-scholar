@@ -1,6 +1,7 @@
 # Tasks
 - [x] Phase 0 local scaffolding
-- [ ] Publish private GitHub remote and validate hosted workflows
+- [x] Publish to the user-created public GitHub repository
+- [ ] Validate hosted workflows
 - [ ] Phase 1 relational schema and sourced TG ECET syllabus, weightages and papers for seven branches
 - [ ] Phase 2 deterministic learning engines
 - [ ] Phase 3 auth, storage and ingestion
