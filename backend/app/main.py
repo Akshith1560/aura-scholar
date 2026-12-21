@@ -12,7 +12,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import create_async_engine
 
-from app.api.v1 import auth, ingestion
+from app.api.v1 import auth, ingestion, tutor
 from app.api.v1.exams import router
 from app.database import database_url
 
@@ -34,6 +34,7 @@ app = FastAPI(title="Aura Scholar", lifespan=lifespan)
 app.include_router(router)
 app.include_router(auth.router)
 app.include_router(ingestion.router)
+app.include_router(tutor.router)
 app.state.origins = [
     x.strip() for x in os.getenv("CORS_ORIGINS", "http://localhost:3000").split(",")
 ]
