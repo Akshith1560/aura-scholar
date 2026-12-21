@@ -1,4 +1,6 @@
 # Aura Scholar
+[Start here in Antigravity](ANTIGRAVITY_HANDOFF.md)
+
 
 [Open in GitHub Codespaces](https://codespaces.new/Akshith1560/aura-scholar) · [Deploy with Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAkshith1560%2Faura-scholar%2Ftree%2Fmain%2Ffrontend)
 **Study planning and exam preparation for TG ECET diploma students.**
