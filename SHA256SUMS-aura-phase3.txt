@@ -1,0 +1,2 @@
+18646a83478b8d200e91ffec34d125898b33ee015904412fd3ff57168daa7940  aura-scholar-phase3.bundle
+02b7ca09b2771da8af22d2a0fdbc15f4a1f8fe48aff13032ac03366bfeba1489  aura-scholar-phase3.zip
