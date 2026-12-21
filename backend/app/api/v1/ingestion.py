@@ -35,6 +35,7 @@ def status(job: Job, source: Source) -> dict:
         "source_id": source.id,
         "exam_id": source.exam_id,
         "filename": source.filename,
+        "has_candidates": source.candidates is not None,
         "status": job.status,
         "progress": source.progress_pct,
         "attempts": job.attempts,

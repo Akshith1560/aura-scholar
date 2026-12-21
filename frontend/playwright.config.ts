@@ -1,6 +1,10 @@
 import { defineConfig } from "@playwright/test";
 export default defineConfig({
   testDir: "tests/e2e",
+  testMatch:
+    process.env.TEST_PRIVATE === "1"
+      ? "**/live.spec.ts"
+      : ["**/break-ui.spec.ts", "**/studio.spec.ts"],
   workers: 1,
   timeout: 60000,
   use: {

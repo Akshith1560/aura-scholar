@@ -52,3 +52,9 @@ jobs:
         with:
           name: planner-screenshots
           path: frontend/test-results
+      - name: Verify private studio with simulated API
+        env:
+          NEXT_PUBLIC_DEMO_MODE: "false"
+          NEXT_PUBLIC_API_URL: http://127.0.0.1:3100
+          TEST_PRIVATE: "1"
+        run: pnpm build && pnpm test:e2e

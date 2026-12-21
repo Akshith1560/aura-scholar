@@ -144,6 +144,15 @@ export function Planner({ config }: { config: typeof env }) {
           </a>
         </section>
       </div>
+      <a
+        className="studio-link"
+        href={"/studio?branch=" + encodeURIComponent(branch)}
+      >
+        {config.demo === "true"
+          ? "Practice four past-paper questions"
+          : "Open tutor and private library"}{" "}
+        →
+      </a>
       <Catalogue config={config} key={branch} branch={branch} />
       <footer>
         54 seconds per question on average · +1 for each correct answer · No
