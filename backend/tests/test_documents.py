@@ -154,3 +154,39 @@ def test_otp_once(monkeypatch):
         proof = {**identity, "code": re.search(r"\d{8}", sent[0])[0]}
         assert client.post(auth + "verify", json=proof).status_code == 200
         assert client.post(auth + "verify", json=proof).status_code == 401
+
+
+def test_extraction_checks_source_and_answer(monkeypatch):
+    import asyncio
+    import json
+
+    from app.ai import papers
+
+    item = {
+        "number": 1,
+        "stem": "1 + 1?",
+        "page": 1,
+        "options": ["1", "2"],
+        "year": None,
+        "answer_index": 1,
+        "unit": 0,
+        "bloom": "Apply",
+        "concept": "addition",
+        "difficulty": 1,
+    }
+
+    async def simulated(method, params):
+        return {"candidates": [{"content": {"parts": [{"text": json.dumps([item])}]}}]}
+
+    monkeypatch.setattr(papers, "gemini", simulated)
+
+    def extract():
+        return asyncio.run(papers.extract(["1 + 1? 1 2"], [{"topic": "Arithmetic"}]))
+
+    assert extract()[0]["topic"]["topic"] == "Arithmetic"
+    for key in ("page", "answer_index", "unit"):
+        original = item[key]
+        item[key] = 100
+        with pytest.raises(ValueError):
+            extract()
+        item[key] = original

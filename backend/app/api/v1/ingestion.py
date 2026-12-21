@@ -9,11 +9,14 @@ from sqlalchemy import delete, or_, select
 from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession
 
 from app.ai import ingestion as ingest
-from app.ai import rag
+from app.ai import papers, rag
 from app.api.v1.auth import DB, Account, guard, limit
 from app.models import (
+    Chapter,
     DocumentChunk,
     Exam,
+    Subject,
+    Subtopic,
 )
 from app.models import DocumentSource as Source
 from app.models import IngestionJob as Job
@@ -110,6 +113,17 @@ async def job_status(job_id: UUID, user: Account, db: DB) -> dict:
     return status(*row)
 
 
+@router.get("/jobs/{job_id}/candidates")
+async def candidates(job_id: UUID, user: Account, db: DB) -> dict:
+    row = (await db.execute(owned(user.id).where(Job.id == job_id))).one_or_none()
+    if not row:
+        raise HTTPException(404, "Unknown job")
+    job, source = row
+    if job.status != "ready" or source.candidates is None:
+        raise HTTPException(409, "No extraction available")
+    return {"verified": False, "items": source.candidates}
+
+
 @router.post("/jobs/{job_id}/retry", status_code=202)
 async def retry(job_id: UUID, user: Account, db: DB) -> dict:
     row = (
@@ -165,6 +179,20 @@ async def process_one(engine: AsyncEngine) -> bool:
         job.locked_at = now
         job.attempts += 1
         source.progress_pct = 10
+        units = []
+        if source.doc_type == "pyq" and ingest.enabled():
+            tree = (
+                select(Subject.name, Chapter.name, Subtopic.name)
+                .join(Chapter, Chapter.subject_id == Subject.id)
+                .join(Subtopic, Subtopic.chapter_id == Chapter.id)
+                .where(Subject.exam_id == source.exam_id)
+                .order_by(Subject.display_order, Chapter.display_order, Subtopic.name)
+            )
+            units = [
+                {"subject": s, "chapter": c, "topic": t}
+                for s, c, t in await db.execute(tree)
+            ]
+    extracted = None
     error = None
     chunks = []
     try:
@@ -174,6 +202,8 @@ async def process_one(engine: AsyncEngine) -> bool:
             if not all(pages) and mime != "text/plain" and ingest.enabled():
                 pages = await ingest.transcribe(data, mime, len(pages))
             parts = ingest.split(pages)
+            if source.doc_type == "pyq" and ingest.enabled():
+                extracted = await papers.extract(pages, units)
             vectors = await ingest.embed([s for _, s in parts])
             chunks = [
                 DocumentChunk(
@@ -203,6 +233,7 @@ async def process_one(engine: AsyncEngine) -> bool:
                 delete(DocumentChunk).where(DocumentChunk.source_id == source.id)
             )
             db.add_all(chunks)
+            source.candidates = extracted
         job.locked_at = None
         job.status = source.status = "failed" if error else "ready"
         job.error_message = source.error_message = error

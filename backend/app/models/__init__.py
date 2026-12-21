@@ -114,6 +114,7 @@ class Subtopic(Base):
 
 
 class DocumentSource(Base):
+    candidates: Mapped[list | None] = mapped_column(JSONB)
     __tablename__ = "document_sources"
     user_id: Mapped[uuid.UUID] = mapped_column(sa.ForeignKey("users.id"), index=True)
     exam_id: Mapped[uuid.UUID] = mapped_column(sa.ForeignKey("exams.id"), index=True)
