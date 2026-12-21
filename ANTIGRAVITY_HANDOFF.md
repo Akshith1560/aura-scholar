@@ -35,3 +35,57 @@ Open http://localhost:3000. Demo mode requires no API or keys. Use a second term
 - Keep frontend/src/lib/syllabus.json identical to backend/app/seeds/syllabus.json. The 2027 preparation catalogue uses 2026 syllabus sources and ten distinct adapted 2025 examples. Unit weights are even planning estimates. No measured five-year trends.
 - frontend/src/app/planner.tsx controls branch choice, section minutes and downloads. frontend/src/app/catalogue.tsx switches between bundled data and the live API. Personalization engines are Python-only. Keep deterministic scoring in Python.
 - The repository is public. Reading requires no invitation. Antigravity needs its own GitHub authorization to push. No external editor has been granted access to an account or secrets.
+
+## 2026-12-21 · Phase 3 handoff
+
+| Commit | What changed | Where to continue |
+|---|---|---|
+| b1d3cee | Published this guide, the frontend brief and the two dependency lockfiles. | Always install from the lockfiles. GitHub provides the project source and registries provide platform-specific binaries. |
+| dc4ae4a | Added Argon2 passwords, session-bound JWTs, single-use refresh tokens, email codes, object storage and the queue worker. | backend/app/api/v1/auth.py, ingestion.py, backend/app/storage.py and backend/app/ai |
+| d723a4d | Added the opt-in 3D breakdown, rotation controls and browser tests. Isolated the container and test workers to prevent two processes with different storage from claiming the same upload. | frontend/src/components/spatial and tests/e2e/break-ui.spec.ts |
+| b049026 | Added schema-validated private question suggestions with document page numbers and optional topic links. | backend/app/ai/papers.py and Alembic revision 004 |
+
+The follow-up includes provider contract tests, Compose settings and credential-safe validation errors. Use `git log -1 -- ANTIGRAVITY_HANDOFF.md` to identify the last documentation update.
+
+### Start the API
+
+From the repository root, use a disposable development secret. Keep a stable, randomly generated secret of at least 32 characters in the deployment secret manager. Never put keys in NEXT_PUBLIC variables.
+
+```sh
+export JWT_SECRET="$(python3 -c 'import secrets; print(secrets.token_urlsafe(48))')"
+docker compose up --build -d
+curl --retry 15 --retry-all-errors --retry-delay 3 -fsS http://localhost:18000/health
+```
+
+The container applies Alembic through 004, seeds the public catalogue and starts the worker. Open http://localhost:18000/docs for the API contract. The public catalogue works without a JWT secret. Private routes return 503 when it is missing. Use HTTPS with same-site frontend and API origins for secure cookies and set CORS_ORIGINS to the exact frontend origin. Separate vercel.app and onrender.com origins are cross-site. Put a reverse proxy in front or use sibling custom domains before wiring browser credentials.
+
+1. Register with name, email and a 12–256 character password at POST /api/v1/auth/register. Login creates a 15-minute access JWT and a 14-day HttpOnly refresh cookie. POST /refresh consumes the previous credential. POST /logout revokes the active session. The optional /magic-link endpoint emails a code for existing accounts. POST /verify consumes it within ten minutes. Set RESEND_API_KEY and EMAIL_FROM to enable delivery.
+2. Find an exam UUID with GET /api/v1/exams. Send multipart file, exam_id and doc_type to POST /api/v1/ingestion/upload. Use notes, textbook, syllabus or pyq. Maximum 8 MiB, 40 unlocked PDF pages, 300,000 characters. Start with a UTF-8 text file. Poll GET /api/v1/ingestion/jobs/{job_id} every few seconds. Retry failed jobs with POST /api/v1/ingestion/jobs/{job_id}/retry.
+3. Search GET /api/v1/ingestion/search with exam_id and q. Results include the source UUID and page. PostgreSQL English full-text search runs locally. With AI enabled the API also uses 768-dimensional cosine similarity and reciprocal rank fusion. Use GET /api/v1/ingestion/jobs/{job_id}/candidates to read unverified private PYQ suggestions.
+4. Local Compose persists originals in the uploads volume. Hosted storage requires STORAGE_BACKEND=r2 or s3 plus R2_BUCKET, R2_ENDPOINT and storage credentials as appropriate. Configure AWS_REGION for S3. All workers must share the same store. A container's temporary directory is not durable on Render.
+5. ENABLE_DOCUMENT_AI defaults to false. Only enable with GEMINI_API_KEY and consent to send uploads, extracted text and search terms to Gemini. Scans and photos require this for transcription. Validate output against the original paper. The public catalogue and historical metrics exclude model suggestions.
+
+### Verify on a clean checkout
+
+```sh
+(cd frontend && pnpm typecheck && pnpm lint && pnpm test:unit && pnpm build && pnpm test:e2e)
+(cd backend && uv run ruff check app tests && uv run python -m pytest --cov=app.engines --cov-fail-under=91)
+docker compose -f docker-compose.yml -f docker-compose.test.yml up --build -d
+curl --retry 15 --retry-all-errors --retry-delay 3 -fsS http://localhost:18000/health
+docker compose stop api
+(cd backend && export DATABASE_URL=postgresql://postgres:aura@127.0.0.1:15432/postgres && uv run alembic check && RUN_DB_TESTS=1 uv run python -m pytest tests/test_database.py tests/test_documents.py)
+docker compose start api
+```
+
+Use a disposable PostgreSQL database for the integration suite. It creates test accounts. The worker in the test process reads a temporary store. Keep the container worker stopped during this suite.
+
+- [CI at d723a4d](https://github.com/Akshith1560/aura-scholar/actions/runs/50772106026) passed 11 Playwright tests and the hosted PostgreSQL suite. A local duplicate run hit a 60-second timeout at 1280px. Check the hosted artifacts and rerun on the target device. Browser tests allow the flat fallback when WebGL2 is unavailable.
+- [Lighthouse at d723a4d](https://github.com/Akshith1560/aura-scholar/actions/runs/50772105832) recorded performance 99, accessibility 100, best practices 96, SEO 100 and CLS 0. This measured the default page, not sustained 3D frame rate.
+- [Latest workflows](https://github.com/Akshith1560/aura-scholar/actions) cover the current revision. Live Resend, object storage and Gemini have not been exercised with real credentials. Provider tests simulate responses.
+
+### Next work for Antigravity
+
+1. Build sign-in, upload, job status, search and private review screens. The current browser planner exposes public data and the optional 3D chart. Private features are API-only. For authenticated fetches use credentials include and a single refresh request when simultaneous calls expire.
+2. Before accepting public uploads, add a proxy body-size limit, sandboxed parsing, malware screening, retention/deletion controls and shared rate limits. Current throttling is per process. Review cross-site deployment, provider consent and costs. Test real PDFs with mixed image and text pages. Do not promote extracted candidates without review.
+3. Connect persisted mastery and FSRS state to the authenticated planner. Implement Phase 4 tutor streaming and cited retrieval, then the simulator and review screens. Frontend Phase 4 starts motion primitives. Refer to the briefs for their distinct phase numbers.
+4. Keep this file dated. Record actual command results, migration changes and any configuration changes before handing off again.

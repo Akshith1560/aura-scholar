@@ -4,8 +4,10 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
 from asyncpg import PostgresError
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import create_async_engine
@@ -58,3 +60,14 @@ async def health() -> dict[str, str]:
     if not version:
         raise HTTPException(503, "pgvector unavailable")
     return {"status": "ok", "pgvector": version}
+
+
+@app.exception_handler(RequestValidationError)
+async def invalid_input(request: Request, exc: RequestValidationError) -> JSONResponse:
+    # Do not echo passwords, codes or document bytes in validation responses.
+    return JSONResponse(
+        status_code=422,
+        content={
+            "detail": [{"loc": e["loc"], "type": e["type"]} for e in exc.errors()]
+        },
+    )

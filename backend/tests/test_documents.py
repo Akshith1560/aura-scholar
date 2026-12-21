@@ -190,3 +190,57 @@ def test_extraction_checks_source_and_answer(monkeypatch):
         with pytest.raises(ValueError):
             extract()
         item[key] = original
+
+
+def test_provider_contracts(monkeypatch):
+    import asyncio
+    from unittest.mock import MagicMock
+
+    import boto3
+
+    from app.ai import ingestion
+
+    store = MagicMock()
+    monkeypatch.setenv("STORAGE_BACKEND", "r2")
+    monkeypatch.setenv("R2_BUCKET", "test-bucket")
+    monkeypatch.setattr(boto3, "client", lambda *a, **kw: store)
+    key = str(uuid4())
+    transfer(key, b"file")
+    store.put_object.assert_called_once_with(
+        Bucket="test-bucket", Key=key, Body=b"file"
+    )
+    store.get_object.return_value = {"Body": BytesIO(b"file")}
+    assert transfer(key) == b"file"
+    monkeypatch.setenv("ENABLE_DOCUMENT_AI", "true")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-only")
+
+    async def simulated(method, params):
+        if "requests" in params:
+            return {"embeddings": [{"values": [0.5] * 768} for _ in params["requests"]]}
+        return {"candidates": [{"content": {"parts": [{"text": '["page one"]'}]}}]}
+
+    monkeypatch.setattr(ingestion, "gemini", simulated)
+    assert len(asyncio.run(ingestion.embed(["page"] * 33))) == 33
+    assert asyncio.run(ingestion.transcribe(b"image", "image/png", 1)) == ["page one"]
+    with pytest.raises(ValueError):
+        asyncio.run(ingestion.transcribe(b"image", "image/png", 2))
+
+
+def test_pdf_extract():
+    from pypdf import PdfWriter
+
+    pdf = PdfWriter()
+    pdf.add_blank_page(width=100, height=100)
+    data = BytesIO()
+    pdf.write(data)
+    assert parse(data.getvalue()) == ("application/pdf", [""])
+
+
+def test_validation_does_not_echo_credentials(monkeypatch):
+    monkeypatch.setattr(app.state, "engine", None, raising=False)
+    monkeypatch.setenv("JWT_SECRET", str(uuid4()))
+    response = TestClient(app).post(
+        "/api/v1/auth/login", json={"email": "user@example.org", "password": "shortpw"}
+    )
+    assert response.status_code == 422
+    assert "shortpw" not in response.text

@@ -67,8 +67,10 @@ cd backend
 export DATABASE_URL=postgresql://postgres:aura@127.0.0.1:15432/postgres
 # Wait for the API health check to succeed before running these commands.
 uv run alembic check
+docker compose stop api
 uv run python -m app.seeds.tg_ecet_seed
 RUN_DB_TESTS=1 uv run python -m pytest
+docker compose start api
 ```
 
 ## Learning engines and appearance
@@ -76,3 +78,5 @@ RUN_DB_TESTS=1 uv run python -m pytest
 The Python functions under `backend/app/engines` calculate mastery, recall, review dates, priorities, study blocks and score projections. The current browser time slider still uses the section split. Personal histories and adaptive plans are not connected to the browser yet.
 
 Select **Appearance** in the planner header to change theme or header transparency. Preferences stay in the current browser. High contrast and system settings that reduce transparency override the glass effect.
+
+Select **Explore in 3D** in Exam breakdown to load the interactive ring. The flat version remains available without WebGL2 or with reduced motion. See the [Phase 3 handoff](ANTIGRAVITY_HANDOFF.md) for private API setup, key handling, service boundaries, tests and the continuation plan.

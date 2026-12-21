@@ -7,3 +7,5 @@
 
 - Defaults are EWMA alpha 0.3, a 25% prerequisite boost below 60% mastery, and 60% of normal capacity on low-energy days. FSRS-5 uses upstream defaults with fuzzing disabled.
 - Wilson bounds use modeled readiness and the exam question count as an illustrative independent-trials assumption. They are not calibrated from learner outcomes.
+- Use a short JWT access cookie bound to a revocable database session. Refresh and email proofs use single-use database rows. Cookies require HTTPS and same-site deployment.
+- Default to local full-text indexing. Gemini document transfer requires explicit server configuration. The system never counts model-proposed questions toward exam statistics.

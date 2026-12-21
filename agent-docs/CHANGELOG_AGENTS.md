@@ -15,3 +15,6 @@ Separated the planner from its server entry point and moved live validation into
 
 ## Phase 2
 Added the shared SVG definitions, adaptive glass surface and grouped controls. Tests cover contrast, viewport and motion changes as well as a simulated desktop lens. The capability check is a heuristic and does not benchmark GPU throughput.
+
+## Phase 3 · 2026-12-21
+Interactive branch distribution ring in src/components/spatial. The flat chart remains the default. Opting in dynamically loads the Three.js bundle. Test reduced motion and context loss in addition to the desktop chart. See the handoff for live-device checks.

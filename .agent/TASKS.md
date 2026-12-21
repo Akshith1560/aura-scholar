@@ -5,7 +5,8 @@
 - [x] Phase 1 schema, seven 2026 syllabus trees and sourced 2025 samples
 - [ ] Expand selected subtopics and replace planning estimates after tagging complete past papers. Check 2027 syllabus when released.
 - [x] Phase 2 deterministic learning engines
-- [ ] Phase 3 auth, storage and ingestion
+- [x] Phase 3 API implementation for auth, storage and ingestion
+- [ ] Verify external providers on staging and add account and document screens
 - [ ] Phase 4 tutor
 - [ ] Phase 5 simulator and review APIs
 - [ ] Phase 6 dashboard and offline PWA

@@ -8,3 +8,6 @@ Added 19 tables including a persistent ingestion queue, full-text and vector ind
 
 ## Phase 2
 Added pure mastery, FSRS-5, priority, time planning and projection functions. CI requires at least 91% engine coverage.
+
+## Phase 3 · 2026-12-21
+Added Argon2 accounts, access cookies, rotating server sessions, email OTPs, private object storage, queue workers, text and multimodal parsing, owner-scoped lexical and vector retrieval and private question suggestions. Migrations 003 and 004 are required. See ANTIGRAVITY_HANDOFF.md for environment, limitations and verification.
