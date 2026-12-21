@@ -39,7 +39,7 @@ test("private studio signs in, streams a reply and signs out", async ({
   await page.getByLabel(/Password ·/).fill("testing-credentials");
   await page.getByRole("button", { name: "Sign in", exact: true }).click();
   await page.getByRole("button", { name: "Send question" }).click();
-  await expect(page.getByRole("alert")).toContainText("Enter a question");
+  await expect(page.locator("form").getByRole("alert")).toContainText("Enter a question");
   await page.getByLabel("Question", { exact: true }).fill("Explain resistance");
   await page.getByLabel("Include matching private notes").check();
   await page.getByRole("button", { name: "Send question" }).click();
