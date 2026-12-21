@@ -11,3 +11,6 @@ Added pure mastery, FSRS-5, priority, time planning and projection functions. CI
 
 ## Phase 3 · 2026-12-21
 Added Argon2 accounts, access cookies, rotating server sessions, email OTPs, private object storage, queue workers, text and multimodal parsing, owner-scoped lexical and vector retrieval and private question suggestions. Migrations 003 and 004 are required. See ANTIGRAVITY_HANDOFF.md for environment, limitations and verification.
+
+## 2026-12-21 · Study studio
+Added the streaming tutor API in 259d8d8 and the demo and private studio in f65d530. Fixed Playwright interception in f449280. Added blank question feedback, request status and a voice privacy notice. See ANTIGRAVITY_HANDOFF.md for verification and remaining work.

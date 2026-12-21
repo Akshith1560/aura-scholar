@@ -9,3 +9,6 @@
 - Wilson bounds use modeled readiness and the exam question count as an illustrative independent-trials assumption. They are not calibrated from learner outcomes.
 - Use a short JWT access cookie bound to a revocable database session. Refresh and email proofs use single-use database rows. Cookies require HTTPS and same-site deployment.
 - Default to local full-text indexing. Gemini document transfer requires explicit server configuration. The system never counts model-proposed questions toward exam statistics.
+
+## 2026-12-21 · Tutor privacy
+Keep retrieval opt-in per question. History may contain earlier excerpts. Use a new thread for a fresh context. Require explicit auto provider selection for fallback to a second service.

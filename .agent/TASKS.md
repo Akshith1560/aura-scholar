@@ -6,8 +6,10 @@
 - [ ] Expand selected subtopics and replace planning estimates after tagging complete past papers. Check 2027 syllabus when released.
 - [x] Phase 2 deterministic learning engines
 - [x] Phase 3 API implementation for auth, storage and ingestion
-- [ ] Verify external providers on staging and add account and document screens
-- [ ] Phase 4 tutor
+- [ ] Verify external providers on staging
+- [x] Account, document and practice screens
+- [x] Phase 4 streaming tutor and optional cited search
+- [ ] Add math rendering and integrate persisted mastery and review state
 - [ ] Phase 5 simulator and review APIs
 - [ ] Phase 6 dashboard and offline PWA
 - [ ] Phase 7 end-to-end verification and deployment review

@@ -18,6 +18,15 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-21 · Phase 4
+
+Open /studio?branch=CSE for a four-question drill with feedback and retry. The private studio replaces the drill when built with NEXT_PUBLIC_DEMO_MODE=false and NEXT_PUBLIC_API_URL pointing to the API origin. Use the account and worker setup below. Use same-site HTTPS origins for cookie sessions in staging. This phase reuses existing database tables.
+
+- 259d8d8 added owner-scoped tutor threads, six modes, image questions and optional cited retrieval. FastAPI selects learning tools and streams server-sent events. Only completed exchanges enter history.
+- f65d530 connected sign-in, verification, upload jobs, search, extracted suggestions, conversation history, dictation and playback. f449280 fixed the Playwright request mock. The subsequent handoff adds blank-input validation and waiting feedback.
+- Set GEMINI_API_KEY on the backend for the default tutor, or LLM_PROVIDER=openai with OPENAI_API_KEY. LLM_PROVIDER=auto allows fallback across both services. Restart the API after configuration. Requests can cost money. Selected images, questions and recent messages leave the server. Including notes sends matching excerpts even with document indexing AI disabled. Start a new thread to exclude previous context. Browser dictation may use an external speech service.
+- [CI](https://github.com/Akshith1560/aura-scholar/actions/runs/50868768796) and [Lighthouse](https://github.com/Akshith1560/aura-scholar/actions/runs/50868768850) passed at f449280. CI checks PostgreSQL isolation, interrupted responses, mobile practice and a simulated private session. Reproduce the two frontend builds with the web job in .github/workflows/ci.yml. Live providers and deployment remain unverified.
+
 ## History by commit date
 
 | Date | Commits | What changed and how |
@@ -73,7 +82,7 @@ The container applies Alembic through 004, seeds the public catalogue and starts
 docker compose -f docker-compose.yml -f docker-compose.test.yml up --build -d
 curl --retry 15 --retry-all-errors --retry-delay 3 -fsS http://localhost:18000/health
 docker compose stop api
-(cd backend && export DATABASE_URL=postgresql://postgres:aura@127.0.0.1:15432/postgres && uv run alembic check && RUN_DB_TESTS=1 uv run python -m pytest tests/test_database.py tests/test_documents.py)
+(cd backend && export DATABASE_URL=postgresql://postgres:aura@127.0.0.1:15432/postgres && uv run alembic check && RUN_DB_TESTS=1 uv run python -m pytest tests/test_database.py tests/test_documents.py tests/test_tutor.py)
 docker compose start api
 ```
 
@@ -85,7 +94,7 @@ Use a disposable PostgreSQL database for the integration suite. It creates test 
 
 ### Next work for Antigravity
 
-1. Build sign-in, upload, job status, search and private review screens. The current browser planner exposes public data and the optional 3D chart. Private features are API-only. For authenticated fetches use credentials include and a single refresh request when simultaneous calls expire.
+1. Implement the Phase 5 simulator and review API. Start with timed attempts, owner isolation, server grading and repeat submission tests. Keep the four-question demo separate.
 2. Before accepting public uploads, add a proxy body-size limit, sandboxed parsing, malware screening, retention/deletion controls and shared rate limits. Current throttling is per process. Review cross-site deployment, provider consent and costs. Test real PDFs with mixed image and text pages. Do not promote extracted candidates without review.
-3. Connect persisted mastery and FSRS state to the authenticated planner. Implement Phase 4 tutor streaming and cited retrieval, then the simulator and review screens. Frontend Phase 4 starts motion primitives. Refer to the briefs for their distinct phase numbers.
+3. Connect persisted mastery and FSRS state to the authenticated planner. Add safe math rendering and verify live citations with synthetic documents. Frontend Phase 4 starts motion primitives. Refer to the briefs for their distinct phase numbers.
 4. Keep this file dated. Record actual command results, migration changes and any configuration changes before handing off again.

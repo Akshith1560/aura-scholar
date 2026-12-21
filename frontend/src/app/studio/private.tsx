@@ -201,16 +201,15 @@ export function PrivateStudio({
 }
 
 function Library({ request, exam }: { request: Api; exam: string }) {
-  const [items, setItems] =
-    useState<
-      {
-        page: number;
-        number: number;
-        stem: string;
-        options: string[];
-        concept: string;
-      }[]
-    >();
+  const [items, setItems] = useState<
+    {
+      page: number;
+      number: number;
+      stem: string;
+      options: string[];
+      concept: string;
+    }[]
+  >();
   const [jobs, set] = useState<Job[]>([]);
   const [results, found] =
     useState<{ page: number; source_id: string; text: string }[]>();
@@ -367,6 +366,7 @@ function Tutor({ request, exam }: { request: Api; exam: string }) {
   const [partial, show] = useState<Message>();
   const [text, write] = useState("");
   const { busy, error, run } = useAction();
+  const [sending, setSending] = useState(false);
   const abort = useRef<AbortController | null>(null);
   const [voiceError, voiceFail] = useState("");
   const stopVoice = useRef<() => void>(() => {});
@@ -413,45 +413,55 @@ function Tutor({ request, exam }: { request: Api; exam: string }) {
     const file = data.get("file");
     const image = file instanceof File && file.size > 0;
     const question = text.trim();
-    if (!image && !question) return;
+    if (!image && !question) {
+      run(async () => {
+        throw new Error(
+          "Enter a question or attach a problem image in Solve mode.",
+        );
+      });
+      return;
+    }
+    setSending(true);
     run(async () => {
       const controller = new AbortController();
       abort.current = controller;
-      let current = id;
-      if (!current) {
-        const t: Thread = await (
-          await request(
-            "/tutor/threads",
-            {
-              exam_id: exam,
-              title: question.slice(0, 70) || "Image question",
-              mode,
-            },
-            controller.signal,
-          )
-        ).json();
-        current = t.id;
-        select(t.id);
-        setThreads((prev) => [t, ...prev]);
-      }
-      const prompt = question || "Explain this problem";
-      const upload = new FormData();
-      upload.set("thread_id", current);
-      upload.set("text", prompt);
-      if (image) upload.set("file", file);
-      const response = await request(
-        image ? "/tutor/solve-image" : "/tutor/threads/" + current + "/stream",
-        image
-          ? upload
-          : {
-              text: prompt,
-              mode,
-              depth: data.get("depth"),
-              use_documents: data.has("docs"),
-            },
-        controller.signal,
-      );
       try {
+        let current = id;
+        if (!current) {
+          const t: Thread = await (
+            await request(
+              "/tutor/threads",
+              {
+                exam_id: exam,
+                title: question.slice(0, 70) || "Image question",
+                mode,
+              },
+              controller.signal,
+            )
+          ).json();
+          current = t.id;
+          select(t.id);
+          setThreads((prev) => [t, ...prev]);
+        }
+        const prompt = question || "Explain this problem";
+        const upload = new FormData();
+        upload.set("thread_id", current);
+        upload.set("text", prompt);
+        if (image) upload.set("file", file);
+        const response = await request(
+          image
+            ? "/tutor/solve-image"
+            : "/tutor/threads/" + current + "/stream",
+          image
+            ? upload
+            : {
+                text: prompt,
+                mode,
+                depth: data.get("depth"),
+                use_documents: data.has("docs"),
+              },
+          controller.signal,
+        );
         const answer = await readReply(response.body!, show);
         setHistory((prev) => [
           ...prev,
@@ -469,6 +479,8 @@ function Tutor({ request, exam }: { request: Api; exam: string }) {
             new SpeechSynthesisUtterance(answer.content),
           );
       } finally {
+        abort.current = null;
+        setSending(false);
         show(undefined);
       }
     });
@@ -573,6 +585,9 @@ function Tutor({ request, exam }: { request: Api; exam: string }) {
           )}
           {mode === "voice" && (
             <>
+              <p>
+                Your browser may send audio to its speech service for dictation.
+              </p>
               <button type="button" onClick={dictate}>
                 Dictate
               </button>
@@ -596,7 +611,8 @@ function Tutor({ request, exam }: { request: Api; exam: string }) {
           </p>
           <button className="primary">Send question</button>
         </fieldset>
-        {busy && (
+        {sending && !partial && <p role="status">Waiting for the tutor…</p>}
+        {sending && (
           <button type="button" onClick={() => abort.current?.abort()}>
             Cancel
           </button>

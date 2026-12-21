@@ -40,7 +40,7 @@ Visit http://localhost:3000. Demo mode defaults to the bundled syllabus. Set NEX
 4. Import frontend/ as a Next.js project in Vercel. Set NEXT_PUBLIC_API_URL to the Render origin and NEXT_PUBLIC_APP_NAME to Aura Scholar. Set NEXT_PUBLIC_DEMO_MODE=false for live data. Update Render CORS_ORIGINS with the deployed HTTPS origin. The planner currently needs no API requests.
 5. For nightly backups, add Actions secrets DIRECT_DATABASE_URL and BACKUP_GPG_PASSPHRASE. Keep a separate secure copy of the passphrase. Set the Actions variable ENABLE_BACKUPS to true. Run Database backup manually and verify the downloaded artifact with `gpg -d aura.dump.gpg | pg_restore --list`. Artifacts expire in 14 days.
 
-Remaining environment variables are reserved for later phases. Never put private keys in the frontend.
+See ANTIGRAVITY_HANDOFF.md for tutor provider settings. Never put private keys in the frontend.
 
 ### Managed build networks
 
@@ -79,4 +79,8 @@ The Python functions under `backend/app/engines` calculate mastery, recall, revi
 
 Select **Appearance** in the planner header to change theme or header transparency. Preferences stay in the current browser. High contrast and system settings that reduce transparency override the glass effect.
 
-Select **Explore in 3D** in Exam breakdown to load the interactive ring. The flat version remains available without WebGL2 or with reduced motion. See the [Phase 3 handoff](ANTIGRAVITY_HANDOFF.md) for private API setup, key handling, service boundaries, tests and the continuation plan.
+Select **Explore in 3D** in Exam breakdown to load the interactive ring. The flat version remains available without WebGL2 or with reduced motion. See the [Phase 4 handoff](ANTIGRAVITY_HANDOFF.md) for private API setup, key handling, service boundaries, tests and the continuation plan.
+
+## Study studio
+
+Open /studio?branch=CSE to try four adapted past-paper questions with explanations and a score. Demo mode works without credentials. Live mode opens the private workspace for accounts, uploads, search and six tutor modes. Review the [setup and privacy notes](ANTIGRAVITY_HANDOFF.md) before using real data.

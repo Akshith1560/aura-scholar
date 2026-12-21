@@ -9,3 +9,6 @@ Callers provide ordered attempts, explicit timestamps and chapter metrics to app
 
 ## Private API
 The FastAPI lifespan starts a PostgreSQL queue consumer. Uploads use generated keys. Workers claim rows with SKIP LOCKED, release transactions before processing, and guard completion by attempt number. A 10-minute lease recovers abandoned work. Every process serving a database must use the same object store. Document chunks reference a private source. Question candidates are unverified JSON on the same source. Public exam queries must never include these.
+
+## Study studio
+The demo reads practice.json locally. Live clients use studio.ts for cookie refresh and SSE decoding. FastAPI authorizes threads, routes learning tools and optionally retrieves private excerpts. It saves complete exchanges after successful generation with a concurrency check.

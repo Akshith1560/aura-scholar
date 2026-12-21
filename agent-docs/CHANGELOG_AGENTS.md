@@ -18,3 +18,6 @@ Added the shared SVG definitions, adaptive glass surface and grouped controls. T
 
 ## Phase 3 · 2026-12-21
 Interactive branch distribution ring in src/components/spatial. The flat chart remains the default. Opting in dynamically loads the Three.js bundle. Test reduced motion and context loss in addition to the desktop chart. See the handoff for live-device checks.
+
+## 2026-12-21 · Study studio
+Added the streaming tutor API in 259d8d8 and the demo and private studio in f65d530. Fixed Playwright interception in f449280. Added blank question feedback, request status and a voice privacy notice. See ANTIGRAVITY_HANDOFF.md for verification and remaining work.
