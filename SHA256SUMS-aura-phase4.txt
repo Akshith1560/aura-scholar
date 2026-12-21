@@ -1,0 +1,2 @@
+71b46bfb67bcd63d4aebd4e06433e5b2f465d3341834be31c525472aa30d5d0a  aura-scholar-phase4.bundle
+239137d837ca001dcf407f1373de6956d4aa8360cf89b3c3fe2373f1a8eb04b7  aura-scholar-phase4.zip
