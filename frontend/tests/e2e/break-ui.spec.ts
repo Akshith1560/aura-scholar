@@ -78,3 +78,14 @@ test("theme and glass preferences survive reload and pass Axe", async ({
   await expect(page.locator("html")).toHaveAttribute("data-theme", "contrast");
   await expect(page.locator("html")).toHaveAttribute("data-glass", "tinted");
 });
+
+test.describe("initial HTML", () => {
+  test.use({ javaScriptEnabled: false });
+  test("demo syllabus is readable before hydration", async ({ page }) => {
+    await page.goto("/");
+    await page.getByText("ECE Engineering · 8 units").click();
+    await expect(
+      page.getByText("ELECTRONIC DEVICES AND CIRCUITS", { exact: false }),
+    ).toBeVisible();
+  });
+});

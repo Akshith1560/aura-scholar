@@ -1,13 +1,18 @@
-import { z } from "zod";
+import { z } from "zod/mini";
 export const config = z
   .object({
-    demo: z.enum(["true", "false"]).default("true"),
-    api: z.url({ protocol: /^https?$/ }).optional(),
-    name: z.string().trim().min(1).default("Aura Scholar"),
+    demo: z._default(z.enum(["true", "false"]), "true"),
+    api: z.optional(z.url({ protocol: /^https?$/ })),
+    name: z._default(
+      z.string().check(z.trim(), z.minLength(1)),
+      "Aura Scholar",
+    ),
   })
-  .refine(
-    (v) => v.demo === "true" || !!v.api,
-    "Set NEXT_PUBLIC_API_URL for live mode",
+  .check(
+    z.refine(
+      (v) => v.demo === "true" || !!v.api,
+      "Set NEXT_PUBLIC_API_URL for live mode",
+    ),
   );
 export const env = config.parse({
   demo: process.env.NEXT_PUBLIC_DEMO_MODE,

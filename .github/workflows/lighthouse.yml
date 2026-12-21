@@ -21,6 +21,7 @@ jobs:
           npx --yes lighthouse@13 http://localhost:3100/ --chrome-flags="--headless" --output=json --output-path=./report.json
           node - <<'JS'
           const report = require('./report.json');
+          for (const key of ["first-contentful-paint","largest-contentful-paint","speed-index","total-blocking-time","cumulative-layout-shift"]) console.log(key, report.audits[key].numericValue);
           for (const [key, min] of Object.entries({performance:.95,accessibility:.98,'best-practices':.95,seo:.95})) {
             const score = report.categories[key].score;
             console.log(key, score);

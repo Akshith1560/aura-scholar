@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { z } from "zod";
+import { z } from "zod/mini";
 import { env } from "../lib/env";
 import fallback from "../lib/syllabus.json";
 
@@ -13,15 +13,15 @@ const section = z.object({
 type Section = z.infer<typeof section>;
 type Branch = keyof typeof fallback.syllabi;
 export const branches = Object.keys(fallback.syllabi) as Branch[];
+function demo(branch: Branch): Section[] {
+  return ([branch, "Mathematics", "Physics", "Chemistry"] as const).map(
+    (key) => ({
+      name: key === branch ? branch + " Engineering" : key,
+      chapters: fallback.units[key],
+    }),
+  );
+}
 async function load(branch: Branch, signal: AbortSignal): Promise<Section[]> {
-  if (env.demo === "true") {
-    return ([branch, "Mathematics", "Physics", "Chemistry"] as const).map(
-      (key) => ({
-        name: key === branch ? branch + " Engineering" : key,
-        chapters: fallback.units[key],
-      }),
-    );
-  }
   async function get(path: string) {
     const r = await fetch(
       env.api!.replace(/\/$/, "") + "/api/v1/exams" + path,
@@ -34,7 +34,7 @@ async function load(branch: Branch, signal: AbortSignal): Promise<Section[]> {
     .array(
       z.object({
         id: z.uuid(),
-        branch: z.string().nullable(),
+        branch: z.nullable(z.string()),
         code: z.string(),
       }),
     )
@@ -46,9 +46,12 @@ async function load(branch: Branch, signal: AbortSignal): Promise<Section[]> {
     .parse(await get("/" + exam.id + "/tree")).subjects;
 }
 export function Catalogue({ branch }: { branch: Branch }) {
-  const [state, set] = useState<Section[] | "error" | null>(null);
+  const [state, set] = useState<Section[] | "error" | null>(() =>
+    env.demo === "true" ? demo(branch) : null,
+  );
   const [retry, again] = useState(0);
   useEffect(() => {
+    if (env.demo === "true") return;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 10000);
     let current = true;
