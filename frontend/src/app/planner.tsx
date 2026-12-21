@@ -1,4 +1,5 @@
 "use client";
+import { Diagram } from "../components/spatial/diagram";
 import {
   GlassEffectContainer,
   LiquidGlassSurface,
@@ -85,21 +86,25 @@ export function Planner({ config }: { config: typeof env }) {
       <div className="grid gap-5 md:grid-cols-[2fr_3fr]">
         <section>
           <h2>Exam breakdown</h2>
-          <div
-            className="ring"
-            style={{
-              background:
-                "conic-gradient(" +
-                sections
-                  .map((s, i) => s.color + " 0 " + [50, 75, 87.5, 100][i] + "%")
-                  .join(",") +
-                ")",
-            }}
-          >
-            <div>
-              <strong>200</strong>marks
+          <Diagram>
+            <div
+              className="ring"
+              style={{
+                background:
+                  "conic-gradient(" +
+                  sections
+                    .map(
+                      (s, i) => s.color + " 0 " + [50, 75, 87.5, 100][i] + "%",
+                    )
+                    .join(",") +
+                  ")",
+              }}
+            >
+              <div>
+                <strong>200</strong>marks
+              </div>
             </div>
-          </div>
+          </Diagram>
           {sections.map((s) => (
             <p key={s.name}>
               <i style={{ background: s.color }} />

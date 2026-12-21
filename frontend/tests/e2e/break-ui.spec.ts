@@ -137,3 +137,35 @@ test("desktop rim tracks the pointer and stops in high contrast", async ({
   await expect(header).toHaveAttribute("data-tier", "solid");
   await expect(header).toHaveCSS("backdrop-filter", "none");
 });
+
+test("3D respects reduced motion and keeps the original chart", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Explore in 3D" }).click();
+  await expect(page.getByRole("status")).toContainText("flat chart");
+  await expect(page.locator(".ring")).toBeVisible();
+});
+
+test("3D loads on demand, supports the keyboard and returns to 2D", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await expect(page.locator(".spatial canvas")).toHaveCount(0);
+  const available = await page.evaluate(
+    () => !!document.createElement("canvas").getContext("webgl2"),
+  );
+  await page.getByRole("button", { name: "Explore in 3D" }).click();
+  if (!available) {
+    await expect(page.getByRole("status")).toContainText("unavailable");
+    return;
+  }
+  await expect(page.locator(".spatial canvas")).toBeVisible({ timeout: 20000 });
+  await page.getByLabel("Rotate chart").press("ArrowRight");
+  await expect(page.getByLabel("Rotate chart")).toHaveValue("1");
+  await page.getByLabel("Reset rotation").click();
+  await expect(page.getByLabel("Rotate chart")).toHaveValue("0");
+  await page.getByRole("button", { name: "Use flat chart" }).click();
+  await expect(page.locator(".ring")).toBeVisible();
+});

@@ -119,3 +119,38 @@ def test_private_documents(tmp_path, monkeypatch):
         assert client.get(docs + "jobs/" + job).status_code == 404
         assert client.post(docs + "jobs/" + failed + "/retry").status_code == 404
         assert client.get(docs + "search", params=params).json() == []
+
+
+@pytest.mark.skipif(
+    os.getenv("RUN_DB_TESTS") != "1", reason="requires disposable PostgreSQL"
+)
+def test_otp_once(monkeypatch):
+    import re
+
+    import httpx
+
+    from app.api.v1.auth import buckets
+
+    buckets.clear()
+    monkeypatch.setenv("JWT_SECRET", str(uuid4()))
+    monkeypatch.setenv("RESEND_API_KEY", "test-only")
+    monkeypatch.setenv("EMAIL_FROM", "test@example.org")
+    sent = []
+
+    async def capture(self, url, **kwargs):
+        sent.append(kwargs["json"]["text"])
+        return httpx.Response(200, request=httpx.Request("POST", url))
+
+    monkeypatch.setattr(httpx.AsyncClient, "post", capture)
+    with TestClient(app, base_url="https://testserver") as client:
+        identity = {"email": f"{uuid4()}@example.org"}
+        auth = "/api/v1/auth/"
+        client.post(
+            auth + "register",
+            json={**identity, "password": str(uuid4()), "name": "Email test"},
+        ).raise_for_status()
+        client.post(auth + "logout").raise_for_status()
+        client.post(auth + "magic-link", json=identity).raise_for_status()
+        proof = {**identity, "code": re.search(r"\d{8}", sent[0])[0]}
+        assert client.post(auth + "verify", json=proof).status_code == 200
+        assert client.post(auth + "verify", json=proof).status_code == 401

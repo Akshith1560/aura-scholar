@@ -18,6 +18,8 @@ jobs:
       - run: |
           docker compose up --build -d
           curl --fail --retry 12 --retry-all-errors --retry-delay 3 http://localhost:18000/health
+      # Keep the container worker from claiming jobs stored in the test process temp directory.
+      - run: docker compose stop api
       - working-directory: backend
         env:
           RUN_DB_TESTS: "1"

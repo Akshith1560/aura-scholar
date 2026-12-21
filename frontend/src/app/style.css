@@ -373,3 +373,28 @@ i {
     transform: translateX(180px) scaleX(0.28736);
   }
 }
+.diagram button,
+.rotation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.diagram button {
+  color: var(--tone-4);
+  padding: 8px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--edge);
+  min-width: 44px;
+}
+.diagram > button {
+  margin-top: 12px;
+}
+.spatial {
+  height: 240px;
+  display: grid;
+  place-items: center;
+}
+.rotation input {
+  margin: 0;
+}
