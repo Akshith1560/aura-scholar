@@ -9,3 +9,6 @@ Added light, dark and high contrast palettes, pre-paint preference restoration, 
 
 ## Rendering checks
 Render the built-in syllabus on the first pass, use Zod Mini for browser validation, and log timing metrics in Lighthouse CI. The no-JavaScript browser test exercises the initial ECE syllabus.
+
+## Catalogue loading
+Separated the planner from its server entry point and moved live validation into a lazy chunk. Added tests for branch resolution and malformed API data.

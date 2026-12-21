@@ -1,16 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
-import { z } from "zod/mini";
-import { env } from "../lib/env";
+import type { Section } from "../lib/live";
+import type { env } from "../lib/env";
 import fallback from "../lib/syllabus.json";
 
-const section = z.object({
-  name: z.string(),
-  chapters: z.array(
-    z.object({ name: z.string(), topics: z.array(z.string()) }),
-  ),
-});
-type Section = z.infer<typeof section>;
 type Branch = keyof typeof fallback.syllabi;
 export const branches = Object.keys(fallback.syllabi) as Branch[];
 function demo(branch: Branch): Section[] {
@@ -21,41 +14,24 @@ function demo(branch: Branch): Section[] {
     }),
   );
 }
-async function load(branch: Branch, signal: AbortSignal): Promise<Section[]> {
-  async function get(path: string) {
-    const r = await fetch(
-      env.api!.replace(/\/$/, "") + "/api/v1/exams" + path,
-      { signal },
-    );
-    if (!r.ok) throw Error("Catalogue unavailable");
-    return r.json();
-  }
-  const exams = z
-    .array(
-      z.object({
-        id: z.uuid(),
-        branch: z.nullable(z.string()),
-        code: z.string(),
-      }),
-    )
-    .parse(await get(""));
-  const exam = exams.find((e) => e.code === "TG-ECET-2027-" + branch);
-  if (!exam) return [];
-  return z
-    .object({ subjects: z.array(section) })
-    .parse(await get("/" + exam.id + "/tree")).subjects;
-}
-export function Catalogue({ branch }: { branch: Branch }) {
+export function Catalogue({
+  branch,
+  config,
+}: {
+  branch: Branch;
+  config: typeof env;
+}) {
   const [state, set] = useState<Section[] | "error" | null>(() =>
-    env.demo === "true" ? demo(branch) : null,
+    config.demo === "true" ? demo(branch) : null,
   );
   const [retry, again] = useState(0);
   useEffect(() => {
-    if (env.demo === "true") return;
+    if (config.demo === "true") return;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 10000);
     let current = true;
-    load(branch, controller.signal)
+    import("../lib/live")
+      .then(({ load }) => load(config.api!, branch, controller.signal))
       .then((data) => {
         if (current) set(data);
       })
@@ -68,13 +44,13 @@ export function Catalogue({ branch }: { branch: Branch }) {
       clearTimeout(timeout);
       controller.abort();
     };
-  }, [branch, retry]);
+  }, [branch, retry, config]);
   return (
     <section className="catalogue">
       <h2>{branch} syllabus</h2>
       <p>
         2026 syllabus ·{" "}
-        {env.demo === "true" ? "Built-in catalogue" : "Live catalogue"}
+        {config.demo === "true" ? "Built-in catalogue" : "Live catalogue"}
       </p>
       {state === null ? (
         <p role="status">Loading units…</p>
