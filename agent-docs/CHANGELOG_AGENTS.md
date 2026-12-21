@@ -12,3 +12,6 @@ Render the built-in syllabus on the first pass, use Zod Mini for browser validat
 
 ## Catalogue loading
 Separated the planner from its server entry point and moved live validation into a lazy chunk. Added tests for branch resolution and malformed API data.
+
+## Phase 2
+Added the shared SVG definitions, adaptive glass surface and grouped controls. Tests cover contrast, viewport and motion changes as well as a simulated desktop lens. The capability check is a heuristic and does not benchmark GPU throughput.

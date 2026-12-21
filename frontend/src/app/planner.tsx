@@ -1,4 +1,9 @@
 "use client";
+import {
+  GlassEffectContainer,
+  LiquidGlassSurface,
+  SvgRefractionDefs,
+} from "../components/glass/surface";
 import { Preferences } from "./preferences";
 import { Catalogue, branches } from "./catalogue";
 import type { env } from "../lib/env";
@@ -48,20 +53,23 @@ export function Planner({ config }: { config: typeof env }) {
   ].join("\n");
   return (
     <main>
-      <header>
+      <SvgRefractionDefs />
+      <LiquidGlassSurface>
         <Orbit size={32} color="var(--tone-4)" />
         <span className="brand">{config.name}</span>
-        <select
-          aria-label="Diploma branch"
-          value={branch}
-          onChange={(e) => setBranch(branches[e.target.selectedIndex])}
-        >
-          {branches.map((b) => (
-            <option key={b}>{b}</option>
-          ))}
-        </select>
-        <Preferences />
-      </header>
+        <GlassEffectContainer>
+          <select
+            aria-label="Diploma branch"
+            value={branch}
+            onChange={(e) => setBranch(branches[e.target.selectedIndex])}
+          >
+            {branches.map((b) => (
+              <option key={b}>{b}</option>
+            ))}
+          </select>
+          <Preferences />
+        </GlassEffectContainer>
+      </LiquidGlassSurface>
       <small>DIPLOMA ENGINEERING</small>
       <h1>
         TG ECET <span>study planner</span>

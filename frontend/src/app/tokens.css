@@ -1,5 +1,16 @@
 :root {
   color-scheme: dark;
+  --elevated: oklch(0.27 0.036 272);
+  --tertiary: oklch(0.74 0.018 270);
+  --blue: oklch(0.8 0.145 248);
+  --green: oklch(0.8 0.145 148);
+  --indigo: oklch(0.8 0.145 280);
+  --orange: oklch(0.8 0.145 56);
+  --pink: oklch(0.8 0.145 349);
+  --purple: oklch(0.8 0.145 297);
+  --red: oklch(0.8 0.145 26);
+  --teal: oklch(0.8 0.145 182);
+  --yellow: oklch(0.8 0.145 96);
   --canvas: oklch(0.12 0.02 265);
   --surface: oklch(0.22 0.034 272);
   --ink: oklch(0.98 0.005 270);
@@ -17,6 +28,17 @@
 }
 :root[data-theme="light"] {
   color-scheme: light;
+  --elevated: oklch(0.98 0.006 270);
+  --tertiary: oklch(0.46 0.018 270);
+  --blue: oklch(0.45 0.145 248);
+  --green: oklch(0.45 0.145 148);
+  --indigo: oklch(0.45 0.145 280);
+  --orange: oklch(0.45 0.145 56);
+  --pink: oklch(0.45 0.145 349);
+  --purple: oklch(0.45 0.145 297);
+  --red: oklch(0.45 0.145 26);
+  --teal: oklch(0.45 0.145 182);
+  --yellow: oklch(0.45 0.145 96);
   --canvas: oklch(0.97 0.008 260);
   --surface: white;
   --ink: oklch(0.2 0.035 270);
@@ -30,6 +52,17 @@
 }
 :root[data-theme="contrast"] {
   --ink: white;
+  --elevated: black;
+  --tertiary: oklch(1 0.018 270);
+  --blue: oklch(0.92 0.145 248);
+  --green: oklch(0.92 0.145 148);
+  --indigo: oklch(0.92 0.145 280);
+  --orange: oklch(0.92 0.145 56);
+  --pink: oklch(0.92 0.145 349);
+  --purple: oklch(0.92 0.145 297);
+  --red: oklch(0.92 0.145 26);
+  --teal: oklch(0.92 0.145 182);
+  --yellow: oklch(0.92 0.145 96);
   --secondary: white;
   --tone-4: white;
   --edge: white;

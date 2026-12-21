@@ -89,3 +89,51 @@ test.describe("initial HTML", () => {
     ).toBeVisible();
   });
 });
+
+test("contrast preferences remove backdrop effects", async ({ page }) => {
+  await page.emulateMedia({ contrast: "more" });
+  await page.goto("/");
+  const surface = page.locator("header");
+  await expect(surface).toHaveAttribute("data-tier", "solid");
+  await expect(surface).toHaveCSS("backdrop-filter", "none");
+  await expect(page.getByLabel("Diploma branch")).toBeEnabled();
+});
+
+test("glass falls back on mobile and responds to motion changes", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  const surface = page.locator("header");
+  await expect(surface).toHaveAttribute("data-tier", "blur");
+  await page.setViewportSize({ width: 1200, height: 850 });
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await expect(surface).toHaveAttribute("data-tier", /lens|blur/);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(surface).toHaveAttribute("data-tier", "blur");
+});
+
+test("desktop rim tracks the pointer and stops in high contrast", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "hardwareConcurrency", { get: () => 8 });
+    if (!("chrome" in window))
+      Object.defineProperty(window, "chrome", { value: {} });
+  });
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  const header = page.locator("header");
+  await expect(header).toHaveAttribute("data-tier", "lens");
+  await header.hover({ position: { x: 50, y: 18 } });
+  await expect
+    .poll(() =>
+      header.evaluate((el) => getComputedStyle(el).getPropertyValue("--px")),
+    )
+    .toMatch(/px$/);
+  await page.getByRole("button", { name: "Appearance" }).click();
+  await page.getByLabel("Theme").selectOption("contrast");
+  await page.keyboard.press("Escape");
+  await expect(header).toHaveAttribute("data-tier", "solid");
+  await expect(header).toHaveCSS("backdrop-filter", "none");
+});
