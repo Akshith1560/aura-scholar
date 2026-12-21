@@ -5,7 +5,7 @@ test("private studio signs in, streams a reply and signs out", async ({
   const exam = "11111111-1111-4111-8111-111111111111";
   let linked = false;
   await page.route("**/api/v1/**", async (route) => {
-    const url = new URL(route.request().url);
+    const url = new URL(route.request().url());
     const path = url.pathname.split("/api/v1/")[1];
     if (path === "exams")
       return route.fulfill({
