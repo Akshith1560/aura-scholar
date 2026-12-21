@@ -356,3 +356,13 @@ class StudySession(Base):
     completed_at: Mapped[datetime] = mapped_column(
         sa.DateTime(timezone=True), server_default=sa.func.now()
     )
+
+
+class LoginSession(Base):
+    __tablename__ = "login_sessions"
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        sa.ForeignKey("users.id", ondelete="CASCADE")
+    )
+    digest: Mapped[str] = mapped_column(unique=True)
+    expires: Mapped[datetime] = mapped_column(sa.DateTime(timezone=True))
+    purpose: Mapped[str]

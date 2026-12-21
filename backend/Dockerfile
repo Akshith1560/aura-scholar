@@ -9,5 +9,6 @@ ENV PATH="/srv/.venv/bin:$PATH"
 COPY app app
 COPY alembic alembic
 COPY alembic.ini start.sh ./
+RUN mkdir /srv/uploads && chown 10001 /srv/uploads
 USER 10001
 CMD ["./start.sh"]

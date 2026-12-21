@@ -1,0 +1,121 @@
+import os
+import time
+from io import BytesIO
+from uuid import uuid4
+
+import pytest
+from fastapi.testclient import TestClient
+from PIL import Image
+
+from app.ai.ingestion import parse, split
+from app.ai.rag import fuse
+from app.main import app
+from app.storage import transfer
+
+
+def test_storage(tmp_path, monkeypatch):
+    monkeypatch.setenv("UPLOAD_DIR", str(tmp_path))
+    monkeypatch.setenv("STORAGE_BACKEND", "local")
+    key = str(uuid4())
+    transfer(key, b"hello")
+    assert transfer(key) == b"hello"
+    with pytest.raises(ValueError):
+        transfer("../other")
+    img = BytesIO()
+    Image.new("RGB", (1, 1)).save(img, format="PNG")
+    assert parse(img.getvalue()) == ("image/png", [""])
+    assert parse(b"hello") == ("text/plain", ["hello"])
+
+
+def test_chunks_and_ranking():
+    rows = split(["x" * 2000, "test"])
+    assert [len(row[1]) for row in rows] == [1600, 600, 4]
+    assert rows[-1] == (2, "test")
+    assert fuse(["a", "b"], ["b", "c"])[0] == "b"
+    for pages in [[""], ["\0"], ["a" * 300001]]:
+        with pytest.raises(ValueError):
+            split(pages)
+
+
+def wait_for(client, job_id):
+    for _ in range(60):
+        result = (
+            client.get("/api/v1/ingestion/jobs/" + job_id).raise_for_status().json()
+        )
+        if result["status"] in {"failed", "ready"}:
+            return result
+        time.sleep(0.4)
+    pytest.fail("Job never finished")
+
+
+@pytest.mark.skipif(
+    os.getenv("RUN_DB_TESTS") != "1", reason="requires seeded disposable PostgreSQL"
+)
+def test_private_documents(tmp_path, monkeypatch):
+    monkeypatch.setenv("JWT_SECRET", str(uuid4()))
+    monkeypatch.setenv("UPLOAD_DIR", str(tmp_path))
+    monkeypatch.setenv("STORAGE_BACKEND", "local")
+    monkeypatch.setenv("ENABLE_DOCUMENT_AI", "false")
+    auth = "/api/v1/auth/"
+    docs = "/api/v1/ingestion/"
+    with TestClient(app, base_url="https://testserver") as client:
+        exam = client.get("/api/v1/exams").json()[0]["id"]
+        assert client.get(docs + "jobs").status_code == 401
+        data = {
+            "email": f"{uuid4()}@example.org",
+            "name": "Test",
+            "password": str(uuid4()),
+        }
+        assert (
+            client.post(
+                auth + "register",
+                json=data,
+                headers={"Origin": "https://other.invalid"},
+            ).status_code
+            == 403
+        )
+        first = client.post(auth + "register", json=data).raise_for_status()
+        assert (
+            "password" not in first.text and "HttpOnly" in first.headers["set-cookie"]
+        )
+        refresh = client.cookies.get("refresh")
+        assert client.post(auth + "refresh").status_code == 200
+        assert (
+            client.post(
+                auth + "refresh", headers={"Cookie": "refresh=" + refresh}
+            ).status_code
+            == 401
+        )
+        assert client.get(auth + "me").json() == first.json()
+
+        def upload(body):
+            return (
+                client.post(
+                    docs + "upload",
+                    data={"exam_id": exam},
+                    files={"file": ("notes.txt", body, "text/plain")},
+                )
+                .raise_for_status()
+                .json()["id"]
+            )
+
+        job = upload(b"Capacitance is measured in farads.")
+        assert wait_for(client, job)["status"] == "ready"
+        params = {"exam_id": exam, "q": "capacitance"}
+        assert client.get(docs + "search", params=params).json()[0]["page"] == 1
+        assert client.post(docs + "jobs/" + job + "/retry").status_code == 409
+        failed = upload(b"\0")
+        assert wait_for(client, failed)["status"] == "failed"
+        assert client.post(docs + "jobs/" + failed + "/retry").status_code == 202
+        token = client.cookies.get("access")
+        assert client.post(auth + "logout").status_code == 204
+        assert (
+            client.get(auth + "me", headers={"Cookie": "access=" + token}).status_code
+            == 401
+        )
+        assert client.post(auth + "login", json=data).status_code == 200
+        data["email"] = f"{uuid4()}@example.org"
+        client.post(auth + "register", json=data).raise_for_status()
+        assert client.get(docs + "jobs/" + job).status_code == 404
+        assert client.post(docs + "jobs/" + failed + "/retry").status_code == 404
+        assert client.get(docs + "search", params=params).json() == []
