@@ -12,7 +12,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import create_async_engine
 
-from app.api.v1 import auth, ingestion, tutor
+from app.api.v1 import auth, ingestion, quizzes, review, tutor
 from app.api.v1.exams import router
 from app.database import database_url
 
@@ -72,3 +72,6 @@ async def invalid_input(request: Request, exc: RequestValidationError) -> JSONRe
             "detail": [{"loc": e["loc"], "type": e["type"]} for e in exc.errors()]
         },
     )
+
+app.include_router(quizzes.router)
+app.include_router(review.router)
