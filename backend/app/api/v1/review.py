@@ -9,12 +9,20 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 
 from app.ai.tools import study_tools
-from app.api.v1.auth import Account, DB, guard
+from app.api.v1.auth import DB, Account, guard
 from app.engines.fsrs_engine import Memory, review
 from app.engines.mastery_engine import Attempt, mastery
 from app.models import (
-    AttemptAnswer, Card, Chapter, ChapterMastery, Exam, MistakeLog,
-    Question, QuizAttempt, Subject, Subtopic,
+    AttemptAnswer,
+    Card,
+    Chapter,
+    ChapterMastery,
+    Exam,
+    MistakeLog,
+    Question,
+    QuizAttempt,
+    Subject,
+    Subtopic,
 )
 
 router = APIRouter(prefix="/api/v1", tags=["Review"], dependencies=[Depends(guard)])

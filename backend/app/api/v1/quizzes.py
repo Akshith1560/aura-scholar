@@ -9,9 +9,17 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 from sqlalchemy import select
 
-from app.api.v1.auth import Account, DB, guard
+from app.api.v1.auth import DB, Account, guard
 from app.api.v1.review import public_exam, record_miss, update_mastery
-from app.models import AttemptAnswer, Chapter, ChapterMastery, Question, QuizAttempt, Subject, User
+from app.models import (
+    AttemptAnswer,
+    Chapter,
+    ChapterMastery,
+    Question,
+    QuizAttempt,
+    Subject,
+    User,
+)
 
 router = APIRouter(prefix="/api/v1/quizzes", tags=["Practice"], dependencies=[Depends(guard)])
 
