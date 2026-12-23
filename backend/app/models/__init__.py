@@ -209,6 +209,7 @@ class Question(Base):
 
 
 class ChapterMastery(Base):
+    step: Mapped[int | None] = mapped_column()
     __tablename__ = "user_chapter_mastery"
     user_id: Mapped[uuid.UUID] = mapped_column(sa.ForeignKey("users.id"), index=True)
     chapter_id: Mapped[uuid.UUID] = mapped_column(
@@ -239,6 +240,9 @@ class ChapterMastery(Base):
 
 
 class Card(Base):
+    step: Mapped[int | None] = mapped_column()
+    last_review: Mapped[datetime | None] = mapped_column(sa.DateTime(timezone=True))
+    question_id: Mapped[uuid.UUID | None] = mapped_column(sa.ForeignKey('pyq_questions.id'))
     __tablename__ = "fsrs_cards"
     user_id: Mapped[uuid.UUID] = mapped_column(sa.ForeignKey("users.id"), index=True)
     chapter_id: Mapped[uuid.UUID] = mapped_column(
@@ -271,6 +275,7 @@ class StudyPlan(Base):
 
 
 class QuizAttempt(Base):
+    progress: Mapped[dict | None] = mapped_column(JSONB)
     __tablename__ = "quiz_attempts"
     user_id: Mapped[uuid.UUID] = mapped_column(sa.ForeignKey("users.id"), index=True)
     exam_id: Mapped[uuid.UUID] = mapped_column(sa.ForeignKey("exams.id"), index=True)
