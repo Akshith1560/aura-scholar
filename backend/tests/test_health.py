@@ -1,9 +1,8 @@
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
-from fastapi.testclient import TestClient
-
 from app.main import app
+from fastapi.testclient import TestClient
 
 
 @pytest.mark.parametrize(
@@ -21,3 +20,16 @@ def test_health(monkeypatch, result, status):
     response = TestClient(app).get("/health")
     assert response.status_code == status
     assert "private" not in response.text
+
+
+def test_security_headers_and_no_store() -> None:
+    from app.main import app
+    from fastapi.testclient import TestClient
+
+    client = TestClient(app, raise_server_exceptions=False)
+    res = client.get("/nonexistent-security-probe")
+    assert res.status_code == 404
+    assert res.headers["x-content-type-options"] == "nosniff"
+    assert res.headers["x-frame-options"] == "DENY"
+    assert res.headers["referrer-policy"] == "no-referrer"
+    assert res.headers["cache-control"] == "no-store"
