@@ -3,9 +3,6 @@ import os
 from collections.abc import AsyncIterator, Awaitable, Callable
 from contextlib import asynccontextmanager
 
-from app.api.v1 import auth, ingestion, quizzes, review, tutor
-from app.api.v1.exams import router
-from app.database import database_url
 from asyncpg import PostgresError
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
@@ -14,6 +11,10 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import create_async_engine
+
+from app.api.v1 import auth, ingestion, quizzes, review, tutor
+from app.api.v1.exams import router
+from app.database import database_url
 
 
 @asynccontextmanager

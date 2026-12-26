@@ -1,8 +1,9 @@
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
-from app.main import app
 from fastapi.testclient import TestClient
+
+from app.main import app
 
 
 @pytest.mark.parametrize(
@@ -23,8 +24,9 @@ def test_health(monkeypatch, result, status):
 
 
 def test_security_headers_and_no_store() -> None:
-    from app.main import app
     from fastapi.testclient import TestClient
+
+    from app.main import app
 
     client = TestClient(app, raise_server_exceptions=False)
     res = client.get("/nonexistent-security-probe")
