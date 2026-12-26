@@ -1,4 +1,5 @@
 """Timed practice. Serialize changes per learner and grade from immutable snapshots."""
+
 from copy import deepcopy
 from datetime import UTC, datetime
 from math import ceil
@@ -21,7 +22,9 @@ from app.models import (
     User,
 )
 
-router = APIRouter(prefix="/api/v1/quizzes", tags=["Practice"], dependencies=[Depends(guard)])
+router = APIRouter(
+    prefix="/api/v1/quizzes", tags=["Practice"], dependencies=[Depends(guard)]
+)
 
 
 class Start(BaseModel):
@@ -45,8 +48,10 @@ async def lock(db, uid):
 
 def active(uid, exam):
     return select(QuizAttempt).where(
-        QuizAttempt.user_id == uid, QuizAttempt.exam_id == exam,
-        QuizAttempt.completed_at.is_(None), QuizAttempt.progress.is_not(None)
+        QuizAttempt.user_id == uid,
+        QuizAttempt.exam_id == exam,
+        QuizAttempt.completed_at.is_(None),
+        QuizAttempt.progress.is_not(None),
     )
 
 
@@ -57,11 +62,20 @@ def remaining(p, now):
 def view(row, now):
     p = row.progress
     done = row.completed_at is not None
-    items = [{k: v for k, v in q.items() if done or k not in ("key", "solution")}
-             for q in p["items"]]
-    return {"id": row.id, "mode": row.mode, "version": p["version"],
-            "seconds": ceil(remaining(p, now)), "paused": p["paused"],
-            "index": p["index"], "items": items, "score": row.score}
+    items = [
+        {k: v for k, v in q.items() if done or k not in ("key", "solution")}
+        for q in p["items"]
+    ]
+    return {
+        "id": row.id,
+        "mode": row.mode,
+        "version": p["version"],
+        "seconds": ceil(remaining(p, now)),
+        "paused": p["paused"],
+        "index": p["index"],
+        "items": items,
+        "score": row.score,
+    }
 
 
 @router.get("")
@@ -78,26 +92,42 @@ async def start(data: Start, user: Account, db: DB):
     now = datetime.now(UTC)
     if row:
         return view(row, now.timestamp())
-    query = (select(Question, Subject.name).select_from(Question)
-             .join(Chapter, Chapter.id == Question.chapter_id)
-             .join(Subject, Subject.id == Chapter.subject_id)
-             .outerjoin(ChapterMastery, (ChapterMastery.chapter_id == Chapter.id)
-                        & (ChapterMastery.user_id == user.id))
-             .where(Question.exam_id == exam.id, Subject.exam_id == exam.id,
-                    Question.source_doc_id.is_(None), Question.source_url.is_not(None),
-                    Question.kind == "pyq"))
+    query = (
+        select(Question, Subject.name)
+        .select_from(Question)
+        .join(Chapter, Chapter.id == Question.chapter_id)
+        .join(Subject, Subject.id == Chapter.subject_id)
+        .outerjoin(
+            ChapterMastery,
+            (ChapterMastery.chapter_id == Chapter.id)
+            & (ChapterMastery.user_id == user.id),
+        )
+        .where(
+            Question.exam_id == exam.id,
+            Subject.exam_id == exam.id,
+            Question.source_doc_id.is_(None),
+            ((Question.kind == "pyq") & Question.source_url.is_not(None))
+            | (Question.kind == "practice"),
+        )
+    )
     if data.chapter_id and data.mode == "drill":
         query = query.where(Chapter.id == data.chapter_id)
     if data.mode == "paper":
-        query = query.where(Question.year == data.year).order_by(Question.source_number)
+        query = query.where(
+            Question.kind == "pyq", Question.year == data.year
+        ).order_by(Question.source_number)
     elif data.mode == "mock":
         query = query.order_by(Subject.display_order, Question.id)
     else:
-        query = query.order_by(ChapterMastery.mastery_score.asc().nullsfirst(), Question.id)
+        query = query.order_by(
+            ChapterMastery.mastery_score.asc().nullsfirst(), Question.id
+        )
     count = {"drill": 10, "sprint": 8}.get(data.mode, exam.total_questions)
     rows = (await db.execute(query.limit(count))).all()
     if not rows or (data.mode != "drill" and len(rows) < count):
-        raise HTTPException(409, "Insufficient verified questions. Choose a short drill.")
+        raise HTTPException(
+            409, "Insufficient verified questions. Choose a short drill."
+        )
     if data.mode == "paper" and (
         len({q.source_url.split("#")[0] for q, _ in rows}) != 1
         or [q.source_number for q, _ in rows] != list(range(1, count + 1))
@@ -105,17 +135,48 @@ async def start(data: Start, user: Account, db: DB):
         raise HTTPException(409, "Incomplete source paper")
     if data.mode == "mock":
         subjects = await db.scalars(select(Subject).where(Subject.exam_id == exam.id))
-        if any(sum(name == s.name for _, name in rows) != s.weightage_marks for s in subjects):
+        if any(
+            sum(name == s.name for _, name in rows) != s.weightage_marks
+            for s in subjects
+        ):
             raise HTTPException(409, "Section quotas unavailable")
-    items = [{"id": str(q.id), "chapter": str(q.chapter_id), "section": section,
-              "prompt": q.question_text, "options": q.options, "key": q.correct_option,
-              "solution": q.solution_markdown, "choice": None, "marked": False,
-              "visited": i == 0, "time": 0.0} for i, (q, section) in enumerate(rows)]
-    duration = {"drill": 54 * len(items), "sprint": 300}.get(data.mode, exam.duration_minutes * 60)
-    row = QuizAttempt(user_id=user.id, exam_id=exam.id, mode=data.mode,
-                      total_questions=len(items), max_score=len(items), duration_sec=duration,
-                      started_at=now, progress={"version": 0, "items": items, "index": 0,
-                                               "tick": now.timestamp(), "left": duration, "paused": False})
+    items = [
+        {
+            "id": str(q.id),
+            "chapter": str(q.chapter_id),
+            "section": section,
+            "kind": q.kind,
+            "prompt": q.question_text,
+            "options": q.options,
+            "key": q.correct_option,
+            "solution": q.solution_markdown,
+            "choice": None,
+            "marked": False,
+            "visited": i == 0,
+            "time": 0.0,
+        }
+        for i, (q, section) in enumerate(rows)
+    ]
+    duration = {"drill": 54 * len(items), "sprint": 300}.get(
+        data.mode, exam.duration_minutes * 60
+    )
+    row = QuizAttempt(
+        user_id=user.id,
+        exam_id=exam.id,
+        mode=data.mode,
+        total_questions=len(items),
+        max_score=len(items),
+        duration_sec=duration,
+        started_at=now,
+        progress={
+            "version": 0,
+            "items": items,
+            "index": 0,
+            "tick": now.timestamp(),
+            "left": duration,
+            "paused": False,
+        },
+    )
     db.add(row)
     await db.flush()
     result = view(row, now.timestamp())
@@ -131,9 +192,15 @@ async def finish(db, row, p, now):
         correct = item["key"] == item["choice"]
         row.score += int(correct)
         item["trap"] = not correct and item["time"] > 120
-        db.add(AttemptAnswer(attempt_id=row.id, question_id=UUID(item["id"]),
-                             selected_option=item["choice"], is_correct=correct,
-                             time_spent_sec=round(item["time"])))
+        db.add(
+            AttemptAnswer(
+                attempt_id=row.id,
+                question_id=UUID(item["id"]),
+                selected_option=item["choice"],
+                is_correct=correct,
+                time_spent_sec=round(item["time"]),
+            )
+        )
         if not correct:
             await record_miss(db, row.user_id, item, now)
         chapter = UUID(item["chapter"])
@@ -146,9 +213,13 @@ async def finish(db, row, p, now):
 @router.post("/{attempt}")
 async def change(attempt: UUID, data: Action, user: Account, db: DB):
     await lock(db, user.id)
-    row = await db.scalar(select(QuizAttempt).where(
-        QuizAttempt.id == attempt, QuizAttempt.user_id == user.id,
-        QuizAttempt.progress.is_not(None)))
+    row = await db.scalar(
+        select(QuizAttempt).where(
+            QuizAttempt.id == attempt,
+            QuizAttempt.user_id == user.id,
+            QuizAttempt.progress.is_not(None),
+        )
+    )
     if not row:
         raise HTTPException(404, "Unknown attempt")
     now = datetime.now(UTC)

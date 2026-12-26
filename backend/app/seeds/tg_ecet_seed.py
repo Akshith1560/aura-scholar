@@ -15,6 +15,7 @@ from app.models import Base, Chapter, Exam, Question, Subject, Subtopic
 ROOT = Path(__file__).parent
 DATA = json.loads((ROOT / "syllabus.json").read_text())
 QUESTIONS = json.loads((ROOT / "questions.json").read_text())
+PRACTICE = json.loads((ROOT / "practice.json").read_text())
 COMMON = {"Mathematics": 50, "Physics": 25, "Chemistry": 25}
 
 
@@ -72,6 +73,28 @@ def blueprint(branch: str) -> Iterator[Base]:
                     chapter_id=chapter,
                     name=topic,
                     key_formulas=[],
+                )
+            for section, number, concept, stem, options, answer, solution in PRACTICE:
+                if (section, number) != (name, n):
+                    continue
+                if concept not in unit["topics"]:
+                    raise ValueError(concept)
+                yield Question(
+                    id=key(f"{prefix}/practice/{concept}"),
+                    exam_id=exam,
+                    chapter_id=chapter,
+                    subtopic_id=key(prefix + "/" + concept),
+                    kind="practice",
+                    source_url=None,
+                    source_number=None,
+                    year=None,
+                    question_text=stem,
+                    options=options,
+                    correct_option=answer,
+                    solution_markdown=solution,
+                    difficulty=2,
+                    bloom_level="Apply",
+                    formula_or_concept=concept,
                 )
             for (
                 section,

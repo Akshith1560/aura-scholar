@@ -3,6 +3,7 @@ import { useEffect, useState, useCallback } from "react";
 import type { client } from "../../lib/studio";
 type Props = { request: ReturnType<typeof client>; exam: string };
 type Item = {
+  kind: "pyq" | "practice";
   section: string;
   prompt: string;
   options: string[];
@@ -71,7 +72,10 @@ export function Drill({ request, exam }: Props) {
               action,
               ...extra,
             })
-          : await request("/quizzes", { exam_id: exam, mode: "drill" });
+          : await request("/quizzes", {
+              exam_id: exam,
+              mode: action === "sprint" ? "sprint" : "drill",
+            });
         set(await r.json());
       } catch (e) {
         fail(e instanceof Error ? e.message : "Reload to check saved answers.");
@@ -115,6 +119,9 @@ export function Drill({ request, exam }: Props) {
             onClick={() => change("start")}
           >
             Start timed drill
+          </button>
+          <button disabled={busy} onClick={() => change("sprint")}>
+            Sprint · 8 questions in 5 minutes
           </button>
         </>
       )}
@@ -160,6 +167,7 @@ export function Drill({ request, exam }: Props) {
             ) : (
               <fieldset disabled={busy || quiz.seconds === 0}>
                 <small>
+                  {item.kind === "pyq" ? "Adapted PYQ" : "Practice"} ·{" "}
                   {item.section} · {quiz.index + 1} / {quiz.items.length}
                 </small>
                 <h2>{item.prompt}</h2>

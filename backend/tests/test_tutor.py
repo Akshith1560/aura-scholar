@@ -119,30 +119,52 @@ def test_study_cycle(monkeypatch):
     buckets.clear()
     monkeypatch.setenv("JWT_SECRET", str(uuid4()))
     with TestClient(app, base_url="https://testserver") as c:
+
         def register():
-            c.post("/api/v1/" + "auth/register", json={"email": f"{uuid4()}@example.org",
-                   "name": "Learner", "password": str(uuid4())}).raise_for_status()
+            c.post(
+                "/api/v1/" + "auth/register",
+                json={
+                    "email": f"{uuid4()}@example.org",
+                    "name": "Learner",
+                    "password": str(uuid4()),
+                },
+            ).raise_for_status()
 
         register()
         exam = c.get("/api/v1/" + "exams").raise_for_status().json()[0]["id"]
         query = "?exam_id=" + exam
         start = {"exam_id": exam}
-        assert c.post("/api/v1/" + "quizzes", json={**start, "mode": "mock"}).status_code == 409
+        assert (
+            c.post("/api/v1/" + "quizzes", json={**start, "mode": "mock"}).status_code
+            == 409
+        )
         quiz = c.post("/api/v1/" + "quizzes", json=start).raise_for_status().json()
+        assert len(quiz["items"]) == 10
         assert "key" not in quiz["items"][0]
         path = "quizzes/" + quiz["id"]
         assert c.post("/api/v1/" + "quizzes", json=start).json()["id"] == quiz["id"]
         save = {"action": "save", "version": 0, "choice": 0, "marked": True}
         assert c.post("/api/v1/" + path, json=save).json()["items"][0]["marked"]
         assert c.post("/api/v1/" + path, json=save).status_code == 409
-        assert c.post("/api/v1/" + path, json={"action": "pause", "version": 1}).json()["paused"]
+        assert c.post("/api/v1/" + path, json={"action": "pause", "version": 1}).json()[
+            "paused"
+        ]
         assert c.get("/api/v1/" + "quizzes" + query).json()["paused"]
-        assert not c.post("/api/v1/" + path, json={"action": "resume", "version": 2}).json()["paused"]
+        assert not c.post(
+            "/api/v1/" + path, json={"action": "resume", "version": 2}
+        ).json()["paused"]
         submit = {"action": "submit", "version": 3}
         done = c.post("/api/v1/" + path, json=submit).raise_for_status().json()
         assert done["score"] == int(done["items"][0]["key"] == 0)
         assert c.post("/api/v1/" + path, json=submit).json() == done
-        assert len(c.get("/api/v1/" + "analytics" + query).raise_for_status().json()["history"]) == 1
+        assert (
+            len(
+                c.get("/api/v1/" + "analytics" + query)
+                .raise_for_status()
+                .json()["history"]
+            )
+            == 1
+        )
         errors = c.get("/api/v1/" + "mistakes" + query).json()
         assert len(errors) == len(done["items"]) - done["score"]
         mistake = "mistakes/" + errors[0]["id"]
@@ -152,9 +174,14 @@ def test_study_cycle(monkeypatch):
         grade = {"rating": 3, "reps": 0}
         c.post("/api/v1/" + card, json=grade).raise_for_status()
         assert c.post("/api/v1/" + card, json=grade).status_code == 409
-        second = c.post("/api/v1/" + "quizzes", json=start).json()
+        second = c.post("/api/v1/quizzes", json={**start, "mode": "sprint"}).json()
+        assert len(second["items"]) == 8 and second["seconds"] == 300
         monkeypatch.setattr(quizzes, "remaining", lambda p, t: 0)
-        late = c.post("/api/v1/" + "quizzes/" + second["id"], json=save).raise_for_status().json()
+        late = (
+            c.post("/api/v1/" + "quizzes/" + second["id"], json=save)
+            .raise_for_status()
+            .json()
+        )
         assert late["score"] == 0 and late["items"][0]["choice"] is None
         register()
         assert c.get("/api/v1/" + "mistakes" + query).json() == []
