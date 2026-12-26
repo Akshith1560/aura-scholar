@@ -138,6 +138,20 @@ test("signed-in learner completes a drill, diagnoses a mistake and rates a card"
     if (path === "analytics")
       return reply({
         history: [{ id: "a", score: 0, total: 1, at: "2026-12-22" }],
+        time_traps: 0,
+        causes: { CONCEPT_GAP: 1 },
+        measured: [
+          {
+            id: "motion",
+            unit: "Physics",
+            accuracy: 0,
+            attempts: 1,
+            seconds: 2,
+            mastery: 0.3,
+            weight: 2,
+            recall: [1, 0.7, 0.4, 0.2],
+          },
+        ],
         priorities: [],
         unassessed: 3,
       });
@@ -165,4 +179,6 @@ test("signed-in learner completes a drill, diagnoses a mistake and rates a card"
   await expect(page.getByText(/No cards due/)).toBeVisible();
   await page.getByRole("link", { name: /analytics/i }).click();
   await expect(page.getByText("0/1")).toBeVisible();
+  await page.getByText("Physics · 30% mastery").click();
+  await expect(page.getByText("30 days")).toBeVisible();
 });

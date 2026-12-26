@@ -160,14 +160,12 @@ def test_study_cycle(monkeypatch):
         done = c.post("/api/v1/" + path, json=submit).raise_for_status().json()
         assert done["score"] == int(done["items"][0]["key"] == 0)
         assert c.post("/api/v1/" + path, json=submit).json() == done
-        assert (
-            len(
-                c.get("/api/v1/" + "analytics" + query)
-                .raise_for_status()
-                .json()["history"]
-            )
-            == 1
-        )
+        report = c.get("/api/v1/analytics" + query).raise_for_status().json()
+        assert len(report["history"]) == 1
+        assert sum(m["attempts"] for m in report["measured"]) == 10
+        assert report["causes"]["UNCLASSIFIED"] == 10 - done["score"]
+        for unit in report["measured"]:
+            assert unit["recall"] == sorted(unit["recall"], reverse=True)
         errors = c.get("/api/v1/" + "mistakes" + query).json()
         assert len(errors) == len(done["items"]) - done["score"]
         mistake = "mistakes/" + errors[0]["id"]
@@ -187,6 +185,7 @@ def test_study_cycle(monkeypatch):
         )
         assert late["score"] == 0 and late["items"][0]["choice"] is None
         register()
-        assert c.get("/api/v1/" + "mistakes" + query).json() == []
+        assert c.get("/api/v1/analytics" + query).json()["measured"] == []
+        assert c.get("/api/v1/mistakes" + query).json() == []
         for url, body in [(path, submit), (card, grade), (mistake, diagnosis)]:
             assert c.post("/api/v1/" + url, json=body).status_code == 404

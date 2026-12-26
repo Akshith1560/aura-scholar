@@ -12,6 +12,18 @@ type Mistake = {
 };
 type Card = { id: string; front: string; back: string; reps: number };
 type Report = {
+  time_traps: number;
+  causes: Record<string, number>;
+  measured: {
+    id: string;
+    unit: string;
+    accuracy: number;
+    attempts: number;
+    seconds: number;
+    mastery: number;
+    recall: number[];
+    weight: number;
+  }[];
   projection?: { score: number; maximum: number; readiness: number } | null;
   history: { id: string; at: string; score: number; total: number }[];
   unassessed: number;
@@ -112,6 +124,48 @@ export function Revision({ request, exam, screen }: Props) {
               </b>
             </div>
           ))}
+          {data.history.length > 0 && (
+            <>
+              <h3>Review patterns</h3>
+              <p>
+                {data.time_traps} missed questions took over two minutes in
+                these attempts.
+              </p>
+              {Object.entries(data.causes).map(([cause, count]) => (
+                <p key={cause}>
+                  {cause.toLowerCase().replaceAll("_", " ")} · {count} open
+                </p>
+              ))}
+              <h3>Assessed chapters</h3>
+              <p>
+                Lowest mastery first. Estimated recall assumes no further
+                review. Chapter marks are planning estimates.
+              </p>
+              {data.measured.map((unit) => (
+                <details key={unit.id}>
+                  <summary>
+                    {unit.unit} · {Math.round(unit.mastery * 100)}% mastery
+                  </summary>
+                  <p>
+                    {unit.attempts} attempts · {Math.round(unit.accuracy * 100)}
+                    % accuracy · {unit.seconds}s average ·{" "}
+                    {unit.weight.toFixed(1)} estimated marks
+                  </p>
+                  {unit.recall.map((prob, i) => (
+                    <div className="grade" key={i}>
+                      <span>{["Now", "Tomorrow", "7 days", "30 days"][i]}</span>
+                      <meter
+                        aria-label="Estimated recall"
+                        value={prob}
+                        max={1}
+                      />
+                      {Math.round(prob * 100)}%
+                    </div>
+                  ))}
+                </details>
+              ))}
+            </>
+          )}
           <h3>Study next</h3>
           {data.priorities.map((p) => (
             <article key={p.chapter}>
