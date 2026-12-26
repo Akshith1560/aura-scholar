@@ -57,7 +57,6 @@ function Diagram({ source }: { source: string }) {
         mermaid.initialize({
           startOnLoad: false,
           securityLevel: "strict",
-          htmlLabels: false,
           suppressErrorRendering: true,
         });
         const { svg } = await mermaid.render(id, source);
