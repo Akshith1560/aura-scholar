@@ -133,6 +133,9 @@ def test_study_cycle(monkeypatch):
         register()
         exam = c.get("/api/v1/" + "exams").raise_for_status().json()[0]["id"]
         query = "?exam_id=" + exam
+        options = c.get("/api/v1/quizzes/options" + query).raise_for_status().json()
+        assert not options["mock"] and options["years"] == []
+        assert sum(ch["count"] for ch in options["chapters"]) == 11
         start = {"exam_id": exam}
         assert (
             c.post("/api/v1/" + "quizzes", json={**start, "mode": "mock"}).status_code

@@ -8,7 +8,7 @@ from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
-from sqlalchemy import select
+from sqlalchemy import func, select
 
 from app.api.v1.auth import DB, Account, guard
 from app.api.v1.review import public_exam, record_miss, update_mastery
@@ -78,6 +78,75 @@ def view(row, now):
     }
 
 
+def bank(exam_id, uid):
+    return (
+        select(Question, Subject.name)
+        .select_from(Question)
+        .join(Chapter, Chapter.id == Question.chapter_id)
+        .join(Subject, Subject.id == Chapter.subject_id)
+        .outerjoin(
+            ChapterMastery,
+            (ChapterMastery.chapter_id == Chapter.id) & (ChapterMastery.user_id == uid),
+        )
+        .where(
+            Question.exam_id == exam_id,
+            Subject.exam_id == exam_id,
+            Question.source_doc_id.is_(None),
+            ((Question.kind == "pyq") & Question.source_url.is_not(None))
+            | (Question.kind == "practice"),
+        )
+    )
+
+
+def complete_paper(rows, count):
+    return (
+        len(rows) == count
+        and len({url.split("#")[0] for url, _ in rows}) == 1
+        and sorted(number or 0 for _, number in rows) == list(range(1, count + 1))
+    )
+
+
+@router.get("/options")
+async def options(exam_id: UUID, user: Account, db: DB):
+    exam = await public_exam(db, exam_id)
+    chapters = {}
+    sections = {}
+    papers = {}
+    rows = await db.execute(
+        bank(exam_id, user.id)
+        .with_only_columns(
+            Subject.id,
+            Subject.name,
+            Chapter.id,
+            Chapter.name,
+            Question.kind,
+            Question.year,
+            Question.source_url,
+            Question.source_number,
+        )
+        .order_by(Subject.display_order, Chapter.display_order)
+    )
+    for sid, section, cid, name, kind, year, url, number in rows:
+        sections[sid] = sections.get(sid, 0) + 1
+        entry = chapters.setdefault(
+            cid, {"id": cid, "name": section + " · " + name, "count": 0}
+        )
+        entry["count"] += 1
+        if kind == "pyq":
+            papers.setdefault(year, []).append((url, number))
+    subjects = list(await db.scalars(select(Subject).where(Subject.exam_id == exam_id)))
+    return {
+        "chapters": list(chapters.values()),
+        "mock": sum(s.weightage_marks for s in subjects) == exam.total_questions
+        and all(sections.get(s.id, 0) >= s.weightage_marks for s in subjects),
+        "years": [
+            year
+            for year, paper in papers.items()
+            if complete_paper(paper, exam.total_questions)
+        ],
+    }
+
+
 @router.get("")
 async def current(exam_id: UUID, user: Account, db: DB):
     row = await db.scalar(active(user.id, exam_id))
@@ -92,24 +161,7 @@ async def start(data: Start, user: Account, db: DB):
     now = datetime.now(UTC)
     if row:
         return view(row, now.timestamp())
-    query = (
-        select(Question, Subject.name)
-        .select_from(Question)
-        .join(Chapter, Chapter.id == Question.chapter_id)
-        .join(Subject, Subject.id == Chapter.subject_id)
-        .outerjoin(
-            ChapterMastery,
-            (ChapterMastery.chapter_id == Chapter.id)
-            & (ChapterMastery.user_id == user.id),
-        )
-        .where(
-            Question.exam_id == exam.id,
-            Subject.exam_id == exam.id,
-            Question.source_doc_id.is_(None),
-            ((Question.kind == "pyq") & Question.source_url.is_not(None))
-            | (Question.kind == "practice"),
-        )
-    )
+    query = bank(exam.id, user.id)
     if data.chapter_id and data.mode == "drill":
         query = query.where(Chapter.id == data.chapter_id)
     if data.mode == "paper":
@@ -117,20 +169,30 @@ async def start(data: Start, user: Account, db: DB):
             Question.kind == "pyq", Question.year == data.year
         ).order_by(Question.source_number)
     elif data.mode == "mock":
-        query = query.order_by(Subject.display_order, Question.id)
+        ranked = query.with_only_columns(
+            Question.id.label("qid"),
+            Subject.weightage_marks.label("quota"),
+            func.row_number()
+            .over(partition_by=Subject.id, order_by=Question.id)
+            .label("position"),
+        ).subquery()
+        query = (
+            query.join(ranked, ranked.c.qid == Question.id)
+            .where(ranked.c.position <= ranked.c.quota)
+            .order_by(Subject.display_order, Question.id)
+        )
     else:
         query = query.order_by(
             ChapterMastery.mastery_score.asc().nullsfirst(), Question.id
         )
     count = {"drill": 10, "sprint": 8}.get(data.mode, exam.total_questions)
-    rows = (await db.execute(query.limit(count))).all()
+    rows = (await db.execute(query.limit(count + int(data.mode == "paper")))).all()
     if not rows or (data.mode != "drill" and len(rows) < count):
         raise HTTPException(
             409, "Insufficient verified questions. Choose a short drill."
         )
-    if data.mode == "paper" and (
-        len({q.source_url.split("#")[0] for q, _ in rows}) != 1
-        or [q.source_number for q, _ in rows] != list(range(1, count + 1))
+    if data.mode == "paper" and not complete_paper(
+        [(q.source_url, q.source_number) for q, _ in rows], count
     ):
         raise HTTPException(409, "Incomplete source paper")
     if data.mode == "mock":

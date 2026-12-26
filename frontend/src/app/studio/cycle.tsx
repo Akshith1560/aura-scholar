@@ -2,6 +2,11 @@
 import { useEffect, useState, useCallback } from "react";
 import type { client } from "../../lib/studio";
 type Props = { request: ReturnType<typeof client>; exam: string };
+type Options = {
+  chapters: { id: string; name: string; count: number }[];
+  mock: boolean;
+  years: number[];
+};
 type Item = {
   kind: "pyq" | "practice";
   section: string;
@@ -48,6 +53,18 @@ function Clock({ quiz, expire }: { quiz: Session; expire: () => void }) {
 }
 
 export function Drill({ request, exam }: Props) {
+  const [options, configure] = useState<Options>();
+  const [chapter, choose] = useState("");
+  useEffect(() => {
+    const ac = new AbortController();
+    request("/quizzes/options?exam_id=" + exam, undefined, ac.signal)
+      .then((r) => r.json())
+      .then(configure)
+      .catch(() => {
+        /* Mixed drills remain available. */
+      });
+    return () => ac.abort();
+  }, [request, exam]);
   const [quiz, set] = useState<Session | null>();
   const [busy, wait] = useState(false);
   const [error, fail] = useState("");
@@ -74,7 +91,8 @@ export function Drill({ request, exam }: Props) {
             })
           : await request("/quizzes", {
               exam_id: exam,
-              mode: action === "sprint" ? "sprint" : "drill",
+              mode: action === "start" ? "drill" : action,
+              ...extra,
             });
         set(await r.json());
       } catch (e) {
@@ -109,6 +127,19 @@ export function Drill({ request, exam }: Props) {
       {quiz === null && (
         <>
           <h2>Timed drill</h2>
+          {options && (
+            <label>
+              Drill focus
+              <select value={chapter} onChange={(e) => choose(e.target.value)}>
+                <option value="">Mixed · up to 10 questions</option>
+                {options.chapters.map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.name} ({c.count})
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <p>
             Allow 54 seconds per question. Each correct answer earns one mark.
             Answers save as you go.
@@ -116,13 +147,33 @@ export function Drill({ request, exam }: Props) {
           <button
             disabled={busy}
             className="primary"
-            onClick={() => change("start")}
+            onClick={() => change("start", { chapter_id: chapter || null })}
           >
             Start timed drill
           </button>
           <button disabled={busy} onClick={() => change("sprint")}>
             Sprint · 8 questions in 5 minutes
           </button>
+          {options?.mock && (
+            <button disabled={busy} onClick={() => change("mock")}>
+              Full mock · 180 min
+            </button>
+          )}
+          {options?.years.map((year) => (
+            <button
+              key={year}
+              disabled={busy}
+              onClick={() => change("paper", { year })}
+            >
+              {year} paper
+            </button>
+          ))}
+          {options && !options.mock && (
+            <p>
+              Full mocks unlock when all four sections have enough questions for
+              a 200-question exam.
+            </p>
+          )}
         </>
       )}
       {quiz &&
@@ -191,6 +242,25 @@ export function Drill({ request, exam }: Props) {
                 >
                   {item.marked ? "Unmark" : "Mark for review"}
                 </button>
+                <div role="group" aria-label="Sections">
+                  {Array.from(new Set(quiz.items.map((q) => q.section))).map(
+                    (section) => (
+                      <button
+                        key={section}
+                        aria-pressed={item.section === section}
+                        onClick={() =>
+                          save({
+                            target: quiz.items.findIndex(
+                              (q) => q.section === section,
+                            ),
+                          })
+                        }
+                      >
+                        {section}
+                      </button>
+                    ),
+                  )}
+                </div>
                 <div role="group" aria-label="Question navigator">
                   {quiz.items.map((q, i) => (
                     <button

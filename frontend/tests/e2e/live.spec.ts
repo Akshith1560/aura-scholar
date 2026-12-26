@@ -46,8 +46,8 @@ test("private studio signs in, streams a reply and signs out", async ({
   await page.getByLabel("Include matching private notes").check();
   await page.getByRole("button", { name: "Send question" }).click();
   await expect(page.getByText("What is the current?")).toBeVisible();
-  await expect(page.locator(".math .katex")).toBeVisible({timeout:15000});
-  await expect(page.locator(".diagram img")).toBeVisible({timeout:15000});
+  await expect(page.locator(".math .katex")).toBeVisible({ timeout: 15000 });
+  await expect(page.locator(".diagram img")).toBeVisible({ timeout: 15000 });
   expect(linked).toBe(true);
   await page.getByText("Source [1] · page 3").click();
   await expect(page.getByText("Voltage")).toBeVisible();
@@ -90,6 +90,12 @@ test("signed-in learner completes a drill, diagnoses a mistake and rates a card"
     if (path === "exams")
       return reply([{ id: exam, code: "TG-ECET-2027-ECE" }]);
     if (path === "auth/me") return reply({ name: "Learner" });
+    if (path === "quizzes/options")
+      return reply({
+        chapters: [{ id: "motion", name: "Motion", count: 1 }],
+        mock: false,
+        years: [],
+      });
     if (path === "quizzes")
       return reply(request.method() === "GET" ? null : quiz);
     if (path === "quizzes/a") {
@@ -140,6 +146,7 @@ test("signed-in learner completes a drill, diagnoses a mistake and rates a card"
   await page.goto("/practice");
   const click = (name: string) =>
     page.getByRole("button", { name, exact: true }).click();
+  await page.getByLabel("Drill focus").selectOption("motion");
   await click("Start timed drill");
   await click("A · Volt");
   await click("Pause");
