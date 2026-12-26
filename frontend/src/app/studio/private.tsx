@@ -1,4 +1,6 @@
 "use client";
+import dynamic from "next/dynamic";
+const Rich = dynamic(() => import("./rich"));
 import { useState, useEffect, useMemo, useRef, type FormEvent } from "react";
 import {
   client,
@@ -564,7 +566,15 @@ function Tutor({ request, exam }: { request: Api; exam: string }) {
       {[...history, ...(partial ? [partial] : [])].map((m, i) => (
         <article key={i}>
           <h3>{m.role === "user" ? "You" : "Aura"}</h3>
-          <p>{m.content}</p>
+          {m.role === "assistant" &&
+          m !== partial &&
+          ["$$", "\\(", "```mermaid"].some((token) =>
+            m.content.includes(token),
+          ) ? (
+            <Rich text={m.content} />
+          ) : (
+            <p>{m.content}</p>
+          )}
           {m.citations.map((c) => (
             <details key={c.number}>
               <summary>

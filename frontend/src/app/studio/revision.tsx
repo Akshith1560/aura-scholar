@@ -1,4 +1,6 @@
 "use client";
+import dynamic from "next/dynamic";
+const Trends = dynamic(() => import("./trends"), { ssr: false });
 import { useEffect, useState } from "react";
 import type { client } from "../../lib/studio";
 type Mistake = {
@@ -10,6 +12,7 @@ type Mistake = {
 };
 type Card = { id: string; front: string; back: string; reps: number };
 type Report = {
+  projection?: { score: number; maximum: number; readiness: number } | null;
   history: { id: string; at: string; score: number; total: number }[];
   unassessed: number;
   priorities: {
@@ -88,6 +91,14 @@ export function Revision({ request, exam, screen }: Props) {
             {data.unassessed} units still need assessment. Drill results cover
             only the questions attempted.
           </p>
+          {data.projection && (
+            <p>
+              Estimated score · {data.projection.score.toFixed(1)} /{" "}
+              {data.projection.maximum} ·{" "}
+              {Math.round(data.projection.readiness * 100)}% readiness
+            </p>
+          )}
+          {data.history.length > 1 && <Trends results={data.history} />}
           <h3>Recent results</h3>
           {!data.history.length && (
             <p>Finish a drill to see your first result.</p>

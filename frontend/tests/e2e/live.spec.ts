@@ -29,7 +29,7 @@ test("private studio signs in, streams a reply and signs out", async ({
       linked = route.request().postDataJSON().use_documents;
       return route.fulfill({
         contentType: "text/event-stream",
-        body: 'event: context\ndata: {"citations":[{"number":1,"page":3,"excerpt":"Voltage"}]}\n\nevent: delta\ndata: {"text":"What is the current?"}\n\nevent: done\ndata: {}\n\n',
+        body: 'event: context\ndata: {"citations":[{"number":1,"page":3,"excerpt":"Voltage"}]}\n\nevent: delta\ndata: {"text":"What is the current? $$I=V/R$$\\n```mermaid\\nflowchart TD\\nA[Voltage] --> B[Current]\\n```"}\n\nevent: done\ndata: {}\n\n',
       });
     }
     return route.abort();
@@ -46,6 +46,8 @@ test("private studio signs in, streams a reply and signs out", async ({
   await page.getByLabel("Include matching private notes").check();
   await page.getByRole("button", { name: "Send question" }).click();
   await expect(page.getByText("What is the current?")).toBeVisible();
+  await expect(page.locator(".math .katex")).toBeVisible({timeout:15000});
+  await expect(page.locator(".diagram img")).toBeVisible({timeout:15000});
   expect(linked).toBe(true);
   await page.getByText("Source [1] · page 3").click();
   await expect(page.getByText("Voltage")).toBeVisible();
