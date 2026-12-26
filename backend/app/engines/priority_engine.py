@@ -1,4 +1,4 @@
-from collections import Counter
+from collections import Counter, deque
 from collections.abc import Sequence
 from dataclasses import dataclass
 from math import isfinite
@@ -37,12 +37,32 @@ class Priority:
     reasons: tuple[str, ...]
 
 
+def _assert_acyclic(chapters: Sequence[Chapter]) -> None:
+    indegree = {c.name: len(set(c.prerequisites)) for c in chapters}
+    dependents: dict[str, list[str]] = {c.name: [] for c in chapters}
+    for c in chapters:
+        for prereq in set(c.prerequisites):
+            dependents[prereq].append(c.name)
+    queue = deque(name for name, deg in indegree.items() if deg == 0)
+    visited = 0
+    while queue:
+        current = queue.popleft()
+        visited += 1
+        for nxt in dependents[current]:
+            indegree[nxt] -= 1
+            if indegree[nxt] == 0:
+                queue.append(nxt)
+    if visited != len(chapters):
+        raise ValueError("Circular prerequisite dependency detected")
+
+
 def rank(chapters: Sequence[Chapter]) -> list[Priority]:
     names = {c.name for c in chapters}
     if len(names) != len(chapters) or any(
         c.name in c.prerequisites or not set(c.prerequisites) <= names for c in chapters
     ):
         raise ValueError("Use unique chapter keys and known prerequisites")
+    _assert_acyclic(chapters)
     needed = Counter(p for c in chapters for p in set(c.prerequisites))
     result = []
     for c in chapters:

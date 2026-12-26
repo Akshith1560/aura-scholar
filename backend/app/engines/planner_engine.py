@@ -64,6 +64,8 @@ def rebalance(
             if block.day == day:
                 if block.duration_min <= 0:
                     raise ValueError("Invalid completed time")
+                if block.mode not in allocation:
+                    raise ValueError("Unknown study mode")
                 if block.mode == "learn" and block.chapter in remaining:
                     remaining[block.chapter] -= block.duration_min
                     if remaining[block.chapter] <= 0:

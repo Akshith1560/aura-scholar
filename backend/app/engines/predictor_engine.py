@@ -25,7 +25,7 @@ def predict(chapters: Sequence[Chapter], target: float, questions: int) -> Proje
     ):
         raise ValueError("Invalid blueprint or target")
     score = fsum(c.marks * c.mastery * c.recall for c in chapters)
-    p = score / maximum
+    p = min(1.0, max(0.0, score / maximum))
     z = 1.96
     divisor = 1 + z * z / questions
     center = (p + z * z / (2 * questions)) / divisor

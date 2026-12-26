@@ -110,3 +110,39 @@ def test_completed_and_due():
     assert plan[-1].mode == "review" and plan[-1].chapter == "B"
     with pytest.raises(ValueError):
         rebalance(day, end, queue, 1, 1, completed=[Block(day, "A", "learn", -1, "")])
+
+
+def test_prerequisite_cycle_detection():
+    x = Chapter("X", 20, 0.5, 0.5, 1, prerequisites=("Y",))
+    y = Chapter("Y", 20, 0.5, 0.5, 1, prerequisites=("X",))
+    with pytest.raises(ValueError, match="Circular prerequisite"):
+        rank([x, y])
+
+    c1 = Chapter("C1", 10, 0.5, 0.5, 1, prerequisites=("C3",))
+    c2 = Chapter("C2", 10, 0.5, 0.5, 1, prerequisites=("C1",))
+    c3 = Chapter("C3", 10, 0.5, 0.5, 1, prerequisites=("C2",))
+    with pytest.raises(ValueError, match="Circular prerequisite"):
+        rank([c1, c2, c3])
+
+
+def test_rebalance_rejects_unknown_completed_mode():
+    from app.engines.planner_engine import Block
+
+    queue = rank([a, b])
+    with pytest.raises(ValueError, match="Unknown study mode"):
+        rebalance(
+            day,
+            end,
+            queue,
+            2,
+            1,
+            completed=[Block(day, "A", "invalid_mode", 15, "")],
+        )
+
+
+def test_predict_full_mastery_boundary():
+    perfect = Chapter("P", 100, 1.0, 1.0, 1)
+    proj = predict([perfect], 100, 100)
+    assert proj.readiness == 1.0
+    assert proj.gap == 0
+    assert 0 <= proj.interval[0] <= proj.interval[1] <= 100
