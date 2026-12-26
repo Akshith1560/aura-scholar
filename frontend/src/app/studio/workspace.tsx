@@ -1,4 +1,5 @@
 "use client";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { branches } from "../catalogue";
 import { Preferences } from "../preferences";
@@ -7,6 +8,7 @@ import questions from "../../lib/practice.json";
 import syllabus from "../../lib/syllabus.json";
 
 export function Studio({ branch, api }: { branch: string; api?: string }) {
+  const path = usePathname();
   const [selected, set] = useState(branches.find((b) => b === branch) ?? "ECE");
   return (
     <>
@@ -25,6 +27,12 @@ export function Studio({ branch, api }: { branch: string; api?: string }) {
       </header>
       <small>TG ECET · {selected}</small>
       <h1>{api ? "Study studio" : "Practice set"}</h1>
+      {!api && !["/studio", "/practice"].includes(path) && (
+        <p>
+          Demo mode includes public practice. Sign-in, personal results and
+          private tools require a live API.
+        </p>
+      )}
       {api ? (
         <PrivateStudio key={selected} api={api} branch={selected} />
       ) : (

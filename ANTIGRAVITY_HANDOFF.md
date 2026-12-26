@@ -18,6 +18,29 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-26 · Phases 5–7
+
+Work continued on milestones/study-workspace from main 58db857 after PR #1 merged. Check the remote branch and merge status before switching. If this branch is still under review, use it for the complete workspace. No manual transfer is needed.
+
+| Date | Revision | Implementation |
+|---|---|---|
+| 2026-12-22 | 58db857 | Alembic 005, locked attempt updates, server grading, private mistake history, chapter mastery and FSRS state. |
+| 2026-12-26 | e8c3218, 253802a, f38cbf4 | Next.js study routes, goal setup with Indian calendar dates, focus timer, offline practice and Playwright flows. |
+| 2026-12-26 | 959fc33, 11a59a1 | Lazy KaTeX, strict Mermaid flowcharts and Recharts. Unsupported markup stays readable. |
+| 2026-12-26 | ecfafe6, 603d0d7 | Seeded original questions and enabled chapter selection, section navigation and five-minute sprints. The GET /api/v1/quizzes/options response controls which complete exams appear. |
+| 2026-12-26 | 65a3006 | Added owner-scoped chapter results, recall forecasts, missed-question timing and cause counts. |
+
+Run the setup and clean checkout checks below. Apply the migration and reseed existing installations before opening the new UI.
+
+```sh
+(cd backend && uv run alembic upgrade head && uv run python -m app.seeds.tg_ecet_seed)
+(cd frontend && export NEXT_PUBLIC_DEMO_MODE=false NEXT_PUBLIC_API_URL=http://127.0.0.1:3100 TEST_PRIVATE=1 && pnpm build && pnpm test:e2e)
+```
+
+The second command tests a simulated private API. Rebuild with the intended environment before serving. [Sprint CI](https://github.com/Akshith1560/aura-scholar/actions/runs/51922852408) passed the seeded PostgreSQL suite and both browser modes. [Lighthouse](https://github.com/Akshith1560/aura-scholar/actions/runs/51922852457) passed for the planner. Check the latest workflow run for later commits. Local testing also passed 18 Python tests with five database cases skipped and eight frontend unit tests.
+
+Private data stays out of the offline cache. Download remaining focus blocks for offline reading. Focus timer state resets on reload. Live exam answers are saved on each action. The server counts elapsed time until a pause and finalizes expired attempts on the next sync. Do not trust client time for grading. Screen changes can interrupt active browser speech or streaming. No production deployment or verification with external provider credentials was performed.
+
 ## 2026-12-21 · Phase 4
 
 Open /studio?branch=CSE for a four-question drill with feedback and retry. The private studio replaces the drill when built with NEXT_PUBLIC_DEMO_MODE=false and NEXT_PUBLIC_API_URL pointing to the API origin. Use the account and worker setup below. Use same-site HTTPS origins for cookie sessions in staging. This phase reuses existing database tables.
@@ -66,7 +89,7 @@ docker compose up --build -d
 curl --retry 15 --retry-all-errors --retry-delay 3 -fsS http://localhost:18000/health
 ```
 
-The container applies Alembic through 004, seeds the public catalogue and starts the worker. Open http://localhost:18000/docs for the API contract. The public catalogue works without a JWT secret. Private routes return 503 when it is missing. Use HTTPS with same-site frontend and API origins for secure cookies and set CORS_ORIGINS to the exact frontend origin. Separate vercel.app and onrender.com origins are cross-site. Put a reverse proxy in front or use sibling custom domains before wiring browser credentials.
+The container applies Alembic through 005, seeds the public catalogue and starts the worker. Open http://localhost:18000/docs for the API contract. The public catalogue works without a JWT secret. Private routes return 503 when it is missing. Use HTTPS with same-site frontend and API origins for secure cookies and set CORS_ORIGINS to the exact frontend origin. Separate vercel.app and onrender.com origins are cross-site. Put a reverse proxy in front or use sibling custom domains before wiring browser credentials.
 
 1. Register with name, email and a 12–256 character password at POST /api/v1/auth/register. Login creates a 15-minute access JWT and a 14-day HttpOnly refresh cookie. POST /refresh consumes the previous credential. POST /logout revokes the active session. The optional /magic-link endpoint emails a code for existing accounts. POST /verify consumes it within ten minutes. Set RESEND_API_KEY and EMAIL_FROM to enable delivery.
 2. Find an exam UUID with GET /api/v1/exams. Send multipart file, exam_id and doc_type to POST /api/v1/ingestion/upload. Use notes, textbook, syllabus or pyq. Maximum 8 MiB, 40 unlocked PDF pages, 300,000 characters. Start with a UTF-8 text file. Poll GET /api/v1/ingestion/jobs/{job_id} every few seconds. Retry failed jobs with POST /api/v1/ingestion/jobs/{job_id}/retry.
@@ -94,7 +117,7 @@ Use a disposable PostgreSQL database for the integration suite. It creates test 
 
 ### Next work for Antigravity
 
-1. Implement the Phase 5 simulator and review API. Start with timed attempts, owner isolation, server grading and repeat submission tests. Keep the four-question demo separate.
+1. Source and review enough questions to unlock exact year papers and 200-question mocks. The mixed drill currently draws ten of eleven per branch. Keep original practice separate from historical metrics.
 2. Before accepting public uploads, add a proxy body-size limit, sandboxed parsing, malware screening, retention/deletion controls and shared rate limits. Current throttling is per process. Review cross-site deployment, provider consent and costs. Test real PDFs with mixed image and text pages. Do not promote extracted candidates without review.
-3. Connect persisted mastery and FSRS state to the authenticated planner. Add safe math rendering and verify live citations with synthetic documents. Frontend Phase 4 starts motion primitives. Refer to the briefs for their distinct phase numbers.
+3. Use persisted mastery in the focus planner, validate full mock timing and section quotas with a complete bank, and verify external services on staging. Review the independent hardening branches before merging them.
 4. Keep this file dated. Record actual command results, migration changes and any configuration changes before handing off again.

@@ -9,7 +9,10 @@
 - [ ] Verify external providers on staging
 - [x] Account, document and practice screens
 - [x] Phase 4 streaming tutor and optional cited search
-- [ ] Add math rendering and integrate persisted mastery and review state
-- [ ] Phase 5 simulator and review APIs
-- [ ] Phase 6 dashboard and offline PWA
-- [ ] Phase 7 end-to-end verification and deployment review
+- [x] Math and flowchart rendering, persisted mastery and review analytics
+- [x] Phase 5 simulator and review APIs
+- [ ] Verify full-length paper and mock flows with complete question banks
+- [x] Phase 6 study dashboard, focus planner and public offline practice
+- [ ] Personalize focus blocks with mastery data and validate installation on physical devices
+- [x] Phase 7 automated browser checks, production builds and deployment guide
+- [ ] Verify production-like staging with same-site HTTPS, real storage and provider credentials

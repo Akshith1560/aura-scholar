@@ -79,8 +79,17 @@ The Python functions under `backend/app/engines` calculate mastery, recall, revi
 
 Select **Appearance** in the planner header to change theme or header transparency. Preferences stay in the current browser. High contrast and system settings that reduce transparency override the glass effect.
 
-Select **Explore in 3D** in Exam breakdown to load the interactive ring. The flat version remains available without WebGL2 or with reduced motion. See the [Phase 4 handoff](ANTIGRAVITY_HANDOFF.md) for private API setup, key handling, service boundaries, tests and the continuation plan.
+Select **Explore in 3D** in Exam breakdown to load the interactive ring. The flat version remains available without WebGL2 or with reduced motion. See the [Antigravity handoff](ANTIGRAVITY_HANDOFF.md) for private API setup, key handling, service boundaries, tests and the continuation plan.
 
 ## Study studio
 
 Open /studio?branch=CSE to try four adapted past-paper questions with explanations and a score. Demo mode works without credentials. Live mode opens the private workspace for accounts, uploads, search and six tutor modes. Review the [setup and privacy notes](ANTIGRAVITY_HANDOFF.md) before using real data.
+
+## Study cycle and deployment checks
+
+- Set up a branch, study date and daily budget at /onboarding. The /planner timer uses blocks of up to 25 minutes. Redistribute untouched blocks or save the remaining schedule as text. Open /syllabus for the catalogue.
+- In live mode, use /practice for a timed mixed drill, a chapter drill or an eight-question sprint. Each branch has four adapted examples and seven original exercises. A complete 200-question mock needs the full distribution of subjects. A year paper also needs one complete numbered source. Neither dataset ships here.
+- After submitting, open /mistakes to diagnose missed questions, /flashcards for FSRS reviews and /analytics for performance and estimates. Use /tutor for explanations and /library for uploads.
+- Production builds on HTTPS or localhost register a service worker. After the first successful install, an offline navigation opens /offline. The cache holds only the public practice sheet. Private tools and sync require a connection.
+
+Before deploying a live build, back up the database. Apply Alembic through 005 and rerun the seed using the direct database connection. The seed is idempotent. Use same-site HTTPS subdomains for the API and frontend, set a stable JWT_SECRET on the server, and configure private storage before enabling uploads. Test /health, sign-in, a drill, a repeated submission, card review and logout with staging accounts. Verify that a second account cannot see the first account’s history. Keep the previous build available for rollback. Retain the additive schema on rollback to preserve review steps and saved attempts.

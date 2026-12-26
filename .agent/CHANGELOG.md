@@ -14,3 +14,6 @@ Added Argon2 accounts, access cookies, rotating server sessions, email OTPs, pri
 
 ## 2026-12-21 · Study studio
 Added the streaming tutor API in 259d8d8 and the demo and private studio in f65d530. Fixed Playwright interception in f449280. Added blank question feedback, request status and a voice privacy notice. See ANTIGRAVITY_HANDOFF.md for verification and remaining work.
+
+## 2026-12-26 · Timed study and review
+Added timed and chapter practice, FSRS review, measured performance and recall charts, focus planning, public offline practice and tutor math and diagrams. Apply migration 005 and reseed. See ANTIGRAVITY_HANDOFF.md for revisions and verification.

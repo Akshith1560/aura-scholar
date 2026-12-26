@@ -80,6 +80,17 @@ export function Focus({
           {m} min
         </div>
       ))}
+      <a
+        download={"focus-" + branch + ".txt"}
+        href={
+          "data:text/plain;charset=utf-8," +
+          encodeURIComponent(
+            blocks.map((m, i) => names[i] + " · " + m + " min").join("\n"),
+          )
+        }
+      >
+        Save remaining blocks for offline use
+      </a>
       <p>
         Redistributing an untouched block shares its minutes across later
         subjects. This timer resets on reload.
