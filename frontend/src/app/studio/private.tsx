@@ -8,6 +8,18 @@ import {
   type Job,
 } from "../../lib/studio";
 
+import { usePathname } from "next/navigation";
+import Link from "next/link";
+import { Drill } from "./cycle";
+import { Revision } from "./revision";
+const pages = [
+  "tutor",
+  "practice",
+  "mistakes",
+  "flashcards",
+  "analytics",
+  "library",
+] as const;
 type Api = ReturnType<typeof client>;
 const modes = {
   auto: "Automatic",
@@ -45,6 +57,8 @@ export function PrivateStudio({
   api: string;
   branch: string;
 }) {
+  const pathname = usePathname();
+  const screen = pages.find((name) => pathname === "/" + name) ?? "tutor";
   const request = useMemo(() => client(api), [api]);
   const [name, setName] = useState<string | null>();
   const [exam, setExam] = useState("");
@@ -194,8 +208,26 @@ export function PrivateStudio({
         </button>
       </div>
       {error && <p role="alert">{error}</p>}
-      <Tutor request={request} exam={exam} />
-      <Library request={request} exam={exam} />
+      <nav className="study-nav" aria-label="Study tools">
+        {pages.map((page) => (
+          <Link
+            key={page}
+            href={"/" + page + "?branch=" + encodeURIComponent(branch)}
+            aria-current={page === screen ? "page" : undefined}
+          >
+            {page}
+          </Link>
+        ))}
+      </nav>
+      {screen === "tutor" ? (
+        <Tutor request={request} exam={exam} />
+      ) : screen === "library" ? (
+        <Library request={request} exam={exam} />
+      ) : screen === "practice" ? (
+        <Drill request={request} exam={exam} />
+      ) : (
+        <Revision key={screen} screen={screen} request={request} exam={exam} />
+      )}
     </>
   );
 }
