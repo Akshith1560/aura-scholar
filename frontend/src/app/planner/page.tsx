@@ -1,3 +1,4 @@
+import { daysThrough, studyDate } from "../../lib/calendar";
 import Link from "next/link";
 import { branches } from "../catalogue-options";
 import { Focus } from "./focus";
@@ -14,10 +15,7 @@ export default async function Schedule({
     Number.isInteger(value) && value >= 24 && value <= 240 && value % 8 === 0
       ? value
       : 120;
-  const days =
-    target && /^\d{4}-\d\d-\d\d$/.test(target)
-      ? Math.ceil((Date.parse(target + "T23:59:59Z") - Date.now()) / 86400000)
-      : 0;
+  const days = typeof target === "string" ? daysThrough(target, studyDate()) : 0;
   return (
     <main className="studio">
       <Link href="/">← Study planner</Link>

@@ -1,7 +1,10 @@
+import { studyDate } from "../../lib/calendar";
+import { connection } from "next/server";
 import Link from "next/link";
 import { branches } from "../catalogue-options";
 import "../studio/studio.css";
-export default function Setup() {
+export default async function Setup() {
+  await connection();
   return (
     <main className="studio">
       <Link href="/">← Study planner</Link>
@@ -22,7 +25,7 @@ export default function Setup() {
               type="date"
               name="target"
               required
-              min={new Date().toISOString().slice(0, 10)}
+              min={studyDate()}
             />
           </label>
           <label>
