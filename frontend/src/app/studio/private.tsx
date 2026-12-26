@@ -261,43 +261,59 @@ function Library({ request, exam }: { request: Api; exam: string }) {
           Refresh files
         </button>
       </form>
-      {jobs.map((j) => (
-        <p key={j.id}>
-          {j.filename} · {j.status} {j.error}
-          {j.status === "ready" && j.has_candidates && (
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() =>
-                run(async () =>
-                  setItems(
-                    (
-                      await (
-                        await request("/ingestion/jobs/" + j.id + "/candidates")
-                      ).json()
-                    ).items,
-                  ),
-                )
-              }
-            >
-              Inspect extracted questions
-            </button>
-          )}
-          {j.status === "failed" && (
-            <button
-              disabled={busy}
-              onClick={() =>
-                run(async () => {
-                  await request("/ingestion/jobs/" + j.id + "/retry", {});
-                  await reload();
-                })
-              }
-            >
-              Retry
-            </button>
-          )}
-        </p>
-      ))}
+      {jobs.length > 0 && (
+        <div className="table-scroll" role="region" aria-label="Uploaded document jobs" tabIndex={0}>
+          <table>
+            <thead>
+              <tr><th scope="col">Document</th><th scope="col">Status</th><th scope="col">Actions</th></tr>
+            </thead>
+            <tbody>
+              {jobs.map((j) => (
+                <tr key={j.id}>
+                  <th scope="row"><span>{j.filename}</span>{j.error && <small>{j.error}</small>}</th>
+                  <td><span className="job-status" data-state={j.status}>{j.status}</span></td>
+                  <td className="table-actions">
+                    {j.status === "ready" && j.has_candidates && (
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() =>
+                          run(async () =>
+                            setItems(
+                              (
+                                await (
+                                  await request("/ingestion/jobs/" + j.id + "/candidates")
+                                ).json()
+                              ).items,
+                            ),
+                          )
+                        }
+                      >
+                        Inspect extracted questions
+                      </button>
+                    )}
+                    {j.status === "failed" && (
+                      <button
+                        disabled={busy}
+                        onClick={() =>
+                          run(async () => {
+                            await request("/ingestion/jobs/" + j.id + "/retry", {});
+                            await reload();
+                          })
+                        }
+                      >
+                        Retry
+                      </button>
+                    )}
+                    {j.status !== "ready" && j.status !== "failed" && <span>Processing</span>}
+                    {j.status === "ready" && !j.has_candidates && <span>Ready</span>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
       {items && (
         <div>
           <h3>Unverified suggestions</h3>

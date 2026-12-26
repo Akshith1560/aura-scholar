@@ -11,7 +11,7 @@ export const viewport = {
 };
 const restore = `try {
  const d = document.documentElement.dataset;
- d.theme = localStorage.getItem("aura-theme") || (matchMedia("(prefers-contrast: more)").matches ? "contrast" : "dark");
+ d.theme = localStorage.getItem("aura-theme") || (matchMedia("(prefers-contrast: more)").matches ? "contrast" : "light");
  d.glass = localStorage.getItem("aura-glass") || "regular";
 } catch {}`;
 export default function Layout({ children }: { children: React.ReactNode }) {
