@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { Diagram } from "../components/spatial/diagram";
 import {
   GlassEffectContainer,
@@ -153,6 +154,14 @@ export function Planner({ config }: { config: typeof env }) {
           : "Open tutor and private library"}{" "}
         →
       </a>
+      <nav className="tools" aria-label="Study resources">
+        <Link href="/onboarding">Set a goal</Link>
+        <Link href={"/planner?branch=" + branch + "&minutes=" + minutes}>
+          Focus timer
+        </Link>
+        <Link href={"/syllabus?branch=" + branch}>Syllabus</Link>
+        <a href="/offline">Offline practice</a>
+      </nav>
       <Catalogue config={config} key={branch} branch={branch} />
       <footer>
         54 seconds per question on average · +1 for each correct answer · No

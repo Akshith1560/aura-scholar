@@ -398,3 +398,6 @@ i {
 .rotation input {
   margin: 0;
 }
+.tools { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0; }
+.tools a { color:var(--ink);background:var(--surface);border:1px solid var(--edge);border-radius:18px;min-height:46px;padding:12px 18px;font-size:15px;margin:0;flex:1 1 140px;}
+.tools a:hover { border-color:var(--tone-4); }

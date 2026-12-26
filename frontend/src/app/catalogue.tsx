@@ -5,7 +5,7 @@ import type { env } from "../lib/env";
 import fallback from "../lib/syllabus.json";
 
 type Branch = keyof typeof fallback.syllabi;
-export const branches = Object.keys(fallback.syllabi) as Branch[];
+export { branches } from "./catalogue-options";
 function demo(branch: Branch): Section[] {
   return ([branch, "Mathematics", "Physics", "Chemistry"] as const).map(
     (key) => ({

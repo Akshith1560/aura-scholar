@@ -29,3 +29,48 @@ test("mobile practice follows the branch and scores a complete set", async ({
   await page.getByRole("button", { name: "Try again" }).click();
   await expect(page.locator(".choices button").first()).toBeEnabled();
 });
+
+test("offline fallback stores only public practice", async ({
+  page,
+  context,
+}) => {
+  await page.goto("/");
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  try {
+    await page.goto("/practice");
+    await expect(
+      page.getByRole("heading", { name: "Offline practice" }),
+    ).toBeVisible();
+    await page.locator("summary").first().click();
+    await expect(page.locator("details p").first()).toBeVisible();
+    const paths = await page.evaluate(async () =>
+      (await (await caches.open("aura-public-drills-1")).keys()).map(
+        (r) => new URL(r.url).pathname,
+      ),
+    );
+    expect(paths).toEqual(["/offline"]);
+  } finally {
+    await context.setOffline(false);
+  }
+});
+
+test("goal setup keeps the branch and redistributes focus time", async ({
+  page,
+}) => {
+  await page.goto("/onboarding");
+  await page.getByLabel("Diploma branch").selectOption("CSE");
+  await page.getByLabel("Target date").fill("2099-01-01");
+  await page.getByText("Build schedule").click();
+  await expect(
+    page.getByRole("heading", { name: "CSE Engineering" }),
+  ).toBeVisible();
+  await page.getByText("Redistribute block").click();
+  await expect(page.locator("meter").first()).toHaveAttribute("value", "35");
+  await page.getByText("Start focus").click();
+  await page.getByRole("button", { name: "Pause" }).click();
+  await page.getByText("Take a diagnostic drill").click();
+  await expect(page.getByLabel("Diploma branch")).toHaveValue("CSE");
+});

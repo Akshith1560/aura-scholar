@@ -1,3 +1,4 @@
+import { Install } from "./install";
 import "./style.css";
 export const metadata = {
   description:
@@ -20,7 +21,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: restore }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <Install />
+        {children}
+      </body>
     </html>
   );
 }
