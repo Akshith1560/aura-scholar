@@ -6,7 +6,7 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 The 14 practice tracks share 36 distinct questions. There are 23 original items and 13 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 2,358 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 92 GATE papers with consecutive numbers 1–65. Of those 5,980 entries, 5,930 have automatic response checks, 42 are marked MTA and eight require manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 2,358 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 94 GATE papers with consecutive numbers 1–65. Of those 6,110 entries, 6,060 have automatic response checks, 42 are marked MTA and eight require manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
