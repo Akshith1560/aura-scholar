@@ -50,7 +50,7 @@ export type Paper = {
   url: string;
   key?: string;
   pages?: number[];
-  answers?: string[];
+  answers?: (string | null)[];
 };
 export function searchPapers(papers: Paper[], params: URLSearchParams) {
   const exam = params.get("exam"),

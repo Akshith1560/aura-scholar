@@ -54,7 +54,8 @@ test("exam library reveals methods and finds a past-paper page", async ({
   await page.getByText("Check a response against the key").click();
   await page
     .getByRole("combobox", { name: "Question", exact: true })
-    .selectOption("2");
+    .selectOption({ label: "3" });
+  await expect(page.getByText("Read Q3")).toBeVisible();
   await page.getByLabel("One letter, A to D").fill("C");
   await page.getByText("Check response", { exact: true }).click();
   await expect(page.getByText("Correct · C")).toBeVisible();
