@@ -223,3 +223,29 @@
   max-width: 100%;
   min-width: 0;
 }
+
+.paper-solver {
+  margin-block: 1rem;
+}
+.paper-solver :is(input, textarea) {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 12px;
+  padding: 0.7rem;
+  margin: 0.4rem 0 1rem;
+}
+.paper-solver button,
+.paper-solver a {
+  text-decoration: underline;
+}
+.paper-solver [role="status"] {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+  margin-top: 1rem;
+}

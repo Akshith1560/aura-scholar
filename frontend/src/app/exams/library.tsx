@@ -1,4 +1,5 @@
 "use client";
+import { Solver } from "./solver";
 import { Mental } from "./mental";
 import { readPack } from "../../lib/exams/import";
 import { KeyCheck } from "./key-check";
@@ -20,10 +21,12 @@ import {
 import tracks from "../../lib/exams/tracks.json";
 
 export default function Library({
+  api,
   years,
   indexed,
   total,
 }: {
+  api?: string;
   years: number[];
   indexed: number;
   total: number;
@@ -76,6 +79,9 @@ export default function Library({
           </a>
         )}
       </section>
+      {api && !pack && (
+        <Solver key={id} api={api} initial={track?.name ?? ""} />
+      )}
       <div className="mode-switch">
         <button
           aria-pressed={tab === "practice"}
@@ -303,6 +309,7 @@ function Archive({
   indexed: number;
 }) {
   const [exam, setExam] = useState(initial);
+  const [kind, setKind] = useState("");
   const [year, setYear] = useState("");
   const [q, search] = useState("");
   const [offset, page] = useState(0);
@@ -310,6 +317,7 @@ function Archive({
   const params = new URLSearchParams({
     exam,
     year,
+    kind,
     q,
     offset: String(offset),
   }).toString();
@@ -376,10 +384,24 @@ function Archive({
             <option key={y}>{y}</option>
           ))}
         </select>
+        <select
+          aria-label="Paper type"
+          value={kind}
+          onChange={(e) => {
+            setKind(e.target.value);
+            change();
+          }}
+        >
+          <option value="">All paper types</option>
+          <option value="indexed">Interactive answer checks</option>
+          <option value="Third-party copy">Third-party copies</option>
+          <option value="Memory-based">Memory-based</option>
+          <option value="practice">Practice tests</option>
+        </select>
         <input
           type="search"
           aria-label="Paper subject"
-          placeholder="Search subject or paper"
+          placeholder="Subject, paper or publisher"
           value={q}
           onChange={(e) => {
             search(e.target.value);
@@ -409,6 +431,12 @@ function Archive({
                 {labels[p.exam]} {p.year || "· Practice"}
               </small>
               <h3>{p.title}</h3>
+              {p.publisher && (
+                <p>
+                  {p.publisher} · {p.material} · check against the exam
+                  authority
+                </p>
+              )}
               <a href={p.url} target="_blank" rel="noreferrer">
                 Open PDF ↗
               </a>
