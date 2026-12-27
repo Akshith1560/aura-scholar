@@ -127,12 +127,18 @@ async def finish(db, row, p, now):
     row.completed_at = now
     row.score = 0
     outcomes = {}
-    for item in p["items"]:
-        correct = item["key"] == item["choice"]
+    for i, item in enumerate(p["items"]):
+        choice = item.get("choice")
+        if choice is None:
+            # Unanswered: zero exam credit, and never incorrect knowledge
+            # evidence (no mistake log, no flashcard, no mastery or weak-topic
+            # entry). Only answered questions contribute evidence.
+            continue
+        correct = item["key"] == choice
         row.score += int(correct)
         item["trap"] = not correct and item["time"] > 120
         db.add(AttemptAnswer(attempt_id=row.id, question_id=UUID(item["id"]),
-                             selected_option=item["choice"], is_correct=correct,
+                             position=i, selected_option=choice, is_correct=correct,
                              time_spent_sec=round(item["time"])))
         if not correct:
             await record_miss(db, row.user_id, item, now)
