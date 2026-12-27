@@ -33,11 +33,11 @@ export function KeyCheck({ paper }: { paper: Paper }) {
         <label>
           Question
           <select
-            value={index+1}
-            onChange={(e) => change(Number(e.target.value)-1)}
+            value={index + 1}
+            onChange={(e) => change(Number(e.target.value) - 1)}
           >
             {paper.pages.map((_, i) => (
-              <option value={i+1} key={i}>
+              <option value={i + 1} key={i}>
                 {i + 1}
               </option>
             ))}

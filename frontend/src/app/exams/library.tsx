@@ -1,4 +1,5 @@
 "use client";
+import { Mental } from "./mental";
 import { readPack } from "../../lib/exams/import";
 import { KeyCheck } from "./key-check";
 import Link from "next/link";
@@ -100,6 +101,7 @@ export default function Library({
         <Drill key={track.id} items={set} />
       ) : (
         <>
+          <Mental />
           <label className="exam-search">
             <Search aria-hidden="true" size={20} />
             <input

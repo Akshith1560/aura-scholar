@@ -73,3 +73,13 @@ test("loads an example locally and clears it on reload", async ({ page }) => {
   await page.reload();
   await expect(page.getByText(/Local practice file/)).toHaveCount(0);
 });
+
+test("mental maths trainer explains carrying", async ({ page }) => {
+  await page.goto("/exams");
+  await page.getByText(/Vedic-style mental maths/).click();
+  await page.getByLabel("Technique").selectOption({ label: "Multiply by 11" });
+  await page.getByLabel("57 × 11").fill("627");
+  await page.getByText("Check calculation").click();
+  await expect(page.getByRole("status")).toContainText("Correct");
+  await expect(page.getByRole("status")).toContainText("6 hundreds");
+});

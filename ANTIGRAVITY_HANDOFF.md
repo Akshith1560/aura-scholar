@@ -18,6 +18,15 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-27 · Multi-exam library
+
+Start from feature/exam-library if it is still under review. It builds on main 13ea816 and keeps the current design. PR #2 and the separate backend hardening work have independent histories. Resolve overlaps in the planner and studio when combining branches.
+
+- 8b92dfe introduced /exams, server-side paper filtering, local question packs, worked shortcuts and a tutor instruction to explain when a shortcut applies.
+- 5344c6e added AP EAPCET and JEE Main paper links. d858647 aligned the GATE question selector with printed question numbers and added a reproducible page and key indexer.
+- The mental maths trainer generates examples for six techniques. Content, tests and source updates are documented in [EXAM_LIBRARY.md](EXAM_LIBRARY.md). No database migration or additional dependencies are needed.
+- Next, review the ungraded GATE rows, source additional official releases for uncovered tracks and validate new syllabi and scoring rules before enabling cross-exam planning. Keep practice tests distinct from administered papers.
+
 ## 2026-12-21 · Phase 4
 
 Open /studio?branch=CSE for a four-question drill with feedback and retry. The private studio replaces the drill when built with NEXT_PUBLIC_DEMO_MODE=false and NEXT_PUBLIC_API_URL pointing to the API origin. Use the account and worker setup below. Use same-site HTTPS origins for cookie sessions in staging. This phase reuses existing database tables.

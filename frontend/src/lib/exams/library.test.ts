@@ -89,3 +89,17 @@ test("GATE scoring handles single, multiple and numerical keys", () => {
         expect(matches(k, k.slice(4).split(" to ")[0])).toBe(true);
   }
 });
+
+import { example, methods } from "./mental";
+test("all mental arithmetic examples give the advertised result", () => {
+  methods.forEach((_, i) => {
+    for (let step = 0; step < 19; step++) {
+      const { prompt, value } = example(i, step);
+      const numbers = prompt.match(/\d+/g)!.map(Number);
+      const expected = prompt.includes("²")
+        ? numbers[0] ** 2
+        : (numbers[0] * numbers[1]) / (prompt.includes("%") ? 100 : 1);
+      expect(value).toBe(expected);
+    }
+  });
+});
