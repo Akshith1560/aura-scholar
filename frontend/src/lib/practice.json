@@ -3,17 +3,29 @@
     "section": "Mathematics",
     "number": 3,
     "stem": "Solve x+y+z=6, x−y+z=2 and 2x+y−z=1. What is yz/x?",
-    "options": ["1/6", "3/2", "6", "3"],
+    "options": [
+      "1/6",
+      "3/2",
+      "6",
+      "3"
+    ],
     "answer": 2,
-    "solution": "Subtracting the second equation from the first gives y=2. Then x+z=4 and 2x−z=−1, so x=1 and z=3. Thus yz/x=6."
+    "solution": "Subtracting the second equation from the first gives y=2. Then x+z=4 and 2x−z=−1, so x=1 and z=3. Thus yz/x=6.",
+    "shortcut": "Subtract the first two equations to eliminate x and z together."
   },
   {
     "section": "Physics",
     "number": 52,
     "stem": "A constant force (2,3,7) N moves an object through (2,3,5) m. Find the work in joules.",
-    "options": ["30", "40", "48", "25"],
+    "options": [
+      "30",
+      "40",
+      "48",
+      "25"
+    ],
     "answer": 2,
-    "solution": "Work is the dot product of force and displacement. 2×2 + 3×3 + 7×5 = 48 J."
+    "solution": "Work is the dot product of force and displacement. 2×2 + 3×3 + 7×5 = 48 J.",
+    "shortcut": "Multiply matching components only. Work is a scalar dot product."
   },
   {
     "section": "Chemistry",
@@ -26,7 +38,8 @@
       "Potassium and chlorine"
     ],
     "answer": 2,
-    "solution": "For concentrated KCl, chloride oxidises to chlorine and water reduces to hydrogen and hydroxide. Potassium remains in solution. Dilute solutions can instead yield oxygen."
+    "solution": "For concentrated KCl, chloride oxidises to chlorine and water reduces to hydrogen and hydroxide. Potassium remains in solution. Dilute solutions can instead yield oxygen.",
+    "shortcut": "Check concentration first. Concentrated chloride favors chlorine at the anode."
   },
   {
     "section": "Chemical",
@@ -39,31 +52,50 @@
       "Malleable iron"
     ],
     "answer": 0,
-    "solution": "Wrought iron is nearly pure iron with very little carbon. The exam uses typical compositions rather than special low-carbon grades."
+    "solution": "Wrought iron is nearly pure iron with very little carbon. The exam uses typical compositions rather than special low-carbon grades.",
+    "shortcut": "Remember the carbon order for typical grades. Wrought iron is at the low end."
   },
   {
     "section": "Civil",
     "number": 103,
     "stem": "How far from its diameter is the centroid of a uniform semicircular plate of radius r?",
-    "options": ["4r/(3π)", "r/2", "r/(3π)", "2r/(3π)"],
+    "options": [
+      "4r/(3π)",
+      "r/2",
+      "r/(3π)",
+      "2r/(3π)"
+    ],
     "answer": 0,
-    "solution": "Divide the first moment of area about the diameter, 2r³/3, by the area πr²/2 to obtain 4r/(3π)."
+    "solution": "Divide the first moment of area about the diameter, 2r³/3, by the area πr²/2 to obtain 4r/(3π).",
+    "shortcut": "For a semicircular area, measure 4r/(3π) from the flat edge. An arc uses a different formula."
   },
   {
     "section": "CSE",
     "number": 103,
     "stem": "Multiply the binary numbers 10.10 and 01.01. Which binary result is correct?",
-    "options": ["101.0010", "0010.101", "011.0010", "110.0011"],
+    "options": [
+      "101.0010",
+      "0010.101",
+      "011.0010",
+      "110.0011"
+    ],
     "answer": 2,
-    "solution": "The operands are 2.5 and 1.25 in decimal. Their product is 3.125, or 11.001 in binary."
+    "solution": "The operands are 2.5 and 1.25 in decimal. Their product is 3.125, or 11.001 in binary.",
+    "shortcut": "Convert binary fractions into halves and quarters, multiply, then convert back."
   },
   {
     "section": "ECE",
     "number": 103,
     "stem": "For a FET, express amplification factor μ using drain resistance r_d and transconductance g_m.",
-    "options": ["r_d / g_m", "g_m / r_d", "r_d × g_m", "1 / (r_d × g_m)"],
+    "options": [
+      "r_d / g_m",
+      "g_m / r_d",
+      "r_d × g_m",
+      "1 / (r_d × g_m)"
+    ],
     "answer": 2,
-    "solution": "Small-signal voltage gain magnitude is transconductance times drain resistance. Siemens times ohms is dimensionless."
+    "solution": "Small-signal voltage gain magnitude is transconductance times drain resistance. Siemens times ohms is dimensionless.",
+    "shortcut": "Use units. Siemens times ohms gives a dimensionless amplification factor."
   },
   {
     "section": "EEE",
@@ -76,7 +108,8 @@
       "Linear circuits and direct power sums"
     ],
     "answer": 2,
-    "solution": "Superposition requires linearity. Even in a linear resistor, power depends on squared current, so combine currents before computing power."
+    "solution": "Superposition requires linearity. Even in a linear resistor, power depends on squared current, so combine currents before computing power.",
+    "shortcut": "Superpose voltages or currents first. Squaring each contribution separately drops cross terms."
   },
   {
     "section": "EIE",
@@ -89,14 +122,21 @@
       "10 V in series with 5 kΩ"
     ],
     "answer": 0,
-    "solution": "The open-circuit voltage is 0.005 × 1000 = 5 V. The equivalent resistance remains 1 kΩ and is in series."
+    "solution": "The open-circuit voltage is 0.005 × 1000 = 5 V. The equivalent resistance remains 1 kΩ and is in series.",
+    "shortcut": "Pair mA with kΩ to get volts directly. Swap parallel resistance for series resistance."
   },
   {
     "section": "Mechanical",
     "number": 103,
     "stem": "Which hand tool joins sheet metal using a rivet?",
-    "options": ["Cutting pliers", "Rivet pliers", "Stapler", "Mallet"],
+    "options": [
+      "Cutting pliers",
+      "Rivet pliers",
+      "Stapler",
+      "Mallet"
+    ],
     "answer": 1,
-    "solution": "Rivet pliers pull the mandrel to deform the rivet body and clamp the sheets."
+    "solution": "Rivet pliers pull the mandrel to deform the rivet body and clamp the sheets.",
+    "shortcut": "Match the tool to the fastener. A blind rivet requires a mandrel pull."
   }
 ]

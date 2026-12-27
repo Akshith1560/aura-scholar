@@ -1,0 +1,87 @@
+import { expect, test } from "vitest";
+import { bank, labels, searchPapers, type Paper } from "./library";
+import { readPack } from "./import";
+import archive from "./archive.json";
+import tracks from "./tracks.json";
+
+test("each practice track has worked questions and a valid answer", () => {
+  for (const t of tracks)
+    expect(
+      bank.filter((q) => q.exams.includes(t.id)).length,
+    ).toBeGreaterThanOrEqual(3);
+  for (const q of bank) {
+    expect(q.options[q.answer]).toBeTruthy();
+    expect(new Set(q.options).size).toBe(q.options.length);
+    expect(q.shortcut.length).toBeGreaterThan(15);
+    expect(q.solution.length).toBeGreaterThan(15);
+    if (q.source) expect(new URL(q.source.url).protocol).toBe("https:");
+  }
+});
+test("archive URLs and page maps are internally consistent", () => {
+  const papers: Paper[] = archive;
+  expect(new Set(papers.map((p) => p.url)).size).toBe(papers.length);
+  for (const p of papers) {
+    if (
+      !labels[p.exam] ||
+      !p.title ||
+      new URL(p.url).protocol !== "https:" ||
+      (p.key && new URL(p.key).protocol !== "https:")
+    )
+      throw Error(p.url);
+    if (p.pages) {
+      expect(p.pages).toHaveLength(65);
+      expect(
+        p.pages.every((n, i) => n >= 1 && (!i || n >= p.pages![i - 1])),
+      ).toBe(true);
+    }
+  }
+  const result = searchPapers(
+    papers,
+    new URLSearchParams("exam=gate&year=2025&q=CS-1"),
+  );
+  expect(result.rows[0].pages?.[2]).toBe(3);
+  expect(
+    searchPapers(papers, new URLSearchParams("exam=upsc")).rows,
+  ).toHaveLength(15);
+});
+test("local papers reject duplicate numbers, unsafe links and invalid keys", () => {
+  const question = {
+    number: 1,
+    stem: "1+1?",
+    topic: "Addition",
+    options: ["1", "2"],
+    answer: 1,
+    shortcut: "Double one",
+    solution: "One pair is two.",
+  };
+  const data = {
+    exam: "Test",
+    paper: "A",
+    year: 2022,
+    url: "https://example.org",
+    questions: [question],
+  };
+  expect(readPack(JSON.stringify(data)).items).toHaveLength(1);
+  for (const invalid of [
+    { url: "javascript:void(0)" },
+    { questions: [question, question] },
+    { questions: [{ ...question, answer: 2 }] },
+  ])
+    expect(() => readPack(JSON.stringify({ ...data, ...invalid }))).toThrow();
+});
+
+import { matches } from "./grade";
+test("GATE scoring handles single, multiple and numerical keys", () => {
+  expect(matches("MSQ B;D", "db")).toBe(true);
+  expect(matches("MSQ B;D", "bbd")).toBe(false);
+  expect(matches("MCQ A", "AB")).toBe(false);
+  expect(matches("NAT -0.5 to 0.5", "0.5")).toBe(true);
+  expect(matches("NAT -0.5 to 0.5", "")).toBe(false);
+  expect(matches("NAT -0.5 to 0.5", "0.51")).toBe(false);
+  for (const p of archive as Paper[]) {
+    if (!p.answers) continue;
+    expect(p.answers).toHaveLength(p.pages!.length);
+    for (const k of p.answers)
+      expect(matches(k, k.slice(4).split(" to ")[0])).toBe(true);
+  }
+});

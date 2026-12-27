@@ -95,6 +95,7 @@ export function Planner({ config }: { config: typeof env }) {
               choose your branch, and make every session count.
             </p>
             <div className="hero-actions">
+              <a className="button-secondary" href="/exams">Explore all exams <ArrowRight size={17} /></a>
               <a className="button-primary" href="#planner">Build your study plan <ArrowRight size={17} /></a>
               <a className="button-secondary" href={"/studio?branch=" + encodeURIComponent(branch)}>Try a practice set</a>
             </div>

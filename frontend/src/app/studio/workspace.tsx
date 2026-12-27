@@ -61,6 +61,7 @@ function Practice({ branch }: { branch: (typeof branches)[number] }) {
             </summary>
             <p>{item.stem}</p>
             <p>Answer · {item.options[item.answer]}</p>
+            <p><strong>Quick method</strong> · {item.shortcut}</p>
             <p>{item.solution}</p>
           </details>
         ))}
@@ -106,6 +107,7 @@ function Practice({ branch }: { branch: (typeof branches)[number] }) {
           <h3>
             {answers[step] === q.answer ? "Correct" : "Review this answer"}
           </h3>
+          <p><strong>Quick method</strong> · {q.shortcut}</p>
           <p>{q.solution}</p>
           <button className="primary" onClick={() => go(step + 1)}>
             {step === set.length - 1 ? "See results" : "Next question"}

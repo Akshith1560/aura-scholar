@@ -1,0 +1,468 @@
+[
+  {
+    "exams": [
+      "sat",
+      "ssc",
+      "bank"
+    ],
+    "topic": "Percentages",
+    "stem": "What is 16% of 75?",
+    "options": [
+      "9",
+      "12",
+      "15",
+      "18"
+    ],
+    "answer": 1,
+    "shortcut": "Swap the numbers. Three quarters of 16 is easier.",
+    "solution": "a% of b equals b% of a because both equal ab/100. So 75% of 16 is 12."
+  },
+  {
+    "exams": [
+      "sat"
+    ],
+    "topic": "Linear equations",
+    "stem": "If 3(x − 4) = 2x + 9, what is x?",
+    "options": [
+      "−3",
+      "7",
+      "17",
+      "21"
+    ],
+    "answer": 3,
+    "shortcut": "Compare the coefficients. Only one x survives subtraction.",
+    "solution": "Expand to 3x − 12 = 2x + 9. Subtract 2x and add 12 to obtain x = 21."
+  },
+  {
+    "exams": [
+      "sat",
+      "ssc"
+    ],
+    "topic": "Grammar",
+    "stem": "Which verb fits? The collection of rare maps ___ on display.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ],
+    "answer": 0,
+    "shortcut": "Hide the phrase starting with “of” to find the subject.",
+    "solution": "The singular subject is “collection”. The plural noun “maps” belongs to a modifying phrase."
+  },
+  {
+    "exams": [
+      "sat"
+    ],
+    "topic": "Data analysis",
+    "stem": "Four values have mean 18. Replace a 10 with a 22. What is the new mean?",
+    "options": [
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "answer": 2,
+    "shortcut": "Divide only the change by the unchanged group size.",
+    "solution": "The total increases by 12. Spread across four values, the mean rises by 3."
+  },
+  {
+    "exams": [
+      "ssc",
+      "rrb",
+      "bank",
+      "cat"
+    ],
+    "topic": "Mental maths",
+    "stem": "Find 85² without long multiplication.",
+    "options": [
+      "7025",
+      "7225",
+      "7125",
+      "7525"
+    ],
+    "answer": 1,
+    "shortcut": "For a whole number ending in 5, multiply its prefix by the next integer and append 25.",
+    "solution": "8 × 9 = 72. The identity (10a + 5)² = 100a(a + 1) + 25 gives 7225."
+  },
+  {
+    "exams": [
+      "ssc",
+      "rrb",
+      "cat",
+      "bank"
+    ],
+    "topic": "Mental maths",
+    "stem": "Calculate 97 × 96.",
+    "options": [
+      "9212",
+      "9312",
+      "9408",
+      "9603"
+    ],
+    "answer": 1,
+    "shortcut": "Use base 100. Cross-subtract the deficits and keep two digits for their product.",
+    "solution": "97 − 4 = 93 and 3 × 4 = 12. Expanding (100 − 3)(100 − 4) gives 9300 + 12. Carry any excess over 99."
+  },
+  {
+    "exams": [
+      "ssc",
+      "rrb",
+      "bank",
+      "upsc"
+    ],
+    "topic": "Work rates",
+    "stem": "A finishes a job in 12 days and B in 18 days. At constant independent rates, how long together?",
+    "options": [
+      "6 days",
+      "7.2 days",
+      "9 days",
+      "15 days"
+    ],
+    "answer": 1,
+    "shortcut": "Treat the job as 36 units, the least common multiple.",
+    "solution": "A does 3 units a day and B does 2. Together they need 36/5 = 7.2 days."
+  },
+  {
+    "exams": [
+      "rrb"
+    ],
+    "topic": "Speed",
+    "stem": "A 180 m train passes a pole in 9 seconds. What is its speed?",
+    "options": [
+      "20 km/h",
+      "54 km/h",
+      "72 km/h",
+      "90 km/h"
+    ],
+    "answer": 2,
+    "shortcut": "For a pole, use the train length alone. Multiply m/s by 3.6.",
+    "solution": "180/9 = 20 m/s, or 72 km/h. A platform would add its length to the distance."
+  },
+  {
+    "exams": [
+      "rrb",
+      "bank",
+      "ssc"
+    ],
+    "topic": "Reasoning",
+    "stem": "Continue the pattern of successive odd increments 3, 5, 7, … in 2, 5, 10, 17, …",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "answer": 2,
+    "shortcut": "Check differences before trying ratios.",
+    "solution": "The next increment is 9. Adding it to 17 yields 26."
+  },
+  {
+    "exams": [
+      "gate",
+      "nda",
+      "advanced"
+    ],
+    "topic": "Linear algebra",
+    "stem": "A 3 × 3 matrix has two identical rows. Find its determinant.",
+    "options": [
+      "−1",
+      "0",
+      "1",
+      "Cannot tell"
+    ],
+    "answer": 1,
+    "shortcut": "Check for dependent rows before expanding.",
+    "solution": "Swapping the equal rows leaves the matrix unchanged but reverses the determinant’s sign. Thus D = −D, so D = 0."
+  },
+  {
+    "exams": [
+      "gate"
+    ],
+    "topic": "Algorithms",
+    "stem": "Binary search halves a sorted search space each step. What is its worst-case time with constant-time indexing?",
+    "options": [
+      "Θ(1)",
+      "Θ(log n)",
+      "Θ(n)",
+      "Θ(n²)"
+    ],
+    "answer": 1,
+    "shortcut": "Repeated division by a constant suggests a logarithm.",
+    "solution": "After k halvings at most n/2ᵏ candidates remain. Setting this near one gives k near log₂ n."
+  },
+  {
+    "exams": [
+      "gate"
+    ],
+    "topic": "Mean correction",
+    "stem": "A class mean rose from 30.8 to 31.4 after one mark was corrected from 24 to 42. Find the class size.",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "40"
+    ],
+    "answer": 1,
+    "shortcut": "Divide the total correction by the change in mean.",
+    "solution": "The total rose by 18 and the mean by 0.6, so n = 18 ÷ 0.6 = 30.",
+    "source": {
+      "year": 2025,
+      "paper": "CS1",
+      "number": 3,
+      "url": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf#page=3"
+    }
+  },
+  {
+    "exams": [
+      "gate"
+    ],
+    "topic": "Vocabulary",
+    "stem": "Which word best describes a decision that ignores future stability for a quick gain?",
+    "options": [
+      "Farsighted",
+      "Shortsighted",
+      "Neutral",
+      "Methodical"
+    ],
+    "answer": 1,
+    "shortcut": "Look for the time contrast in the clue.",
+    "solution": "Ignoring long-term effects is short-sighted, the figurative meaning of myopic.",
+    "source": {
+      "year": 2025,
+      "paper": "CS1",
+      "number": 2,
+      "url": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "neet"
+    ],
+    "topic": "Genetics",
+    "stem": "In a cross Aa × Aa with complete dominance, what fraction shows the recessive trait?",
+    "options": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "1"
+    ],
+    "answer": 2,
+    "shortcut": "Only aa qualifies. Multiply the two independent transmission probabilities.",
+    "solution": "Each parent transmits a with probability 1/2. Their product is 1/4."
+  },
+  {
+    "exams": [
+      "neet"
+    ],
+    "topic": "Cell biology",
+    "stem": "Which organelle modifies and sorts proteins for secretion after they leave the rough ER?",
+    "options": [
+      "Golgi apparatus",
+      "Lysosome",
+      "Nucleolus",
+      "Centriole"
+    ],
+    "answer": 0,
+    "shortcut": "Separate synthesis from sorting. Think of the cell’s dispatch station.",
+    "solution": "Ribosomes synthesize proteins. The Golgi modifies and sorts them into vesicles."
+  },
+  {
+    "exams": [
+      "neet",
+      "tg",
+      "ap",
+      "jee"
+    ],
+    "topic": "Chemistry",
+    "stem": "At 25 °C, estimate the pH of 0.001 M HCl in water.",
+    "options": [
+      "1",
+      "3",
+      "7",
+      "11"
+    ],
+    "answer": 1,
+    "shortcut": "For a dilute strong monoprotic acid, read the negative exponent when concentration is a power of ten.",
+    "solution": "HCl dissociates almost completely. pH ≈ −log₁₀(10⁻³) = 3. Do not apply this directly to weak acids."
+  },
+  {
+    "exams": [
+      "neet",
+      "tg",
+      "ap",
+      "jee"
+    ],
+    "topic": "Mechanics",
+    "stem": "A body starts from rest with uniform acceleration 4 m/s². How far does it travel in 3 s?",
+    "options": [
+      "6 m",
+      "12 m",
+      "18 m",
+      "36 m"
+    ],
+    "answer": 2,
+    "shortcut": "Average initial and final speeds for constant acceleration without reversal.",
+    "solution": "Final speed is 12 m/s. Average speed is 6 m/s, giving 18 m in 3 s."
+  },
+  {
+    "exams": [
+      "nda",
+      "tg",
+      "ap",
+      "jee"
+    ],
+    "topic": "Trigonometry",
+    "stem": "If sin θ = 3/5 and θ is acute, what is tan θ?",
+    "options": [
+      "3/4",
+      "4/3",
+      "3/5",
+      "4/5"
+    ],
+    "answer": 0,
+    "shortcut": "Recognize the 3–4–5 right triangle. Check the quadrant first.",
+    "solution": "The adjacent side is √(25 − 9) = 4, so the tangent is 3/4."
+  },
+  {
+    "exams": [
+      "nda"
+    ],
+    "topic": "Progressions",
+    "stem": "Unequal p, q, r form an AP. If q−p, r−q and p form a GP, find (p+q) : (q+r) : (r+p).",
+    "options": [
+      "3 : 2 : 3",
+      "3 : 4 : 5",
+      "3 : 5 : 4",
+      "4 : 5 : 3"
+    ],
+    "answer": 2,
+    "shortcut": "The first two GP terms equal the same nonzero difference, so its ratio must be 1.",
+    "solution": "Let d be the AP difference. Then d, d, p form the GP, so p=d and the AP is d, 2d, 3d. The pair sums are 3d, 5d, 4d.",
+    "source": {
+      "year": 2026,
+      "paper": "NDA I Mathematics",
+      "number": 1,
+      "url": "https://www.upsc.gov.in/uploads/2026/07/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf#page=3"
+    }
+  },
+  {
+    "exams": [
+      "nda",
+      "upsc"
+    ],
+    "topic": "Polity",
+    "stem": "Which body elects the Vice-President of India?",
+    "options": [
+      "Only Lok Sabha members",
+      "Members of both Houses of Parliament",
+      "Only state legislators",
+      "All registered voters"
+    ],
+    "answer": 1,
+    "shortcut": "Distinguish the two electoral colleges. State assemblies do not elect the Vice-President.",
+    "solution": "Article 66 provides for an electoral college consisting of members of both Houses of Parliament, including nominated members."
+  },
+  {
+    "exams": [
+      "upsc"
+    ],
+    "topic": "Geography",
+    "stem": "As a rain-bearing wind rises over a mountain, which side typically gets more rain?",
+    "options": [
+      "Leeward",
+      "Windward",
+      "Both always equally",
+      "Neither"
+    ],
+    "answer": 1,
+    "shortcut": "Follow the rising air, which cools and condenses.",
+    "solution": "Orographic uplift causes condensation on the windward slope. Descending air often creates a rain shadow."
+  },
+  {
+    "exams": [
+      "upsc",
+      "cat"
+    ],
+    "topic": "Logical inference",
+    "stem": "All A are B. Some B are C. Must some A be C?",
+    "options": [
+      "Yes",
+      "No, the overlap is not guaranteed",
+      "No A can be C",
+      "All A must be C"
+    ],
+    "answer": 1,
+    "shortcut": "Try drawing the B–C overlap entirely outside A.",
+    "solution": "A can lie inside one part of B and C can overlap another. The premises allow both overlap and separation between A and C."
+  },
+  {
+    "exams": [
+      "tg",
+      "ap",
+      "jee",
+      "advanced"
+    ],
+    "topic": "Calculus",
+    "stem": "Evaluate the integral of x³ from −2 to 2.",
+    "options": [
+      "−4",
+      "0",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "shortcut": "An integrable odd function cancels over symmetric limits.",
+    "solution": "Since f(−x) = −f(x), the two signed areas cancel. The integral is zero."
+  },
+  {
+    "exams": [
+      "advanced",
+      "jee"
+    ],
+    "topic": "Electricity",
+    "stem": "Two equal resistors of resistance R are in parallel. What is the equivalent resistance?",
+    "options": [
+      "R/2",
+      "R",
+      "2R",
+      "R²"
+    ],
+    "answer": 0,
+    "shortcut": "For n identical parallel branches, divide a single resistance by n.",
+    "solution": "Conductances add. 1/Rₑ = 1/R + 1/R = 2/R, hence Rₑ = R/2."
+  },
+  {
+    "exams": [
+      "advanced"
+    ],
+    "topic": "Stoichiometry",
+    "stem": "For 2H₂ + O₂ → 2H₂O, how much water forms from 3 mol H₂ and 2 mol O₂ at complete conversion?",
+    "options": [
+      "2 mol",
+      "3 mol",
+      "4 mol",
+      "5 mol"
+    ],
+    "answer": 1,
+    "shortcut": "Divide each available amount by its stoichiometric coefficient. The smaller ratio limits the reaction.",
+    "solution": "The ratios are 3/2 and 2/1. Hydrogen limits the extent to 1.5, giving 2 × 1.5 = 3 mol of water."
+  },
+  {
+    "exams": [
+      "cat",
+      "bank"
+    ],
+    "topic": "Percentages",
+    "stem": "A price rises 20% and then falls 20%. What is the net change?",
+    "options": [
+      "No change",
+      "4% loss",
+      "4% gain",
+      "2% loss"
+    ],
+    "answer": 1,
+    "shortcut": "For equal opposite percentage changes of x, the loss is x²/100 percent.",
+    "solution": "Start with 100. It becomes 120 and then 96 because the second percentage uses the new base."
+  }
+]

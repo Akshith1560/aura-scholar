@@ -29,3 +29,29 @@ test("mobile practice follows the branch and scores a complete set", async ({
   await page.getByRole("button", { name: "Try again" }).click();
   await expect(page.locator(".choices button").first()).toBeEnabled();
 });
+
+test("exam library reveals methods and finds a past-paper page", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 760 });
+  await page.goto("/");
+  await page.getByRole("link", { name: /Explore all exams/ }).click();
+  await page.getByLabel("Find an exam").fill("EAMCET");
+  await expect(page.getByRole("button", { name: /EAPCET/ })).toHaveCount(2);
+  await page.getByLabel("Find an exam").fill("GATE");
+  await page.getByRole("button", { name: /GATE/ }).click();
+  await page.getByText("Show quick method").click();
+  await expect(page.getByText(/dependent rows/)).toBeVisible();
+  await page.locator(".ex-option").nth(1).click();
+  await expect(page.getByRole("status")).toContainText("Correct");
+  await page.getByRole("button", { name: "Paper archive" }).click();
+  await page.getByLabel("Paper year").selectOption("2025");
+  await page.getByLabel("Paper subject").fill("CS-1");
+  await page.getByText("Jump to a question").first().click();
+  await expect(
+    page.getByRole("link", { name: "Question 3", exact: true }).first(),
+  ).toHaveAttribute("href", /CS12025.pdf#page=3/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
+    320,
+  );
+});

@@ -1,0 +1,36 @@
+{
+  "exam": "GATE",
+  "paper": "CS1 · adapted questions",
+  "year": 2025,
+  "url": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf",
+  "questions": [
+    {
+      "number": 2,
+      "stem": "Which word best describes a decision that ignores future stability for a quick gain?",
+      "options": [
+        "Farsighted",
+        "Shortsighted",
+        "Neutral",
+        "Methodical"
+      ],
+      "answer": 1,
+      "topic": "Vocabulary",
+      "shortcut": "Look for the time contrast in the clue.",
+      "solution": "Ignoring long-term effects is short-sighted, the figurative meaning of myopic."
+    },
+    {
+      "number": 3,
+      "stem": "A class mean rose from 30.8 to 31.4 after one mark was corrected from 24 to 42. Find the class size.",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "answer": 1,
+      "topic": "Mean correction",
+      "shortcut": "Divide the total correction by the change in mean.",
+      "solution": "The total rose by 18 and the mean by 0.6, so n = 18 ÷ 0.6 = 30."
+    }
+  ]
+}

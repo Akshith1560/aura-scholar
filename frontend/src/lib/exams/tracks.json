@@ -1,0 +1,100 @@
+[
+  {
+    "id": "sat",
+    "name": "SAT",
+    "focus": "Math and Reading & Writing",
+    "aliases": "college admissions",
+    "site": "https://satsuite.collegeboard.org/sat"
+  },
+  {
+    "id": "ssc",
+    "name": "SSC CGL",
+    "focus": "Quantitative aptitude, reasoning and English",
+    "aliases": "SSC CHSL recruitment",
+    "site": "https://ssc.gov.in/"
+  },
+  {
+    "id": "gate",
+    "name": "GATE",
+    "focus": "General aptitude and engineering mathematics",
+    "aliases": "graduate engineering",
+    "site": "https://gate2026.iitg.ac.in/download.html"
+  },
+  {
+    "id": "rrb",
+    "name": "RRB NTPC",
+    "focus": "Arithmetic, reasoning and general awareness",
+    "aliases": "railway recruitment",
+    "site": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "id": "neet",
+    "name": "NEET UG",
+    "focus": "Biology, physics and chemistry",
+    "aliases": "medicine medical",
+    "site": "https://neet.nta.nic.in/"
+  },
+  {
+    "id": "nda",
+    "name": "NDA & NA",
+    "focus": "Mathematics and general ability",
+    "aliases": "defence UPSC",
+    "site": "https://upsc.gov.in/examinations/previous-question-papers"
+  },
+  {
+    "id": "tg",
+    "name": "TG EAPCET",
+    "focus": "Engineering stream · PCM",
+    "aliases": "TS EAMCET Telangana",
+    "site": "https://eapcet.tgche.ac.in/"
+  },
+  {
+    "id": "ap",
+    "name": "AP EAPCET",
+    "focus": "Engineering stream · PCM",
+    "aliases": "AP EAMCET Andhra Pradesh",
+    "site": "https://cets.apsche.ap.gov.in/"
+  },
+  {
+    "id": "upsc",
+    "name": "UPSC Civil Services",
+    "focus": "Prelims · GS and CSAT",
+    "aliases": "IAS IPS CSE",
+    "site": "https://upsc.gov.in/examinations/previous-question-papers"
+  },
+  {
+    "id": "jee",
+    "name": "JEE Main",
+    "focus": "Physics, chemistry and mathematics",
+    "aliases": "engineering",
+    "site": "https://jeemain.nta.nic.in/"
+  },
+  {
+    "id": "advanced",
+    "name": "JEE Advanced",
+    "focus": "Physics, chemistry and mathematics",
+    "aliases": "IIT engineering",
+    "site": "https://jeeadv.ac.in/archive.html"
+  },
+  {
+    "id": "cat",
+    "name": "CAT",
+    "focus": "Quantitative ability and logical reasoning",
+    "aliases": "MBA IIM",
+    "site": "https://iimcat.ac.in/"
+  },
+  {
+    "id": "bank",
+    "name": "IBPS PO",
+    "focus": "Banking aptitude and reasoning",
+    "aliases": "banking",
+    "site": "https://www.ibps.in/"
+  },
+  {
+    "id": "ecet",
+    "name": "TG ECET",
+    "focus": "Diploma engineering · selected 2025 examples",
+    "aliases": "Telangana TS ECET",
+    "site": "https://ecet.tgche.ac.in/"
+  }
+]
