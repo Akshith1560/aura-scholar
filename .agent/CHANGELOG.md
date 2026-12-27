@@ -17,3 +17,7 @@ Added the streaming tutor API in 259d8d8 and the demo and private studio in f65d
 
 ## 2026-12-27 · Exam library
 Added /exams with 14 practice tracks, mental arithmetic, question-level methods, local JSON packs and a searchable paper index. See EXAM_LIBRARY.md for extraction, verification and coverage limits.
+
+## 2026-12-27 · Exam paper coverage
+
+Expanded the archive to all 14 tracks, added paper filters, NEET examples, GATE key variants and an authenticated pasted-question tutor. See EXAM_LIBRARY.md for sources and current limits.

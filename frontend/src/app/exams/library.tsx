@@ -299,18 +299,17 @@ function Drill({
 
 function Archive({
   initial,
-  api,
   years,
   total,
   indexed,
 }: {
   initial: string;
-  api?: string;
   years: number[];
   total: number;
   indexed: number;
 }) {
   const [exam, setExam] = useState(initial);
+  const [kind, setKind] = useState("");
   const [year, setYear] = useState("");
   const [q, search] = useState("");
   const [offset, page] = useState(0);
@@ -318,6 +317,7 @@ function Archive({
   const params = new URLSearchParams({
     exam,
     year,
+    kind,
     q,
     offset: String(offset),
   }).toString();
@@ -384,10 +384,24 @@ function Archive({
             <option key={y}>{y}</option>
           ))}
         </select>
+        <select
+          aria-label="Paper type"
+          value={kind}
+          onChange={(e) => {
+            setKind(e.target.value);
+            change();
+          }}
+        >
+          <option value="">All paper types</option>
+          <option value="indexed">Interactive answer checks</option>
+          <option value="Third-party copy">Third-party copies</option>
+          <option value="Memory-based">Memory-based</option>
+          <option value="practice">Practice tests</option>
+        </select>
         <input
           type="search"
           aria-label="Paper subject"
-          placeholder="Search subject or paper"
+          placeholder="Subject, paper or publisher"
           value={q}
           onChange={(e) => {
             search(e.target.value);

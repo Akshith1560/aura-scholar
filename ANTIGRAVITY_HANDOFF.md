@@ -18,6 +18,14 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-27 · Paper coverage and shortcuts
+
+PRs #15 and #16 are on main at 6b0813e. Until merged, use feature/paper-coverage for this work. The handoff/paper-coverage branch holds the source ZIP, Git bundle and SHA256SUMS.txt for this snapshot.
+
+- 68826b4 added publisher metadata from six listings, NEET 2020 G1 problems 1–4 with worked methods and a signed-in, rate-limited explanation endpoint. No migration or dependency change. See [coverage, sources and configuration](EXAM_LIBRARY.md).
+- Rebuilt the GATE index using printed question headings before trying less strict numbering. Added alternative key sets, negative intervals, paper type filtering and regression tests. Run backend/.venv/bin/python -m pytest scripts/test_index_gate.py alongside the normal checks. The live Playwright test and API integration test simulate model responses.
+- Next review GATE EY 2022 Q51 (ambiguous punctuation), audit publisher copies and expand worked solutions from verified releases. The archive links out to papers. It does not contain a complete historical question bank.
+
 ## 2026-12-27 · Multi-exam library
 
 Start from feature/exam-library if it is still under review. It builds on main 13ea816 and keeps the current design. PR #2 and the separate backend hardening work have independent histories. Resolve overlaps in the planner and studio when combining branches.

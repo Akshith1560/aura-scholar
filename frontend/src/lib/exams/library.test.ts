@@ -35,6 +35,18 @@ test("archive URLs and page maps are internally consistent", () => {
       ).toBe(true);
     }
   }
+  for (const track of tracks)
+    expect(papers.some((p) => p.exam === track.id)).toBe(true);
+  expect(searchPapers(papers, new URLSearchParams("kind=indexed")).total).toBe(
+    papers.filter((p) => p.answers).length,
+  );
+  expect(
+    searchPapers(papers, new URLSearchParams("kind=Memory-based&q=Career"))
+      .total,
+  ).toBeGreaterThan(0);
+  expect(
+    searchPapers(papers, new URLSearchParams("kind=practice&exam=sat")).total,
+  ).toBeGreaterThan(0);
   const result = searchPapers(
     papers,
     new URLSearchParams("exam=gate&year=2025&q=CS-1"),
