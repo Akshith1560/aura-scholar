@@ -3,7 +3,9 @@
 
 
 [Open in GitHub Codespaces](https://codespaces.new/Akshith1560/aura-scholar) · [Deploy with Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAkshith1560%2Faura-scholar%2Ftree%2Fmain%2Ffrontend)
-**Study planning and exam preparation for TG ECET diploma students.**
+**Competitive exam practice and TG ECET study planning.**
+
+Open /exams for 14 practice tracks, worked shortcuts, a mental maths trainer, searchable paper links and local JSON import. See [exam coverage and sources](EXAM_LIBRARY.md) for the exact scope and limitations.
 
 A two-hour session gives you 60 minutes for engineering, 30 for mathematics, and 15 each for physics and chemistry. Adjust the budget to see your own split.
 

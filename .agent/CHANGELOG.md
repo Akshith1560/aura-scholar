@@ -14,3 +14,6 @@ Added Argon2 accounts, access cookies, rotating server sessions, email OTPs, pri
 
 ## 2026-12-21 · Study studio
 Added the streaming tutor API in 259d8d8 and the demo and private studio in f65d530. Fixed Playwright interception in f449280. Added blank question feedback, request status and a voice privacy notice. See ANTIGRAVITY_HANDOFF.md for verification and remaining work.
+
+## 2026-12-27 · Exam library
+Added /exams with 14 practice tracks, mental arithmetic, question-level methods, local JSON packs and a searchable paper index. See EXAM_LIBRARY.md for extraction, verification and coverage limits.

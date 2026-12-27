@@ -1,0 +1,37 @@
+# Exam library
+
+Visit /exams or choose Explore all exams on the home page. This library works without an account, API credentials or PostgreSQL. The main planner and signed-in catalogue retain their TG ECET syllabus and timing rules.
+
+## Coverage on 2026-12-27
+
+The 14 practice tracks share 36 distinct questions. There are 23 original items and 13 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
+
+The archive indexes 2,358 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 92 GATE papers with consecutive numbers 1–65. Of those 5,980 entries, 5,930 have automatic response checks, 42 are marked MTA and eight require manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+
+| Collection | Source |
+| --- | --- |
+| Civil services, NDA, CDS and other commission examinations | [UPSC papers](https://upsc.gov.in/examinations/previous-question-papers) and [archives](https://upsc.gov.in/examinations/previous-question-papers/archives) |
+| GATE | [IIT Guwahati downloads](https://gate2026.iitg.ac.in/download.html) |
+| AP EAPCET | [APSCHE 2026 papers with preliminary keys](https://cets.apsche.ap.gov.in/EAPCET/Eapcet/EAPCET_ExamPapers.aspx) |
+| JEE Main | [NTA question papers](https://jeemain.nta.nic.in/question-papers/) |
+| JEE Advanced and earlier IIT-JEE | [Official paper archive](https://jeeadv.ac.in/archive.html) |
+| SAT | [College Board practice material](https://satsuite.collegeboard.org/practice/practice-tests/paper) |
+| TG ECET | [2025 archive](https://admission.aglasem.com/ts-ecet-2025-question-paper/) |
+
+SSC CGL, RRB NTPC, NEET UG, TG EAPCET, CAT and IBPS PO have practice tracks but no indexed papers in this version. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
+
+## Add material
+
+For personal use, download the [example](frontend/public/practice-pack.json) from the library, edit the JSON, and load it under Practice with your own question file. Use an HTTPS source and unique positive question numbers. Each question needs a topic, stem, 2–8 distinct options, a zero-based answer, shortcut and solution. The importer accepts up to 1,000 questions and 3 MB per file. It validates structure only. The browser discards the data on reload. Opening a source link sends a request to that external site.
+
+For public material, review provenance and reuse rights before publication. Edit tracks.json and questions.json under frontend/src/lib/exams. Add public paper metadata to archive.json with exam ID, year, title, HTTPS URL and optional key URL. The server endpoint /exams/archive accepts exam, year, q and offset. It returns at most 15 papers. Do not put private student uploads in this directory.
+
+To rebuild GATE metadata, extract individual PDFs locally with pdftotext -layout. Name paper files BASENAME.txt and answer files key-YEAR-FILENAME.pdf.txt. Run the following from the repository root, then inspect changed maps, section variants and answer keys before committing.
+
+```sh
+python scripts/index_gate.py /path/to/local-text
+git diff --stat
+(cd frontend && pnpm typecheck && pnpm lint && pnpm test:unit && pnpm build && pnpm test:e2e)
+```
+
+The indexer skips missing paper files. Ambiguous numbering and scanned papers need manual review. It retains unsupported answers as null when a complete numbered key exists. No external PDFs are bundled.
