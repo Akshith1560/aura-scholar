@@ -49,12 +49,15 @@ export type Paper = {
   title: string;
   url: string;
   key?: string;
+  publisher?: string;
+  material?: string;
   pages?: number[];
   answers?: (string | null)[];
 };
 export function searchPapers(papers: Paper[], params: URLSearchParams) {
   const exam = params.get("exam"),
     year = params.get("year");
+  const kind = params.get("kind");
   const words = (params.get("q") ?? "")
     .trim()
     .toLowerCase()
@@ -65,8 +68,17 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
     (p) =>
       (!exam || p.exam === exam) &&
       (!year || String(p.year) === year) &&
+      (!kind ||
+        (kind === "indexed"
+          ? !!p.answers
+          : kind === "practice"
+            ? p.material === "Similar practice" || p.exam === "sat"
+            : kind === p.material)) &&
       words.every((w) =>
-        (labels[p.exam] + " " + p.title).toLowerCase().includes(w),
+        [labels[p.exam], p.title, p.material, p.publisher]
+          .join(" ")
+          .toLowerCase()
+          .includes(w),
       ),
   );
   const offset = Math.max(0, parseInt(params.get("offset") ?? "0", 10) || 0);

@@ -39,7 +39,9 @@ test("private studio signs in, streams a reply and signs out", async ({
   await page.getByLabel(/Password ·/).fill("testing-credentials");
   await page.getByRole("button", { name: "Sign in", exact: true }).click();
   await page.getByRole("button", { name: "Send question" }).click();
-  await expect(page.locator("form").getByRole("alert")).toContainText("Enter a question");
+  await expect(page.locator("form").getByRole("alert")).toContainText(
+    "Enter a question",
+  );
   await page.getByLabel("Question", { exact: true }).fill("Explain resistance");
   await page.getByLabel("Include matching private notes").check();
   await page.getByRole("button", { name: "Send question" }).click();
@@ -49,4 +51,22 @@ test("private studio signs in, streams a reply and signs out", async ({
   await expect(page.getByText("Voltage")).toBeVisible();
   await page.getByRole("button", { name: "Sign out" }).click();
   await expect(page.getByText("Sign in to study")).toBeVisible();
+});
+
+test("custom exam solver sends only the pasted problem", async ({ page }) => {
+  await page.route("**/api/v1/tutor/paper-solution", async (route) => {
+    expect(route.request().postDataJSON()).toEqual({
+      exam: "CUET",
+      question: "25% of 80?",
+    });
+    await route.fulfill({ json: { solution: "Divide by four to get 20." } });
+  });
+  await page.goto("/exams");
+  await page.getByText("Solve a question from any exam").click();
+  await page.getByLabel("Exam name", { exact: true }).fill("CUET");
+  await page.getByLabel("Question and options").fill("25% of 80?");
+  await page
+    .getByRole("button", { name: "Explain the quickest method" })
+    .click();
+  await expect(page.getByText("Divide by four to get 20.")).toBeVisible();
 });

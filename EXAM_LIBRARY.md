@@ -4,9 +4,9 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 ## Coverage on 2026-12-27
 
-The 14 practice tracks share 36 distinct questions. There are 23 original items and 13 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
+The 14 practice tracks share 40 distinct questions. There are 23 original items and 17 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 2,358 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 94 GATE papers with consecutive numbers 1–65. Of those 6,110 entries, 6,060 have automatic response checks, 42 are marked MTA and eight require manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 3,030 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
@@ -17,14 +17,21 @@ The archive indexes 2,358 external documents, including eight SAT practice tests
 | JEE Advanced and earlier IIT-JEE | [Official paper archive](https://jeeadv.ac.in/archive.html) |
 | SAT | [College Board practice material](https://satsuite.collegeboard.org/practice/practice-tests/paper) |
 | TG ECET | [2025 archive](https://admission.aglasem.com/ts-ecet-2025-question-paper/) |
+| SSC CGL, RRB NTPC, IBPS PO, NEET and AIPMT | Career Power [SSC](https://www.careerpower.in/ssc-cgl-previous-year-question-paper.html), [RRB](https://www.careerpower.in/rrb-ntpc-previous-year-question-papers.html), [IBPS](https://www.careerpower.in/ibps-po-previous-year-question-paper.html), [NEET](https://www.careerpower.in/neet-previous-year-question-paper.html) |
+| CAT | [2IIM](https://online.2iim.com/CAT-question-paper/) |
+| TG EAPCET | [CollegeDekho](https://www.collegedekho.com/exam/ts-eamcet/previous-year-question-papers) |
 
-SSC CGL, RRB NTPC, NEET UG, TG EAPCET, CAT and IBPS PO have practice tracks but no indexed papers in this version. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
+All 14 tracks have links. The 672 additions include 549 third-party copies, 87 similar practice documents and 36 memory-based documents. Labels and years are derived from publisher listings and filenames and may reflect recruitment years. Verify individual copies against the exam authority. The paper type filter can isolate practice material, memory-based questions, third-party copies or interactive checks. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
+
+## Explain a pasted problem
+
+In live mode sign in at /studio, then open /exams and choose Solve a question from any exam. Enter the exam and up to 5,000 characters of question text including options. POST /api/v1/tutor/paper-solution sends those fields and tutoring instructions to the configured model. The endpoint does not fetch URLs or save chat history. Provider retention policies apply. Generated answers can be wrong. Demo mode keeps worked examples and key checks available without a provider.
 
 ## Add material
 
 For personal use, download the [example](frontend/public/practice-pack.json) from the library, edit the JSON, and load it under Practice with your own question file. Use an HTTPS source and unique positive question numbers. Each question needs a topic, stem, 2–8 distinct options, a zero-based answer, shortcut and solution. The importer accepts up to 1,000 questions and 3 MB per file. It validates structure only. The browser discards the data on reload. Opening a source link sends a request to that external site.
 
-For public material, review provenance and reuse rights before publication. Edit tracks.json and questions.json under frontend/src/lib/exams. Add public paper metadata to archive.json with exam ID, year, title, HTTPS URL and optional key URL. The server endpoint /exams/archive accepts exam, year, q and offset. It returns at most 15 papers. Do not put private student uploads in this directory.
+For public material, review provenance and reuse rights before publication. Edit tracks.json and questions.json under frontend/src/lib/exams. Add public paper metadata to archive.json with exam ID, year, title, HTTPS URL and optional key URL. The server endpoint /exams/archive accepts exam, year, q, kind and offset. It returns at most 15 papers. Do not put private student uploads in this directory.
 
 To rebuild GATE metadata, extract individual PDFs locally with pdftotext -layout. Name paper files BASENAME.txt and answer files key-YEAR-FILENAME.pdf.txt. Run the following from the repository root, then inspect changed maps, section variants and answer keys before committing.
 

@@ -446,5 +446,93 @@
     "answer": 1,
     "shortcut": "For equal opposite percentage changes of x, the loss is x²/100 percent.",
     "solution": "Start with 100. It becomes 120 and then 96 because the second percentage uses the new base."
+  },
+  {
+    "exams": [
+      "neet"
+    ],
+    "topic": "Elasticity",
+    "stem": "A uniform wire of area A stretches from length L to L₁ when a mass M hangs from it. Within the elastic limit, what is its Young’s modulus?",
+    "options": [
+      "MgL₁/(AL)",
+      "MgL/[A(L₁ − L)]",
+      "Mg(L₁ − L)/(AL)",
+      "MgL/(AL₁)"
+    ],
+    "answer": 1,
+    "shortcut": "Start with stress Mg/A. Multiply by the original length divided by the extension.",
+    "solution": "Strain is the fractional change (L₁ − L)/L. Dividing stress by strain gives MgL/[A(L₁ − L)]. A smaller extension for the same load means a larger modulus.",
+    "source": {
+      "year": 2020,
+      "paper": "G1 (Career Power copy)",
+      "number": 1,
+      "url": "https://www.careerpower.in/2021/neet-2020-question-paper.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "neet"
+    ],
+    "topic": "Ideal gases",
+    "stem": "Estimate the density of ideal hydrogen gas at 249 kPa and 300 K. Use R = 8.3 J/(mol K).",
+    "options": [
+      "0.02 kg/m³",
+      "0.1 kg/m³",
+      "0.2 kg/m³",
+      "0.5 kg/m³"
+    ],
+    "answer": 2,
+    "shortcut": "Spot 249 = 30 × 8.3. Cancel before dividing and remember that hydrogen gas is H₂.",
+    "solution": "The molar concentration P/(RT) is 249000/(8.3 × 300) = 100 mol/m³. Multiply by 0.002 kg/mol to obtain 0.2 kg/m³.",
+    "source": {
+      "year": 2020,
+      "paper": "G1 (Career Power copy)",
+      "number": 2,
+      "url": "https://www.careerpower.in/2021/neet-2020-question-paper.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "neet"
+    ],
+    "topic": "Radiant energy",
+    "stem": "A beam delivers 20 W/cm² perpendicular to a 20 cm² absorbing surface for one minute. How much energy arrives?",
+    "options": [
+      "12 kJ",
+      "24 kJ",
+      "48 kJ",
+      "10 kJ"
+    ],
+    "answer": 1,
+    "shortcut": "Cancel the matching square centimetres directly. Only the time needs conversion.",
+    "solution": "Power is 20 × 20 = 400 W. At one joule per watt-second, 400 × 60 gives 24,000 J or 24 kJ.",
+    "source": {
+      "year": 2020,
+      "paper": "G1 (Career Power copy)",
+      "number": 3,
+      "url": "https://www.careerpower.in/2021/neet-2020-question-paper.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "neet"
+    ],
+    "topic": "Pulley systems",
+    "stem": "A light string connects 4 kg and 6 kg masses over an ideal fixed pulley. Both hang freely. Find the magnitude of their acceleration.",
+    "options": [
+      "g/2",
+      "g/10",
+      "g",
+      "g/5"
+    ],
+    "answer": 3,
+    "shortcut": "For two hanging masses on an ideal pulley, divide their difference by their sum and multiply by g.",
+    "solution": "Add the two equations along each mass’s direction of travel. Tension cancels, leaving (6 − 4)g = (6 + 4)a. Thus a = g/5, with the heavier mass moving down.",
+    "source": {
+      "year": 2020,
+      "paper": "G1 (Career Power copy)",
+      "number": 4,
+      "url": "https://www.careerpower.in/2021/neet-2020-question-paper.pdf#page=2"
+    }
   }
 ]
