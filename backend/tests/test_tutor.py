@@ -144,7 +144,8 @@ def test_study_cycle(monkeypatch):
         assert c.post("/api/v1/" + path, json=submit).json() == done
         assert len(c.get("/api/v1/" + "analytics" + query).raise_for_status().json()["history"]) == 1
         errors = c.get("/api/v1/" + "mistakes" + query).json()
-        assert len(errors) == len(done["items"]) - done["score"]
+        answered = [item for item in done["items"] if item["choice"] is not None]
+        assert len(errors) == len(answered) - done["score"]
         mistake = "mistakes/" + errors[0]["id"]
         diagnosis = {"cause": "FORMULA_SLIP"}
         c.post("/api/v1/" + mistake, json=diagnosis).raise_for_status()
