@@ -80,13 +80,23 @@ test("GATE scoring handles single, multiple and numerical keys", () => {
   expect(matches("NAT -0.5 to 0.5", "0.51")).toBe(false);
   expect(matches("NAT 1 to 3 OR 6 to 7", "6.5")).toBe(true);
   expect(matches("NAT 1 to 3 OR 6 to 7", "4")).toBe(false);
+  expect(matches("MCQ B OR D", "D")).toBe(true);
+  expect(matches("MCQ B OR D", "BD")).toBe(false);
+  expect(matches("MSQ A;D OR C;D", "DC")).toBe(true);
+  expect(matches("MSQ A;D OR C;D", "ACD")).toBe(false);
+  expect(matches("NAT >= 6", "5.99")).toBe(false);
+  expect(matches("NAT >= 6", "8")).toBe(true);
   expect(matches("MTA", "A")).toBe(false);
   for (const p of archive as Paper[]) {
     if (!p.answers) continue;
     expect(p.answers).toHaveLength(p.pages!.length);
     for (const k of p.answers)
       if (k && k !== "MTA")
-        expect(matches(k, k.slice(4).split(" to ")[0])).toBe(true);
+        for (const accepted of k.slice(4).split(" OR ")) {
+          expect(
+            matches(k, accepted.replace(/^>= /, "").split(" to ")[0]),
+          ).toBe(true);
+        }
   }
 });
 

@@ -1,4 +1,5 @@
 "use client";
+import { Solver } from "./solver";
 import { Mental } from "./mental";
 import { readPack } from "../../lib/exams/import";
 import { KeyCheck } from "./key-check";
@@ -20,10 +21,12 @@ import {
 import tracks from "../../lib/exams/tracks.json";
 
 export default function Library({
+  api,
   years,
   indexed,
   total,
 }: {
+  api?: string;
   years: number[];
   indexed: number;
   total: number;
@@ -76,6 +79,9 @@ export default function Library({
           </a>
         )}
       </section>
+      {api && !pack && (
+        <Solver key={id} api={api} initial={track?.name ?? ""} />
+      )}
       <div className="mode-switch">
         <button
           aria-pressed={tab === "practice"}
@@ -293,11 +299,13 @@ function Drill({
 
 function Archive({
   initial,
+  api,
   years,
   total,
   indexed,
 }: {
   initial: string;
+  api?: string;
   years: number[];
   total: number;
   indexed: number;
@@ -409,6 +417,12 @@ function Archive({
                 {labels[p.exam]} {p.year || "· Practice"}
               </small>
               <h3>{p.title}</h3>
+              {p.publisher && (
+                <p>
+                  {p.publisher} · {p.material} · check against the exam
+                  authority
+                </p>
+              )}
               <a href={p.url} target="_blank" rel="noreferrer">
                 Open PDF ↗
               </a>

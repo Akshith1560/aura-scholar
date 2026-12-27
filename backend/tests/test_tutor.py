@@ -103,7 +103,13 @@ def test_stream_and_ownership(monkeypatch):
         assert facts["get_readiness_projection"] is None
         saved = client.get(path + "/messages").json()
         assert [m["content"] for m in saved] == [text["text"], "First step"]
+        solve = "/api/v1/tutor/paper-solution"
+        problem = {"exam": "SAT", "question": "What is 25% of 80?"}
+        assert client.post(solve, json=problem).json() == {"solution": "First step"}
+        assert json.loads(calls[-1][-1]["content"]) == problem
+        assert client.post(solve, json=dict(problem, question=" ")).status_code == 422
         monkeypatch.setattr(gateway, "stream", broken)
+        assert client.post(solve, json=problem).status_code == 503
         assert "event: error" in client.post(path + "/stream", json=text).text
         assert saved == client.get(path + "/messages").json()
         register()
