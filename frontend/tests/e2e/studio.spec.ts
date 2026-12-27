@@ -51,7 +51,24 @@ test("exam library reveals methods and finds a past-paper page", async ({
   await expect(
     page.getByRole("link", { name: "Question 3", exact: true }).first(),
   ).toHaveAttribute("href", /CS12025.pdf#page=3/);
+  await page.getByText("Check a response against the key").click();
+  await page
+    .getByRole("combobox", { name: "Question", exact: true })
+    .selectOption("2");
+  await page.getByLabel("One letter, A to D").fill("C");
+  await page.getByText("Check response", { exact: true }).click();
+  await expect(page.getByText("Correct · C")).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
     320,
   );
+});
+
+test("loads an example locally and clears it on reload", async ({ page }) => {
+  await page.goto("/exams");
+  await page.getByText("Practice with your own question file").click();
+  await page.getByLabel("Load JSON").setInputFiles("public/practice-pack.json");
+  await expect(page.getByText(/Local practice file/)).toBeVisible();
+  await expect(page.locator(".ex-option")).toHaveCount(4);
+  await page.reload();
+  await expect(page.getByText(/Local practice file/)).toHaveCount(0);
 });
