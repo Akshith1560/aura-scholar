@@ -57,7 +57,11 @@ async def update_mastery(db, uid, chapter, at, correct):
         .join(QuizAttempt).join(Question, Question.id == AttemptAnswer.question_id)
         .where(QuizAttempt.user_id == uid, Question.chapter_id == chapter,
                QuizAttempt.completed_at.is_not(None))
-        .order_by(QuizAttempt.completed_at, AttemptAnswer.id)
+        .order_by(
+            QuizAttempt.completed_at,
+            AttemptAnswer.position.nullslast(),
+            AttemptAnswer.id,
+        )
     )
     history = [Attempt(a.is_correct, max(1, a.time_spent_sec), str(t)) for a, t in rows]
     metrics = mastery(history, {str(t) for t in topics} | {a.topic for a in history})

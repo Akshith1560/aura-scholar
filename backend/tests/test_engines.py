@@ -27,6 +27,20 @@ def test_mastery():
         mastery([Attempt(True, 0, "a")], {"a"})
 
 
+def test_mastery_is_order_sensitive():
+    # EWMA is seeded by the first attempt, so answer order changes the result.
+    # Quiz answers must therefore be persisted and replayed in a deterministic
+    # position order (see AttemptAnswer.position and update_mastery ordering).
+    forward = mastery(
+        [Attempt(True, 10, "a"), Attempt(False, 10, "a")], {"a", "b"}
+    )
+    backward = mastery(
+        [Attempt(False, 10, "a"), Attempt(True, 10, "a")], {"a", "b"}
+    )
+    assert forward.accuracy_ewma != backward.accuracy_ewma
+    assert forward.score != backward.score
+
+
 def test_memory():
     t = datetime(2027, 1, 1, tzinfo=UTC)
     first = review(Memory(), Rating.Good, t)
@@ -110,6 +124,23 @@ def test_completed_and_due():
     assert plan[-1].mode == "review" and plan[-1].chapter == "B"
     with pytest.raises(ValueError):
         rebalance(day, end, queue, 1, 1, completed=[Block(day, "A", "learn", -1, "")])
+
+
+def test_learn_blocks_bounded_by_estimated_hours():
+    # Learn blocks must never exceed a chapter's remaining estimated hours,
+    # summed across all days in the plan.
+    slow = Chapter("Slow", 10, 0.1, 0.1, 0.05)  # ~3 estimated minutes
+    fast = Chapter("Fast", 10, 0.9, 0.9, 5)
+    queue = rank([slow, fast])
+    day = date(2027, 1, 1)
+    end = day + timedelta(days=5)
+    plan = rebalance(day, end, queue, 4, 4)
+    slow_learn = sum(
+        b.duration_min
+        for b in plan
+        if b.chapter == "Slow" and b.mode == "learn"
+    )
+    assert slow_learn <= round(60 * 0.05)
 
 
 def test_prerequisite_cycle_detection():

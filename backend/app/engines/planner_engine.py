@@ -79,7 +79,11 @@ def rebalance(
             minutes = min(cap, allocation[mode])
             while minutes > 0:
                 length = min(minutes, {"low": 20, "medium": 35, "high": 50}[level])
-                if mode == "learn" and remaining:
+                if mode == "learn":
+                    if not remaining:
+                        # No remaining learn work: do not fabricate learn blocks
+                        # from a stale item or exceed estimated chapter hours.
+                        break
                     name = next(iter(remaining))
                     item = next(p for p in rankings if p.chapter.name == name)
                     length = min(length, max(1, remaining[name]))

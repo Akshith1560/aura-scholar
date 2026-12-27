@@ -298,6 +298,7 @@ class AttemptAnswer(Base):
     question_id: Mapped[uuid.UUID] = mapped_column(
         sa.ForeignKey("pyq_questions.id"), index=True
     )
+    position: Mapped[int | None] = mapped_column()
     selected_option: Mapped[int | None] = mapped_column()
     is_correct: Mapped[bool] = mapped_column()
     time_spent_sec: Mapped[int] = mapped_column()
