@@ -205,13 +205,7 @@
     ],
     "answer": 1,
     "shortcut": "Divide the total correction by the change in mean.",
-    "solution": "The total rose by 18 and the mean by 0.6, so n = 18 ÷ 0.6 = 30.",
-    "source": {
-      "year": 2025,
-      "paper": "CS1",
-      "number": 3,
-      "url": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf#page=3"
-    }
+    "solution": "The total rose by 18 and the mean by 0.6, so n = 18 ÷ 0.6 = 30."
   },
   {
     "exams": [
@@ -227,13 +221,7 @@
     ],
     "answer": 1,
     "shortcut": "Look for the time contrast in the clue.",
-    "solution": "Ignoring long-term effects is short-sighted, the figurative meaning of myopic.",
-    "source": {
-      "year": 2025,
-      "paper": "CS1",
-      "number": 2,
-      "url": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf#page=2"
-    }
+    "solution": "Ignoring long-term effects is short-sighted, the figurative meaning of myopic."
   },
   {
     "exams": [
@@ -338,13 +326,7 @@
     ],
     "answer": 2,
     "shortcut": "The first two GP terms equal the same nonzero difference, so its ratio must be 1.",
-    "solution": "Let d be the AP difference. Then d, d, p form the GP, so p=d and the AP is d, 2d, 3d. The pair sums are 3d, 5d, 4d.",
-    "source": {
-      "year": 2026,
-      "paper": "NDA I Mathematics",
-      "number": 1,
-      "url": "https://www.upsc.gov.in/uploads/2026/07/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf#page=3"
-    }
+    "solution": "Let d be the AP difference. Then d, d, p form the GP, so p=d and the AP is d, 2d, 3d. The pair sums are 3d, 5d, 4d."
   },
   {
     "exams": [
