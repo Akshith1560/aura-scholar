@@ -1,6 +1,6 @@
 # Exam library
 
-Visit /exams or choose Explore all exams on the home page. This library works without an account, API credentials or PostgreSQL. The main planner and signed-in catalogue retain their TG ECET syllabus and timing rules.
+Visit /exams or choose Browse exam library on the home page. This library works without an account, API credentials or PostgreSQL. The main planner and signed-in catalogue retain their TG ECET syllabus and timing rules.
 
 ## Coverage on 2026-12-27
 
