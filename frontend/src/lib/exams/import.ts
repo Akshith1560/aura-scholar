@@ -38,6 +38,7 @@ export function readPack(input: string): { exam: string; items: Practice[] } {
     seen.add(q.number);
     return {
       ...q,
+      id: "local-" + exam + "-" + q.number,
       exams: [exam],
       source: { paper, year, url, number: q.number },
     };
