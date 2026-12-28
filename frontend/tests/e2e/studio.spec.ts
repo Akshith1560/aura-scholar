@@ -150,3 +150,27 @@ test("South African papers offer the matching language and key", async ({
     /Simba_Answers.pdf$/,
   );
 });
+
+test("NSC changes marking guide and answer book with the paper language", async ({
+  page,
+}) => {
+  await page.goto("/exams");
+  await page.getByRole("button", { name: "Paper archive" }).click();
+  await page.getByLabel("Paper exam").selectOption("nsc");
+  await page.getByLabel("Paper year").selectOption("2024");
+  await page.getByLabel("Paper type").selectOption("memo");
+  const card = page
+    .locator("article")
+    .filter({ hasText: "Accounting · November · Paper 1" });
+  const guide = card.getByRole("link", { name: /Marking guidelines/ });
+  const book = card.getByRole("link", { name: /Blank answer book/ });
+  await expect(guide).toBeVisible();
+  const oldGuide = await guide.getAttribute("href");
+  const oldBook = await book.getAttribute("href");
+  await card.getByLabel("Paper language").selectOption("Afrikaans");
+  await expect(
+    card.getByRole("link", { name: /Open Afrikaans/ }),
+  ).toBeVisible();
+  await expect(guide).not.toHaveAttribute("href", oldGuide!);
+  await expect(book).not.toHaveAttribute("href", oldBook!);
+});

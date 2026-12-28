@@ -10,7 +10,13 @@ export type Practice = {
   answer: number;
   shortcut: string;
   solution: string;
-  source?: { paper: string; year: number; number: number; url: string };
+  source?: {
+    paper: string;
+    year: number;
+    number: number;
+    part?: string;
+    url: string;
+  };
 };
 export const bank: Practice[] = [
   ...questions,
@@ -54,7 +60,8 @@ export const labels: Record<string, string> = Object.fromEntries([
   ...tracks.map((t) => [t.id, t.name]),
   ...Object.entries(archiveOnly),
 ]);
-export type Paper = {
+type Resources = { memo?: string; book?: string; insert?: string };
+export type Paper = Resources & {
   exam: string;
   year: number;
   title: string;
@@ -63,7 +70,7 @@ export type Paper = {
   solutionUrl?: string;
   sourceUrl?: string;
   notice?: string;
-  translations?: { language: string; url: string }[];
+  translations?: (Resources & { language: string; url: string })[];
   publisher?: string;
   material?: string;
   pages?: number[];
@@ -76,6 +83,7 @@ export const countries: Record<string, string> = {
       .map((id) => [id, "India"]),
   ),
   obm: "Brazil",
+  nsc: "South Africa",
   samf: "South Africa",
   tubitak: "Türkiye",
   enem: "Brazil",
@@ -144,6 +152,8 @@ function matchesKind(p: Paper, kind: string | null) {
       return !!p.answers;
     case "key":
       return !!p.key;
+    case "memo":
+      return !!p.memo;
     case "solutions":
       return !!p.solutionUrl;
     case "practice":

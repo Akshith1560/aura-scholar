@@ -4,9 +4,9 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 ## Coverage on 2026-12-28
 
-The 15 practice tracks share 44 distinct questions. There are 26 original items and 18 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
+The 16 practice tracks share 48 distinct questions. There are 26 original items and 22 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 3,898 primary document links, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 3,942 primary document links, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
@@ -21,7 +21,7 @@ The archive indexes 3,898 primary document links, including eight SAT practice t
 | CAT | [2IIM](https://online.2iim.com/CAT-question-paper/) |
 | TG EAPCET | [CollegeDekho](https://www.collegedekho.com/exam/ts-eamcet/previous-year-question-papers) |
 
-All 15 tracks have links. The 672 additions include 549 third-party copies, 87 similar practice documents and 36 memory-based documents. Labels and years are derived from publisher listings and filenames and may reflect recruitment years. Verify individual copies against the exam authority. The paper type filter can isolate practice material, memory-based questions, third-party copies or interactive checks. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
+All 16 tracks have links. The 672 additions include 549 third-party copies, 87 similar practice documents and 36 memory-based documents. Labels and years are derived from publisher listings and filenames and may reflect recruitment years. Verify individual copies against the exam authority. The paper type filter can isolate practice material, memory-based questions, third-party copies or interactive checks. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
 
 ## International archive pilot
 
@@ -72,6 +72,14 @@ The regional importer adds 155 papers, 95 solution documents, three answer keys 
 | [Olimpíada Brasileira de Matemática](https://www.obm.org.br/como-se-preparar/provas-e-gabaritos/) | 2020–2026 | 28 | Selected Portuguese papers at four levels. No separate answer links in this batch. |
 
 Save the three listings under south-tr, za-kangaroo-questions-and-answers and south-br2 respectively. Run `python scripts/index_regional.py /path/to/listings --verify > /tmp/regional.json`. Review changes against frontend/src/lib/exams/regional.json before updating. The verifier checks translations as well as primary documents. Do not discard historical records solely because a server is temporarily unavailable.
+
+## South African National Senior Certificate
+
+The Department of Basic Education November listings for [2017](https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx), [2023](https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2023NSCNovemberpastpapers.aspx) and [2024](https://www.education.gov.za/2024NSCNovemberpastpapers.aspx) supply 44 selected paper pairs. Each archive entry groups English and Afrikaans. Choose Marking guidelines in Paper type to find them. Switching language also selects the corresponding marking guide, blank answer book and addendum when listed.
+
+All 179 included URLs returned PDF headers. These comprise 88 question papers, 67 marking guides including shared bilingual guides, 14 blank books and 10 addenda. Four pairs failed document checks. One 2023 Mathematical Literacy pair was excluded because the same URL appeared as both paper and addendum. The four worked multiple-choice adaptations use 2024 Mathematics Paper 1, page 3, questions 1.1.1–1.1.3 and 2.1.1. They do not reproduce the original marking scheme.
+
+Save the three annual pages as nsc-YYYY and run `python scripts/index_nsc.py /path/to/listings --verify > /tmp/candidates.json`. Compare against frontend/src/lib/exams/nsc.json. The importer matches documents within one subject section, paper number and language. Verification checks file signatures only. Review access failures and changes before publishing.
 
 ## Explain a pasted problem
 

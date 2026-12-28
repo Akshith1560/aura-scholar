@@ -231,7 +231,8 @@ function Drill({
         {q.source ? (
           <a href={q.source.url} target="_blank" rel="noreferrer">
             {local ? "Local" : "Adapted"} · {q.source.paper} {q.source.year} Q
-            {q.source.number} ↗
+            {q.source.number}
+            {q.source.part && "." + q.source.part} ↗
           </a>
         ) : (
           <span>Original practice</span>
@@ -414,6 +415,7 @@ function Archive({
           <option value="">All paper types</option>
           <option value="Official paper">Official international papers</option>
           <option value="key">Published answer key</option>
+          <option value="memo">Marking guidelines</option>
           <option value="solutions">Worked solution document</option>
           <option value="indexed">Interactive answer checks</option>
           <option value="Third-party copy">Third-party copies</option>
@@ -535,8 +537,8 @@ function Archive({
 
 function TranslatedPaper({ paper }: { paper: Paper }) {
   const [language, choose] = useState("English");
-  const url =
-    paper.translations?.find((t) => t.language === language)?.url ?? paper.url;
+  const { url, memo, book, insert } =
+    paper.translations?.find((t) => t.language === language) ?? paper;
   return (
     <div className="paper-language">
       <label>
@@ -554,6 +556,21 @@ function TranslatedPaper({ paper }: { paper: Paper }) {
       <a href={url} target="_blank" rel="noreferrer">
         Open {language} PDF ↗
       </a>
+      {memo && (
+        <a href={memo} target="_blank" rel="noreferrer">
+          Marking guidelines ↗
+        </a>
+      )}
+      {book && (
+        <a href={book} target="_blank" rel="noreferrer">
+          Blank answer book ↗
+        </a>
+      )}
+      {insert && (
+        <a href={insert} target="_blank" rel="noreferrer">
+          Addendum ↗
+        </a>
+      )}
     </div>
   );
 }

@@ -18,6 +18,10 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-28 · South African NSC
+
+Continued PR #20 from 99b40ff. Added a Grade 12 mathematics practice track and 44 bilingual archive entries. The language selector changes all attached documents together. See [source checks and rebuilding](EXAM_LIBRARY.md#south-african-national-senior-certificate) and scripts/test_index_nsc.py. Use feature/world-papers until merged or handoff/nsc-papers for this snapshot. Next review the five excluded pairs and extend the subject and year selection.
+
 ## 2026-12-28 · Türkiye, South Africa and Brazil
 
 Continued PR #20 from 9421af6 on feature/world-papers. Added scripts/index_regional.py, regional.json, accent-insensitive paper search and tests for multilingual selection and source matching. Read [rebuild and coverage notes](EXAM_LIBRARY.md#türkiye-south-africa-and-brazil). The latest snapshot is on handoff/regional-papers. Next retry the eight SAMF translations and cover additional African and Middle Eastern entrance exams. Continue to distinguish linked documents from locally worked questions.

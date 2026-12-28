@@ -153,7 +153,22 @@ test("international archive keeps publisher keys and solutions separate", () => 
   }
   for (const p of archive.filter((p) => p.sourceUrl)) {
     expect(new URL(p.sourceUrl!).protocol).toBe("https:");
-    if (p.exam === "tubitak" || p.exam === "obm" || p.exam === "samf") {
+    if (p.exam === "nsc") {
+      expect(p.translations?.[0].language).toBe("Afrikaans");
+      for (const variant of [p, ...(p.translations ?? [])]) {
+        expect(variant.memo).toBeTruthy();
+        expect(variant.memo).not.toBe(variant.url);
+        for (const link of [
+          variant.url,
+          variant.memo,
+          variant.book,
+          variant.insert,
+        ]) {
+          if (link)
+            expect(new URL(link).origin).toBe("https://www.education.gov.za");
+        }
+      }
+    } else if (p.exam === "tubitak" || p.exam === "obm" || p.exam === "samf") {
       for (const link of [
         p.url,
         p.key,
@@ -196,6 +211,7 @@ test("paper filters distinguish key links from solution documents", () => {
   for (const [kind, field] of [
     ["key", "key"],
     ["solutions", "solutionUrl"],
+    ["memo", "memo"],
   ] as const) {
     const result = searchPapers(archive, new URLSearchParams({ kind }));
     expect(result.total).toBe(archive.filter((p) => p[field]).length);
