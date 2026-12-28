@@ -1,8 +1,16 @@
 import { expect, test } from "vitest";
-import { bank, labels, searchPapers, type Paper } from "./library";
+import {
+  bank,
+  labels,
+  searchPapers,
+  type Paper,
+  validateQuestions,
+  type Practice,
+} from "./library";
 import { readPack } from "./import";
 import archive from "./archive.json";
 import tracks from "./tracks.json";
+import questions from "./questions.json";
 
 test("each practice track has worked questions and a valid answer", () => {
   for (const t of tracks)
@@ -124,4 +132,67 @@ test("all mental arithmetic examples give the advertised result", () => {
       expect(value).toBe(expected);
     }
   });
+});
+
+function baseQuestion(overrides: Partial<Practice> = {}): Practice {
+  return {
+    id: "q-base",
+    exams: ["sat"],
+    topic: "Math",
+    stem: "What is 2+2?",
+    options: ["3", "4", "5", "6"],
+    answer: 1,
+    shortcut: "Two plus two is four.",
+    solution: "2 + 2 = 4.",
+    ...overrides,
+  };
+}
+
+test("dataset integrity: all 30 questions, unique stable ids, valid options/answers, intact provenance", () => {
+  expect(questions).toHaveLength(30);
+  const ids = questions.map((q) => q.id);
+  expect(new Set(ids).size).toBe(30);
+  for (const q of questions) {
+    expect(typeof q.id).toBe("string");
+    expect(q.id.trim().length).toBeGreaterThan(0);
+    expect(q.exams).toBeInstanceOf(Array);
+    expect(q.exams.length).toBeGreaterThan(0);
+    expect(typeof q.topic).toBe("string");
+    expect(q.topic.trim().length).toBeGreaterThan(0);
+    expect(typeof q.stem).toBe("string");
+    expect(q.stem.trim().length).toBeGreaterThan(0);
+    expect(q.options).toHaveLength(4);
+    expect(new Set(q.options.map((o) => o.trim())).size).toBe(4);
+    for (const o of q.options) expect(typeof o).toBe("string");
+    expect(typeof q.answer).toBe("number");
+    expect(q.answer).toBeGreaterThanOrEqual(0);
+    expect(q.answer).toBeLessThan(q.options.length);
+    expect(q.shortcut.length).toBeGreaterThan(15);
+    expect(q.solution.length).toBeGreaterThan(15);
+  }
+  const sourced = questions.filter((q) => q.source);
+  expect(sourced.length).toBe(4);
+  for (const q of sourced) {
+    expect(q.source!.url).toMatch(/^https:/);
+    expect(typeof q.source!.year).toBe("number");
+    expect(typeof q.source!.paper).toBe("string");
+    expect(typeof q.source!.number).toBe("number");
+  }
+});
+
+test("validateQuestions fails loudly on a missing identifier", () => {
+  expect(() =>
+    validateQuestions([{ ...baseQuestion(), id: "" } as Practice]),
+  ).toThrow(/missing stable id/);
+  expect(() =>
+    validateQuestions([{ ...baseQuestion(), id: undefined as unknown as string }]),
+  ).toThrow(/missing stable id/);
+});
+
+test("validateQuestions fails loudly on duplicate identifiers", () => {
+  const first = baseQuestion();
+  expect(() => validateQuestions([first, { ...baseQuestion(), id: first.id }])).toThrow(
+    /duplicate question id/i,
+  );
+  expect(() => validateQuestions([first, { ...baseQuestion(), id: "q-other" }])).not.toThrow();
 });

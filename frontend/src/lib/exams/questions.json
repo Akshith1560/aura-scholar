@@ -1,5 +1,6 @@
 [
   {
+    "id": "sat-percentages-01",
     "exams": [
       "sat",
       "ssc",
@@ -18,6 +19,7 @@
     "solution": "a% of b equals b% of a because both equal ab/100. So 75% of 16 is 12."
   },
   {
+    "id": "sat-linear-equations-02",
     "exams": [
       "sat"
     ],
@@ -34,6 +36,7 @@
     "solution": "Expand to 3x − 12 = 2x + 9. Subtract 2x and add 12 to obtain x = 21."
   },
   {
+    "id": "sat-grammar-03",
     "exams": [
       "sat",
       "ssc"
@@ -51,6 +54,7 @@
     "solution": "The singular subject is “collection”. The plural noun “maps” belongs to a modifying phrase."
   },
   {
+    "id": "sat-data-analysis-04",
     "exams": [
       "sat"
     ],
@@ -67,6 +71,7 @@
     "solution": "The total increases by 12. Spread across four values, the mean rises by 3."
   },
   {
+    "id": "ssc-mental-maths-05",
     "exams": [
       "ssc",
       "rrb",
@@ -86,6 +91,7 @@
     "solution": "8 × 9 = 72. The identity (10a + 5)² = 100a(a + 1) + 25 gives 7225."
   },
   {
+    "id": "ssc-mental-maths-06",
     "exams": [
       "ssc",
       "rrb",
@@ -105,6 +111,7 @@
     "solution": "97 − 4 = 93 and 3 × 4 = 12. Expanding (100 − 3)(100 − 4) gives 9300 + 12. Carry any excess over 99."
   },
   {
+    "id": "ssc-work-rates-07",
     "exams": [
       "ssc",
       "rrb",
@@ -124,6 +131,7 @@
     "solution": "A does 3 units a day and B does 2. Together they need 36/5 = 7.2 days."
   },
   {
+    "id": "rrb-speed-08",
     "exams": [
       "rrb"
     ],
@@ -140,6 +148,7 @@
     "solution": "180/9 = 20 m/s, or 72 km/h. A platform would add its length to the distance."
   },
   {
+    "id": "rrb-reasoning-09",
     "exams": [
       "rrb",
       "bank",
@@ -158,6 +167,7 @@
     "solution": "The next increment is 9. Adding it to 17 yields 26."
   },
   {
+    "id": "gate-linear-algebra-10",
     "exams": [
       "gate",
       "nda",
@@ -176,6 +186,7 @@
     "solution": "Swapping the equal rows leaves the matrix unchanged but reverses the determinant’s sign. Thus D = −D, so D = 0."
   },
   {
+    "id": "gate-algorithms-11",
     "exams": [
       "gate"
     ],
@@ -192,6 +203,7 @@
     "solution": "After k halvings at most n/2ᵏ candidates remain. Setting this near one gives k near log₂ n."
   },
   {
+    "id": "gate-mean-correction-12",
     "exams": [
       "gate"
     ],
@@ -208,6 +220,7 @@
     "solution": "The total rose by 18 and the mean by 0.6, so n = 18 ÷ 0.6 = 30."
   },
   {
+    "id": "gate-vocabulary-13",
     "exams": [
       "gate"
     ],
@@ -224,6 +237,7 @@
     "solution": "Ignoring long-term effects is short-sighted, the figurative meaning of myopic."
   },
   {
+    "id": "neet-genetics-14",
     "exams": [
       "neet"
     ],
@@ -240,6 +254,7 @@
     "solution": "Each parent transmits a with probability 1/2. Their product is 1/4."
   },
   {
+    "id": "neet-cell-biology-15",
     "exams": [
       "neet"
     ],
@@ -256,6 +271,7 @@
     "solution": "Ribosomes synthesize proteins. The Golgi modifies and sorts them into vesicles."
   },
   {
+    "id": "neet-chemistry-16",
     "exams": [
       "neet",
       "tg",
@@ -275,6 +291,7 @@
     "solution": "HCl dissociates almost completely. pH ≈ −log₁₀(10⁻³) = 3. Do not apply this directly to weak acids."
   },
   {
+    "id": "neet-mechanics-17",
     "exams": [
       "neet",
       "tg",
@@ -294,6 +311,7 @@
     "solution": "Final speed is 12 m/s. Average speed is 6 m/s, giving 18 m in 3 s."
   },
   {
+    "id": "nda-trigonometry-18",
     "exams": [
       "nda",
       "tg",
@@ -313,6 +331,7 @@
     "solution": "The adjacent side is √(25 − 9) = 4, so the tangent is 3/4."
   },
   {
+    "id": "nda-progressions-19",
     "exams": [
       "nda"
     ],
@@ -329,6 +348,7 @@
     "solution": "Let d be the AP difference. Then d, d, p form the GP, so p=d and the AP is d, 2d, 3d. The pair sums are 3d, 5d, 4d."
   },
   {
+    "id": "nda-polity-20",
     "exams": [
       "nda",
       "upsc"
@@ -346,6 +366,7 @@
     "solution": "Article 66 provides for an electoral college consisting of members of both Houses of Parliament, including nominated members."
   },
   {
+    "id": "upsc-geography-21",
     "exams": [
       "upsc"
     ],
@@ -362,6 +383,7 @@
     "solution": "Orographic uplift causes condensation on the windward slope. Descending air often creates a rain shadow."
   },
   {
+    "id": "upsc-logical-inference-22",
     "exams": [
       "upsc",
       "cat"
@@ -379,6 +401,7 @@
     "solution": "A can lie inside one part of B and C can overlap another. The premises allow both overlap and separation between A and C."
   },
   {
+    "id": "tg-calculus-23",
     "exams": [
       "tg",
       "ap",
@@ -398,6 +421,7 @@
     "solution": "Since f(−x) = −f(x), the two signed areas cancel. The integral is zero."
   },
   {
+    "id": "advanced-electricity-24",
     "exams": [
       "advanced",
       "jee"
@@ -415,6 +439,7 @@
     "solution": "Conductances add. 1/Rₑ = 1/R + 1/R = 2/R, hence Rₑ = R/2."
   },
   {
+    "id": "advanced-stoichiometry-25",
     "exams": [
       "advanced"
     ],
@@ -431,6 +456,7 @@
     "solution": "The ratios are 3/2 and 2/1. Hydrogen limits the extent to 1.5, giving 2 × 1.5 = 3 mol of water."
   },
   {
+    "id": "cat-percentages-26",
     "exams": [
       "cat",
       "bank"
@@ -448,6 +474,7 @@
     "solution": "Start with 100. It becomes 120 and then 96 because the second percentage uses the new base."
   },
   {
+    "id": "neet-elasticity-27",
     "exams": [
       "neet"
     ],
@@ -470,6 +497,7 @@
     }
   },
   {
+    "id": "neet-ideal-gases-28",
     "exams": [
       "neet"
     ],
@@ -492,6 +520,7 @@
     }
   },
   {
+    "id": "neet-radiant-energy-29",
     "exams": [
       "neet"
     ],
@@ -514,6 +543,7 @@
     }
   },
   {
+    "id": "neet-pulley-systems-30",
     "exams": [
       "neet"
     ],
