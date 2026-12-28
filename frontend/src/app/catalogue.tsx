@@ -46,14 +46,14 @@ export function Catalogue({
     };
   }, [branch, retry, config]);
   return (
-    <section className="catalogue">
+    <section className="catalogue meta-card">
       <h2>{branch} syllabus</h2>
       <p>
         2026 syllabus ·{" "}
         {config.demo === "true" ? "Built-in catalogue" : "Live catalogue"}
       </p>
       {state === null ? (
-        <p role="status">Loading units…</p>
+        <p role="status">Loading units.</p>
       ) : state === "error" ? (
         <button
           onClick={() => {
@@ -61,26 +61,28 @@ export function Catalogue({
             again(retry + 1);
           }}
         >
-          Couldn’t load units. Retry
+          Couldn&apos;t load units. Retry
         </button>
       ) : !state.length ? (
         <p>No units available for this branch.</p>
       ) : (
-        state.map((s) => (
-          <details key={s.name}>
-            <summary>
-              {s.name} · {s.chapters.length} units
-            </summary>
-            <ol>
-              {s.chapters.map((c) => (
-                <li key={c.name}>
-                  {c.name}
-                  <div>{c.topics.join(" · ")}</div>
-                </li>
-              ))}
-            </ol>
-          </details>
-        ))
+        <div className="meta-bento" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))" }}>
+          {state.map((s) => (
+            <details key={s.name} className="meta-card meta-card--soft">
+              <summary>
+                {s.name} · {s.chapters.length} units
+              </summary>
+              <ol>
+                {s.chapters.map((c) => (
+                  <li key={c.name}>
+                    {c.name}
+                    <div>{c.topics.join(" · ")}</div>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          ))}
+        </div>
       )}
     </section>
   );

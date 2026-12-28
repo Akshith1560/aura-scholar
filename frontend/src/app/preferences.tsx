@@ -15,7 +15,7 @@ export function Preferences() {
   return (
     <>
       <button
-        className="settings"
+        className="settings meta-button meta-button--ghost"
         aria-label="Appearance"
         aria-haspopup="dialog"
         onClick={() => {
@@ -30,12 +30,13 @@ export function Preferences() {
       >
         <Settings2 aria-hidden="true" />
       </button>
-      <dialog ref={dialog} aria-labelledby="display-title">
+      <dialog ref={dialog} aria-labelledby="display-title" className="dialog-surface">
         <form method="dialog">
           <h2 id="display-title">Appearance</h2>
-          <label>
+          <label className="meta-label">
             Theme
             <select
+              className="meta-select"
               name="theme"
               onChange={(e) => save("theme", e.target.value)}
             >
@@ -44,9 +45,10 @@ export function Preferences() {
               <option value="contrast">High contrast</option>
             </select>
           </label>
-          <label>
+          <label className="meta-label">
             Glass
             <select
+              className="meta-select"
               name="glass"
               onChange={(e) => save("glass", e.target.value)}
             >
@@ -55,7 +57,7 @@ export function Preferences() {
               <option value="tinted">Tinted</option>
             </select>
           </label>
-          <button>Done</button>
+          <button className="meta-button meta-button--primary">Done</button>
         </form>
       </dialog>
     </>
