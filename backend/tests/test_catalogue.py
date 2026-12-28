@@ -31,9 +31,15 @@ def test_branch_data():
             assert isclose(sum(c.weightage_marks for c in chapters), s.weightage_marks)
             assert all(c.pyq_frequency_5yr is None for c in chapters)
         questions = [r for r in rows if isinstance(r, Question)]
-        assert len(questions) == 4
+        assert len(questions) == 11
+        assert sum(q.kind == "pyq" for q in questions) == 4
+        assert len({q.id for q in questions}) == 11
         for q in questions:
-            assert q.year == 2025 and q.source_number and "#page=" in q.source_url
+            if q.kind == "pyq":
+                assert q.year == 2025 and q.source_number and "#page=" in q.source_url
+            else:
+                assert q.kind == "practice" and q.year is None and q.source_url is None
+            assert len(set(q.options)) == 4
             assert 0 <= q.correct_option < len(q.options) == 4
             assert any(
                 isinstance(t, Subtopic)
