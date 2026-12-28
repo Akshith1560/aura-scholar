@@ -33,6 +33,9 @@ export const bank: Practice[] = [
 export const archiveOnly: Record<string, string> = {
   enem: "ENEM · Exame Nacional do Ensino Médio",
   mat: "Oxford MAT",
+  obm: "OBM · Olimpíada Brasileira de Matemática",
+  samf: "SAMF · Kangaroo Mathematics",
+  tubitak: "TÜBİTAK · Science Olympiads",
   aapt: "US Physics Team · F=ma and USAPhO",
   egmo: "European Girls’ Mathematical Olympiad (EGMO)",
   ino: "Indian National Olympiads",
@@ -72,6 +75,9 @@ export const countries: Record<string, string> = {
       .split(" ")
       .map((id) => [id, "India"]),
   ),
+  obm: "Brazil",
+  samf: "South Africa",
+  tubitak: "Türkiye",
   enem: "Brazil",
   mat: "United Kingdom",
   bcc: "Canada",
@@ -83,14 +89,21 @@ export const countries: Record<string, string> = {
   aapt: "United States",
   egmo: "Europe · multiple hosts",
 };
+function searchText(text: string) {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .replaceAll("ı", "i");
+}
+
 export function searchPapers(papers: Paper[], params: URLSearchParams) {
   const exam = params.get("exam"),
     year = params.get("year");
   const country = params.get("country");
   const kind = params.get("kind");
-  const words = (params.get("q") ?? "")
+  const words = searchText(params.get("q") ?? "")
     .trim()
-    .toLowerCase()
     .slice(0, 100)
     .split(/\s+/)
     .slice(0, 8);
@@ -100,23 +113,26 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
       (!exam || p.exam === exam) &&
       (!year || String(p.year) === year) &&
       matchesKind(p, kind) &&
-      words.every((w) =>
-        [
-          countries[p.exam],
-          labels[p.exam],
-          p.title,
-          p.material,
-          p.publisher,
-          p.translations &&
-            ["English", ...p.translations.map((t) => t.language)].join(" "),
-        ]
-          .join(" ")
-          .toLowerCase()
-          .includes(w),
-      ),
+      matchesWords(p, words),
   );
   const offset = Math.max(0, parseInt(params.get("offset") ?? "0", 10) || 0);
   return { total: found.length, rows: found.slice(offset, offset + 15) };
+}
+
+function matchesWords(p: Paper, words: string[]) {
+  if (!words[0]) return true;
+  const text = searchText(
+    [
+      countries[p.exam],
+      labels[p.exam],
+      p.title,
+      p.material,
+      p.publisher,
+      p.translations &&
+        ["English", ...p.translations.map((t) => t.language)].join(" "),
+    ].join(" "),
+  );
+  return words.every((w) => text.includes(w));
 }
 
 function matchesKind(p: Paper, kind: string | null) {

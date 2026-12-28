@@ -136,11 +136,15 @@ test("international archive keeps publisher keys and solutions separate", () => 
     ["Canada", "bcc"],
     ["United Kingdom", "mat"],
     ["Brazil", "enem"],
+    ["Brazil", "obm"],
+    ["Türkiye", "tubitak"],
+    ["South Africa", "samf"],
   ]) {
     const result = searchPapers(
       archive,
       new URLSearchParams({
         country,
+        exam,
         year: country === "Australia" ? "2024" : "2025",
       }),
     );
@@ -149,7 +153,17 @@ test("international archive keeps publisher keys and solutions separate", () => 
   }
   for (const p of archive.filter((p) => p.sourceUrl)) {
     expect(new URL(p.sourceUrl!).protocol).toBe("https:");
-    if (p.exam === "egmo") {
+    if (p.exam === "tubitak" || p.exam === "obm" || p.exam === "samf") {
+      for (const link of [
+        p.url,
+        p.key,
+        p.solutionUrl,
+        ...(p.translations ?? []).map((t) => t.url),
+      ]) {
+        if (link)
+          expect(new URL(link).origin).toBe(new URL(p.sourceUrl!).origin);
+      }
+    } else if (p.exam === "egmo") {
       expect(p.translations?.length).toBeGreaterThan(0);
       for (const t of p.translations ?? []) {
         expect(t.url.split("paper-day")[0]).toBe(p.sourceUrl);
@@ -201,4 +215,31 @@ test("US practice filter excludes administered physics papers", () => {
     new URLSearchParams({ exam: "egmo", year: "2025", q: "French" }),
   );
   expect(results.total).toBe(2);
+});
+
+test("Brazil includes both olympiad and entrance exam papers", () => {
+  const brazil = searchPapers(
+    archive,
+    new URLSearchParams({ country: "Brazil" }),
+  );
+  expect(brazil.total).toBe(
+    archive.filter((p) => ["obm", "enem"].includes(p.exam)).length,
+  );
+  expect(
+    searchPapers(
+      archive,
+      new URLSearchParams({ country: "Brazil", exam: "samf" }),
+    ).total,
+  ).toBe(0);
+});
+
+test("paper searches accept unaccented names and Turkish dotted letters", () => {
+  for (const [q, exam] of [
+    ["tubitak fizik", "tubitak"],
+    ["olimpiada brasileira", "obm"],
+  ]) {
+    const result = searchPapers(archive, new URLSearchParams({ q }));
+    expect(result.total).toBeGreaterThan(0);
+    expect(result.rows.every((p) => p.exam === exam)).toBe(true);
+  }
 });

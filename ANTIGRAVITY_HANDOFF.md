@@ -18,6 +18,10 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-28 · Türkiye, South Africa and Brazil
+
+Continued PR #20 from 9421af6 on feature/world-papers. Added scripts/index_regional.py, regional.json, accent-insensitive paper search and tests for multilingual selection and source matching. Read [rebuild and coverage notes](EXAM_LIBRARY.md#türkiye-south-africa-and-brazil). The latest snapshot is on handoff/regional-papers. Next retry the eight SAMF translations and cover additional African and Middle Eastern entrance exams. Continue to distinguish linked documents from locally worked questions.
+
 ## 2026-12-28 · European mathematics and US physics
 
 Continued PR #20 from 02faf0e. scripts/index_atlantic.py matches AAPT paper and answer links within each entry and groups EGMO translations by edition and day. The archive searches language names and keeps the PDF selector local to each paper. See [verification and source notes](EXAM_LIBRARY.md#europe-and-north-america). The latest package branch is handoff/atlantic-papers. Next check alternate language downloads and expand to additional regions, including Africa and the Middle East.

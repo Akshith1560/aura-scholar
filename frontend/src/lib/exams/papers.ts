@@ -1,3 +1,4 @@
+import regional from "./regional.json";
 import atlantic from "./atlantic.json";
 import olympiads from "./olympiads.json";
 import pacific from "./pacific.json";
@@ -11,5 +12,6 @@ const papers: Paper[] = [
   ...pacific,
   ...olympiads,
   ...atlantic,
+  ...regional,
 ].sort((a, b) => b.year - a.year);
 export default papers;

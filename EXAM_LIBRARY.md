@@ -6,7 +6,7 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 The 15 practice tracks share 44 distinct questions. There are 26 original items and 18 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 3,743 primary document links, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 3,898 primary document links, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
@@ -60,6 +60,18 @@ Save the two official listings as hbc2 and otago in a local directory. Run `pyth
 - The 72 primary papers, 51 distinct solution files and three answer files returned PDF headers. Alternate language links are taken from the official edition pages. Only the two 2025 French papers were sampled among those translations.
 
 Save the AAPT listing as eu-usa and the EGMO edition pages as egmo1 through egmo15. Run `python scripts/index_atlantic.py /path/to/listings --verify > /tmp/atlantic.json`. Compare with frontend/src/lib/exams/atlantic.json before updating. The optional check covers the primary documents and associated answers. Use the existing importer test command above.
+
+## Türkiye, South Africa and Brazil
+
+The regional importer adds 155 papers, 95 solution documents, three answer keys and 22 alternate language files. All 275 distinct document URLs in this batch returned PDF headers. This verifies file type only. The archive search accepts unaccented names such as tubitak and olimpiada.
+
+| Publisher | Selected years | Primary papers | Selection |
+| --- | --- | ---: | --- |
+| [TÜBİTAK](https://bilimolimpiyatlari.tubitak.gov.tr/tr/gecmis-sinav-sorulari) | 2018–2026 | 112 | Turkish science olympiads. Match separate solutions by subject, stage and year. |
+| [South African Mathematics Foundation](https://www.samf.ac.za/en/kangaroo-questions-and-answers) | 2024–2026 | 15 | Kangaroo divisions. Group translations by division and year. Eight alternate links failed the checks and were excluded. |
+| [Olimpíada Brasileira de Matemática](https://www.obm.org.br/como-se-preparar/provas-e-gabaritos/) | 2020–2026 | 28 | Selected Portuguese papers at four levels. No separate answer links in this batch. |
+
+Save the three listings under south-tr, za-kangaroo-questions-and-answers and south-br2 respectively. Run `python scripts/index_regional.py /path/to/listings --verify > /tmp/regional.json`. Review changes against frontend/src/lib/exams/regional.json before updating. The verifier checks translations as well as primary documents. Do not discard historical records solely because a server is temporarily unavailable.
 
 ## Explain a pasted problem
 

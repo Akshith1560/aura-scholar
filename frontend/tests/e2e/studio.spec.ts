@@ -132,3 +132,21 @@ test("EGMO language choices stay with their own competition day", async ({
     page.getByRole("link", { name: /Open English PDF/ }),
   ).toHaveAttribute("href", /egmo14\/paper-day2-English.pdf$/);
 });
+
+test("South African papers offer the matching language and key", async ({
+  page,
+}) => {
+  await page.goto("/exams");
+  await page.getByRole("button", { name: "Paper archive" }).click();
+  await page.getByLabel("Exam country").selectOption("South Africa");
+  await page.getByLabel("Paper year").selectOption("2026");
+  const simba = page.locator("article").filter({ hasText: "Simba" });
+  await simba.getByLabel("Paper language").selectOption("isiZulu");
+  await expect(
+    simba.getByRole("link", { name: /Open isiZulu/ }),
+  ).toHaveAttribute("href", /Simba_isiZulu.pdf$/);
+  await expect(simba.getByRole("link", { name: /Answer key/ })).toHaveAttribute(
+    "href",
+    /Simba_Answers.pdf$/,
+  );
+});
