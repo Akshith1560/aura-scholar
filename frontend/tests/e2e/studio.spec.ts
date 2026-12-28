@@ -35,7 +35,7 @@ test("exam library reveals methods and finds a past-paper page", async ({
 }) => {
   await page.setViewportSize({ width: 320, height: 760 });
   await page.goto("/");
-  await page.getByRole("link", { name: /Explore all exams/ }).click();
+  await page.getByRole("link", { name: /Browse exam library/ }).click();
   await page.getByLabel("Find an exam").fill("EAMCET");
   await expect(page.getByRole("button", { name: /EAPCET/ })).toHaveCount(2);
   await page.getByLabel("Find an exam").fill("GATE");

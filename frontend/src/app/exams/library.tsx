@@ -19,6 +19,13 @@ import {
   type Practice,
   type Paper,
 } from "../../lib/exams/library";
+import {
+  emptyProgress,
+  getAnswer,
+  score as scoreProgress,
+  setAnswer,
+  type ProgressRef,
+} from "../../lib/exams/progress";
 import tracks from "../../lib/exams/tracks.json";
 
 export default function Library({
@@ -186,17 +193,17 @@ function Drill({
   items: Practice[];
   local?: boolean;
 }) {
-  const [answers, save] = useState<number[]>([]);
+  const [answers, save] = useState<ProgressRef>({});
   const [i, go] = useState(0);
   const [hint, reveal] = useState(false);
   const q = items[i];
-  const score = answers.filter((v, j) => v === items[j].answer).length;
+  const { correct } = scoreProgress(answers, items);
   if (!q)
     return (
       <section className="exam-card">
         <small>SESSION COMPLETE</small>
         <h2>
-          {score} of {items.length} correct
+          {correct} of {items.length} correct
         </h2>
         {items.map((item, j) => (
           <details key={j}>
@@ -213,7 +220,7 @@ function Drill({
         <button
           className="ex-primary"
           onClick={() => {
-            save([]);
+            save({});
             go(0);
           }}
         >
@@ -221,7 +228,7 @@ function Drill({
         </button>
       </section>
     );
-  const answered = answers.length > i;
+  const answered = q.id in answers;
   return (
     <section className="exam-card">
       <div className="ex-meta">
@@ -249,12 +256,12 @@ function Drill({
           className="ex-option"
           key={o}
           disabled={answered}
-          onClick={() => save([...answers, j])}
+          onClick={() => save(setAnswer(answers, q.id, j))}
           data-state={
             answered
               ? j === q.answer
                 ? "correct"
-                : answers[i] === j
+                : answers[q.id] === j
                   ? "wrong"
                   : ""
               : ""
@@ -278,7 +285,7 @@ function Drill({
       {answered && (
         <div role="status">
           <h3>
-            {answers[i] === q.answer
+            {answers[q.id] === q.answer
               ? "Correct"
               : "Answer · " + q.options[q.answer]}
           </h3>

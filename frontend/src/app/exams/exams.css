@@ -15,7 +15,7 @@
 }
 .exam-hub nav {
   padding-bottom: 18px;
-  border-bottom: 1px solid var(--edge);
+  border-bottom: 1px solid var(--edge-soft);
 }
 .exam-hub a,
 .exam-hub button {
@@ -24,7 +24,7 @@
   gap: 8px;
   min-height: 44px;
   font-weight: 600;
-  color: var(--tone-4);
+  color: var(--ink);
 }
 .exam-hub a:hover {
   text-decoration: underline;
@@ -34,14 +34,16 @@
 }
 .exam-hub small {
   font-weight: 700;
-  color: var(--tone-4);
-  letter-spacing: 0.04em;
+  color: var(--steel);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 .exam-hub h1 {
   font-size: clamp(34px, 5vw, 58px);
-  letter-spacing: -0.05em;
+  letter-spacing: -0.03em;
   line-height: 1.08;
   margin: 10px 0;
+  color: var(--ink-deep);
 }
 .exam-hub p,
 .exam-grid span,
@@ -55,31 +57,52 @@
   font-size: clamp(20px, 3vw, 28px);
   line-height: 1.32;
   margin: 20px 0;
-  font-weight: 650;
+  font-weight: 600;
+  color: var(--ink-deep);
 }
 .exam-hub h3 {
   font-size: 18px;
-  font-weight: 650;
+  font-weight: 600;
   margin-top: 6px;
+  color: var(--ink-deep);
 }
 .mode-switch {
   display: inline-flex;
   max-width: 100%;
   padding: 5px;
   background: var(--surface-soft);
-  border-radius: 30px;
+  border: 1px solid var(--edge);
+  border-radius: 44px;
 }
 .mode-switch button,
 .exam-hub .ex-primary,
 .paper-shelf > button {
-  border-radius: 26px;
-  padding: 8px 16px;
+  border-radius: 44px;
+  padding: 8px 18px;
   font-size: 14px;
+  font-weight: 700;
+  border: 1px solid var(--edge);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  min-height: 40px;
+}
+.mode-switch button:hover,
+.exam-hub .ex-primary:hover,
+.paper-shelf > button:hover {
+  background: var(--surface-blue);
+  border-color: var(--edge);
 }
 .mode-switch [aria-pressed="true"],
 .exam-hub .ex-primary {
-  color: white;
-  background: #125eb8;
+  color: #ffffff;
+  background: var(--meta-blue);
+  border-color: var(--meta-blue);
+}
+.mode-switch [aria-pressed="true"]:hover,
+.exam-hub .ex-primary:hover {
+  background: var(--meta-blue-deep);
+  border-color: var(--meta-blue-deep);
 }
 .exam-search,
 .paper-filters > * {
@@ -99,39 +122,46 @@
 .exam-search input {
   width: 100%;
   min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15px;
 }
+.exam-search input:focus { outline: none; }
 .exam-grid,
 .paper-filters {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
-  gap: 16px;
+  gap: 20px;
 }
 .exam-grid button,
 .exam-card,
 .paper-shelf article {
-  border: 1px solid var(--edge);
-  border-radius: 22px;
-  padding: 22px;
+  border: 1px solid var(--edge-soft);
+  border-radius: 28px;
+  padding: 24px;
   background: var(--surface);
   box-shadow: var(--shadow-soft);
+  color: var(--ink);
 }
 .exam-grid button {
   flex-direction: column;
   align-items: stretch;
   text-align: left;
-  color: var(--ink);
+  cursor: pointer;
+}
+.exam-grid button:hover {
+  border-color: var(--meta-blue);
+  background: var(--surface-blue);
 }
 .exam-grid strong {
   font-size: 21px;
+  color: var(--ink-deep);
 }
 .exam-grid span {
   font-weight: 400;
+  color: var(--secondary);
   flex: 1;
-}
-.exam-grid button:hover,
-.exam-hub .ex-option:enabled:hover {
-  border-color: var(--tone-4);
-  background: var(--surface-blue);
 }
 .exam-card,
 .paper-shelf {
@@ -142,39 +172,51 @@
 }
 .exam-card progress {
   width: 100%;
-  accent-color: var(--tone-4);
+  accent-color: var(--meta-blue);
   height: 8px;
+  border-radius: 4px;
 }
 .exam-hub .ex-option {
   display: flex;
   width: 100%;
   border: 1px solid var(--edge);
-  padding: 12px;
+  padding: 12px 14px;
   border-radius: 14px;
   margin-bottom: 10px;
   text-align: left;
   color: var(--ink);
+  background: var(--surface);
+  cursor: pointer;
 }
+.exam-hub .ex-option:hover { border-color: var(--meta-blue); }
 .ex-option b {
   padding: 2px 9px;
   background: var(--surface-soft);
   border-radius: 8px;
+  color: var(--ink-deep);
 }
 .exam-hub [data-state="correct"] {
-  border: 2px solid #13936f;
+  border: 2px solid var(--tone-2);
+  color: var(--ink-deep);
+  background: color-mix(in oklch, var(--tone-2) 12%, transparent);
 }
 .exam-hub [data-state="wrong"] {
-  border: 2px solid #d14545;
+  border: 2px solid var(--red);
+  color: var(--ink-deep);
+  background: color-mix(in oklch, var(--red) 12%, transparent);
 }
 .exam-card aside {
   background: var(--surface-blue);
   padding: 16px;
   margin: 18px 0;
-  border-radius: 14px;
+  border-radius: 16px;
 }
 .exam-hub summary {
   padding: 12px 0;
   cursor: pointer;
+  font-weight: 700;
+  color: var(--ink-deep);
+  list-style: none;
 }
 .paper-shelf article {
   margin: 14px 0;
