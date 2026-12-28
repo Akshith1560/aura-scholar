@@ -129,6 +129,7 @@ test("all mental arithmetic examples give the advertised result", () => {
 
 test("international archive keeps publisher keys and solutions separate", () => {
   for (const [country, exam] of [
+    ["Europe · multiple hosts", "egmo"],
     ["New Zealand", "otago"],
     ["Japan", "mext"],
     ["Australia", "vce"],
@@ -148,7 +149,15 @@ test("international archive keeps publisher keys and solutions separate", () => 
   }
   for (const p of archive.filter((p) => p.sourceUrl)) {
     expect(new URL(p.sourceUrl!).protocol).toBe("https:");
-    if (p.exam === "vce") {
+    if (p.exam === "egmo") {
+      expect(p.translations?.length).toBeGreaterThan(0);
+      for (const t of p.translations ?? []) {
+        expect(t.url.split("paper-day")[0]).toBe(p.sourceUrl);
+        expect(t.url.split("paper-day")[1][0]).toBe(p.title[4]);
+      }
+    } else if (p.exam === "aapt") {
+      expect(new URL(p.key ?? p.solutionUrl!).host).toBe("www.aapt.org");
+    } else if (p.exam === "vce") {
       expect(p.title).not.toMatch(/report|sample|answer/i);
       expect(p.url).toMatch(/^https:\/\/www\.vcaa\.vic\.edu\.au\//);
     } else if (p.exam === "mext") {
@@ -178,4 +187,18 @@ test("paper filters distinguish key links from solution documents", () => {
     expect(result.total).toBe(archive.filter((p) => p[field]).length);
     expect(result.rows.every((p) => p[field])).toBe(true);
   }
+});
+
+test("US practice filter excludes administered physics papers", () => {
+  const rows = searchPapers(
+    archive,
+    new URLSearchParams({ country: "United States", kind: "practice" }),
+  ).rows;
+  expect(rows.length).toBeGreaterThan(0);
+  expect(rows.every((p) => p.exam === "sat")).toBe(true);
+  const results = searchPapers(
+    archive,
+    new URLSearchParams({ exam: "egmo", year: "2025", q: "French" }),
+  );
+  expect(results.total).toBe(2);
 });

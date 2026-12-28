@@ -252,3 +252,24 @@
 .paper-shelf article {
   overflow-wrap: anywhere;
 }
+.paper-language {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-block: 1rem;
+}
+.paper-language label {
+  min-width: 0;
+}
+.paper-language select {
+  display: block;
+  max-width: 100%;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--edge);
+}

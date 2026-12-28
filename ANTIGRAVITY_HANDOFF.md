@@ -18,6 +18,10 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-28 · European mathematics and US physics
+
+Continued PR #20 from 02faf0e. scripts/index_atlantic.py matches AAPT paper and answer links within each entry and groups EGMO translations by edition and day. The archive searches language names and keeps the PDF selector local to each paper. See [verification and source notes](EXAM_LIBRARY.md#europe-and-north-america). The latest package branch is handoff/atlantic-papers. Next check alternate language downloads and expand to additional regions, including Africa and the Middle East.
+
 ## 2026-12-28 · New Zealand and Indian olympiads
 
 PR #20 now includes the Otago practice track, HBCSE paper archive, publisher notices and verification of linked solution PDFs. The importer reads saved listings and shares PDF checks with index_pacific.py. See [source and reproduction notes](EXAM_LIBRARY.md#science-olympiads-and-junior-mathematics). Use feature/world-papers until merged, or handoff/olympiad-papers for this snapshot. Next review IOQ Part II variants and the unavailable VCE papers before expanding to more authorities.

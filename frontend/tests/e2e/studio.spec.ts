@@ -115,3 +115,20 @@ test("Otago practice links to the archive and flags an official correction", asy
     page.getByRole("link", { name: /Worked solutions/ }),
   ).toHaveAttribute("href", /Solutions2023.pdf$/);
 });
+
+test("EGMO language choices stay with their own competition day", async ({
+  page,
+}) => {
+  await page.goto("/exams");
+  await page.getByRole("button", { name: "Paper archive" }).click();
+  await page.getByLabel("Paper exam").selectOption("egmo");
+  await page.getByLabel("Paper year").selectOption("2025");
+  await expect(page.getByLabel("Paper language")).toHaveCount(2);
+  await page.getByLabel("Paper language").first().selectOption("French");
+  await expect(
+    page.getByRole("link", { name: /Open French PDF/ }),
+  ).toHaveAttribute("href", /egmo14\/paper-day1-French.pdf$/);
+  await expect(
+    page.getByRole("link", { name: /Open English PDF/ }),
+  ).toHaveAttribute("href", /egmo14\/paper-day2-English.pdf$/);
+});

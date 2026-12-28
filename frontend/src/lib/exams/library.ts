@@ -33,6 +33,8 @@ export const bank: Practice[] = [
 export const archiveOnly: Record<string, string> = {
   enem: "ENEM · Exame Nacional do Ensino Médio",
   mat: "Oxford MAT",
+  aapt: "US Physics Team · F=ma and USAPhO",
+  egmo: "European Girls’ Mathematical Olympiad (EGMO)",
   ino: "Indian National Olympiads",
   vce: "VCE · Victorian Certificate of Education",
   mext: "MEXT · Japanese Government Scholarships",
@@ -58,6 +60,7 @@ export type Paper = {
   solutionUrl?: string;
   sourceUrl?: string;
   notice?: string;
+  translations?: { language: string; url: string }[];
   publisher?: string;
   material?: string;
   pages?: number[];
@@ -77,6 +80,8 @@ export const countries: Record<string, string> = {
   ino: "India",
   otago: "New Zealand",
   sat: "United States",
+  aapt: "United States",
+  egmo: "Europe · multiple hosts",
 };
 export function searchPapers(papers: Paper[], params: URLSearchParams) {
   const exam = params.get("exam"),
@@ -96,7 +101,15 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
       (!year || String(p.year) === year) &&
       matchesKind(p, kind) &&
       words.every((w) =>
-        [countries[p.exam], labels[p.exam], p.title, p.material, p.publisher]
+        [
+          countries[p.exam],
+          labels[p.exam],
+          p.title,
+          p.material,
+          p.publisher,
+          p.translations &&
+            ["English", ...p.translations.map((t) => t.language)].join(" "),
+        ]
           .join(" ")
           .toLowerCase()
           .includes(w),

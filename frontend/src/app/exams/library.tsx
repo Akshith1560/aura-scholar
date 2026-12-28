@@ -368,7 +368,7 @@ function Archive({
             change();
           }}
         >
-          <option value="">All countries</option>
+          <option value="">All countries and regions</option>
           {[...new Set(Object.values(countries))].sort().map((name) => (
             <option key={name}>{name}</option>
           ))}
@@ -412,9 +412,7 @@ function Archive({
           }}
         >
           <option value="">All paper types</option>
-          <option value="Official paper">
-            Official international additions
-          </option>
+          <option value="Official paper">Official international papers</option>
           <option value="key">Published answer key</option>
           <option value="solutions">Worked solution document</option>
           <option value="indexed">Interactive answer checks</option>
@@ -425,7 +423,7 @@ function Archive({
         <input
           type="search"
           aria-label="Paper subject"
-          placeholder="Subject, paper or publisher"
+          placeholder="Subject, language or publisher"
           value={q}
           onChange={(e) => {
             search(e.target.value);
@@ -478,9 +476,13 @@ function Archive({
                   </p>
                 )
               )}
-              <a href={p.url} target="_blank" rel="noreferrer">
-                Open PDF ↗
-              </a>
+              {p.translations ? (
+                <TranslatedPaper paper={p} />
+              ) : (
+                <a href={p.url} target="_blank" rel="noreferrer">
+                  Open PDF ↗
+                </a>
+              )}
               {p.key && (
                 <a href={p.key} target="_blank" rel="noreferrer">
                   Answer key ↗
@@ -528,5 +530,30 @@ function Archive({
         </>
       )}
     </section>
+  );
+}
+
+function TranslatedPaper({ paper }: { paper: Paper }) {
+  const [language, choose] = useState("English");
+  const url =
+    paper.translations?.find((t) => t.language === language)?.url ?? paper.url;
+  return (
+    <div className="paper-language">
+      <label>
+        Paper language
+        <select
+          value={language}
+          onChange={(event) => choose(event.target.value)}
+        >
+          <option>English</option>
+          {paper.translations?.map((t) => (
+            <option key={t.language}>{t.language}</option>
+          ))}
+        </select>
+      </label>
+      <a href={url} target="_blank" rel="noreferrer">
+        Open {language} PDF ↗
+      </a>
+    </div>
   );
 }

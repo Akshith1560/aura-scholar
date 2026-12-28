@@ -1,0 +1,4496 @@
+[
+  {
+    "exam": "egmo",
+    "year": 2026,
+    "title": "Day 1 · France",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo15/",
+    "url": "https://www.egmo.org/egmos/egmo15/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Armenian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Armenian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bangla",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Bangla.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Chinese (Traditional)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-ChineseTraditional.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Icelandic",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Icelandic.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Kinyarwanda",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Kinyarwanda.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Swedish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Swedish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Ukrainian.pdf"
+      },
+      {
+        "language": "Uzbek",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day1-Uzbek.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo15/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2026,
+    "title": "Day 2 · France",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo15/",
+    "url": "https://www.egmo.org/egmos/egmo15/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Armenian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Armenian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bangla",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Bangla.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Chinese (Traditional)",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-ChineseTraditional.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Icelandic",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Icelandic.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Kinyarwanda",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Kinyarwanda.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Swedish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Swedish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Ukrainian.pdf"
+      },
+      {
+        "language": "Uzbek",
+        "url": "https://www.egmo.org/egmos/egmo15/paper-day2-Uzbek.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo15/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2026,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2026_FMA_exam.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2026_FMA_solutions_v2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2026,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2026-USAPhO-AAPT.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2026-USAPhO-AAPT_Sol.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2025,
+    "title": "Day 1 · Kosovo",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo14/",
+    "url": "https://www.egmo.org/egmos/egmo14/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Armenian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Armenian.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Chinese (Traditional)",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-ChineseTraditional.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-French.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Ukrainian.pdf"
+      },
+      {
+        "language": "Uzbek",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day1-Uzbek.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo14/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2025,
+    "title": "Day 2 · Kosovo",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo14/",
+    "url": "https://www.egmo.org/egmos/egmo14/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Armenian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Armenian.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Chinese (Traditional)",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-ChineseTraditional.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-French.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Ukrainian.pdf"
+      },
+      {
+        "language": "Uzbek",
+        "url": "https://www.egmo.org/egmos/egmo14/paper-day2-Uzbek.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo14/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2025,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2025_FMA-exam.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2025_FMA_solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2025,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO_Exam_25.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2025-USAPhO-Exam_solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2024,
+    "title": "Day 1 · Georgia",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo13/",
+    "url": "https://www.egmo.org/egmos/egmo13/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Algerian)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-ArabicAlgerian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Chinese (Traditional)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-ChineseTraditional.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo13/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2024,
+    "title": "Day 2 · Georgia",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo13/",
+    "url": "https://www.egmo.org/egmos/egmo13/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Algerian)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-ArabicAlgerian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Chinese (Traditional)",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-ChineseTraditional.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo13/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo13/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2024,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2024_F-ma_Exam.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/F-ma-2024-Solutions_v2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2024,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2024.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2024-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2023,
+    "title": "Day 1 · Slovenia",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo12/",
+    "url": "https://www.egmo.org/egmos/egmo12/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo12/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2023,
+    "title": "Day 2 · Slovenia",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo12/",
+    "url": "https://www.egmo.org/egmos/egmo12/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Chinese (Simplified)",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-ChineseSimplified.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Estonian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Estonian.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo12/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo12/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2023,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2023_F-ma_Exam.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/F-ma-2023-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2023,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2023.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2023-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2022,
+    "title": "Day 1 · Hungary",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo11/",
+    "url": "https://www.egmo.org/egmos/egmo11/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Syrian)",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-ArabicSyrian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo11/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2022,
+    "title": "Day 2 · Hungary",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo11/",
+    "url": "https://www.egmo.org/egmos/egmo11/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Syrian)",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-ArabicSyrian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo11/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo11/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2022,
+    "title": "F=ma exam A",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2022_Fma_Exam_A-2.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2022_Fma_Exam_A_Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2022,
+    "title": "F=ma exam B",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2022_Fma_Exam_B.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2022_Fma_Exam_B_Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2022,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2022.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2022-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2021,
+    "title": "Day 1 · Georgia",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo10/",
+    "url": "https://www.egmo.org/egmos/egmo10/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "English (US)",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-EnglishUS.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo10/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2021,
+    "title": "Day 2 · Georgia",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo10/",
+    "url": "https://www.egmo.org/egmos/egmo10/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "English (US)",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-EnglishUS.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo10/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo10/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2021,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/F-ma-2021.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/F-ma-2021-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2021,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2021.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2021-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2020,
+    "title": "Day 1 · the Netherlands",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo9/",
+    "url": "https://www.egmo.org/egmos/egmo9/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo9/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2020,
+    "title": "Day 2 · the Netherlands",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo9/",
+    "url": "https://www.egmo.org/egmos/egmo9/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Albanian (Kosovo)",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-AlbanianKosovo.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Croatian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Croatian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo9/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo9/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2020,
+    "title": "F=ma exam A",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2020_Fma_A_v2.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/2020_Fma_A_Solutions_v2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2020,
+    "title": "F=ma exam B",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2020_Fma_B.pdf",
+    "solutionUrl": "https://www.aapt.org/Common/upload/2020-Fma-Exam-B_solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2020,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2020.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2020-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2019,
+    "title": "Day 1 · Ukraine",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo8/",
+    "url": "https://www.egmo.org/egmos/egmo8/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Belarusian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Belarusian.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Serbian (BIH)",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-SerbianBIH.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2019,
+    "title": "Day 2 · Ukraine",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo8/",
+    "url": "https://www.egmo.org/egmos/egmo8/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Belarusian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Belarusian.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Danish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Danish.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Serbian (BIH)",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-SerbianBIH.pdf"
+      },
+      {
+        "language": "Slovak",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Slovak.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo8/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2019,
+    "title": "F=ma exam A",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2019_Fma_A.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2020/upload/2019_Fma_A_solution.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2019,
+    "title": "F=ma exam B",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/2019_Fma_B.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2020/upload/2019_Fma_B_solution_rev.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2019,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2019.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2019-Solutions-2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2018,
+    "title": "Day 1 · Italy",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo7/",
+    "url": "https://www.egmo.org/egmos/egmo7/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Serbian (BIH)",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-SerbianBIH.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo7/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2018,
+    "title": "Day 2 · Italy",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo7/",
+    "url": "https://www.egmo.org/egmos/egmo7/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Mongolian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Mongolian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Serbian (BIH)",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-SerbianBIH.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo7/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo7/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2018,
+    "title": "F=ma exam A",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2019/upload/Fma-2018-A.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2019/upload/Fma-2018-A-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2018,
+    "title": "F=ma exam B",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2019/upload/Fma-2018-B.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2019/upload/Fma-2018-B-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2018,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2018.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2018-Solutions-2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2017,
+    "title": "Day 1 · Switzerland",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo6/",
+    "url": "https://www.egmo.org/egmos/egmo6/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "English (US)",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-EnglishUS.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Serbian (BIH)",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-SerbianBIH.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo6/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2017,
+    "title": "Day 2 · Switzerland",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo6/",
+    "url": "https://www.egmo.org/egmos/egmo6/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "English (US)",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-EnglishUS.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-French.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Kazakh",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Kazakh.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Portuguese",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Portuguese.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Serbian (BIH)",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-SerbianBIH.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo6/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo6/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2017,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2018/upload/2017-Fma-exam.pdf",
+    "key": "https://www.aapt.org/physicsteam/2018/upload/Fma-Answers.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2017,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2017.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2017-Solutions-2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2016,
+    "title": "Day 1 · Romania",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo5/",
+    "url": "https://www.egmo.org/egmos/egmo5/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Czech.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-French.pdf"
+      },
+      {
+        "language": "French (Swiss)",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-FrenchSwiss.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo5/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2016,
+    "title": "Day 2 · Romania",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo5/",
+    "url": "https://www.egmo.org/egmos/egmo5/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Azerbaijani",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Azerbaijani.pdf"
+      },
+      {
+        "language": "Bosnian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Bosnian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Czech",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Czech.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-French.pdf"
+      },
+      {
+        "language": "French (Swiss)",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-FrenchSwiss.pdf"
+      },
+      {
+        "language": "Georgian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Georgian.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-German.pdf"
+      },
+      {
+        "language": "Greek",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Greek.pdf"
+      },
+      {
+        "language": "Hebrew",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Hebrew.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo5/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo5/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2016,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2016/upload/exam1-2016-3-1-2.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2016/upload/exam1-2016-3-1-solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2016,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2016-2.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2016-Solutions-2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2015,
+    "title": "Day 1 · Belarus",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo4/",
+    "url": "https://www.egmo.org/egmos/egmo4/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-French.pdf"
+      },
+      {
+        "language": "French (Swiss)",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-FrenchSwiss.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo4/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2015,
+    "title": "Day 2 · Belarus",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo4/",
+    "url": "https://www.egmo.org/egmos/egmo4/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Arabic (Tunisian)",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-ArabicTunisian.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-French.pdf"
+      },
+      {
+        "language": "French (Swiss)",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-FrenchSwiss.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Lithuanian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Lithuanian.pdf"
+      },
+      {
+        "language": "Macedonian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Macedonian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo4/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo4/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2015,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2015/upload/exam1-2015-1-8.pdf",
+    "key": "https://www.aapt.org/physicsteam/2016/upload/exam1-2015-1-8-answer-typo-corrected.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2015,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2015.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2015-Solutions-2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2014,
+    "title": "Day 1 · Türkiye",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo3/",
+    "url": "https://www.egmo.org/egmos/egmo3/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Farsi",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Farsi.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-French.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2014,
+    "title": "Day 2 · Türkiye",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo3/",
+    "url": "https://www.egmo.org/egmos/egmo3/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Albanian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Albanian.pdf"
+      },
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Farsi",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Farsi.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-French.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Japanese",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Japanese.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Spanish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Spanish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo3/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2014,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2015/upload/exam1-2014-2-2.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2015/upload/exam1-2014-2-2-solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2014,
+    "title": "USAPhO exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2014.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2014-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2013,
+    "title": "Day 1 · Luxembourg",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo2/",
+    "url": "https://www.egmo.org/egmos/egmo2/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-French.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Slovenian.pdf"
+      },
+      {
+        "language": "Swedish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Swedish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo2/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2013,
+    "title": "Day 2 · Luxembourg",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo2/",
+    "url": "https://www.egmo.org/egmos/egmo2/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-French.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Norwegian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Norwegian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Slovenian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Slovenian.pdf"
+      },
+      {
+        "language": "Swedish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Swedish.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo2/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "solutionUrl": "https://www.egmo.org/egmos/egmo2/solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2013,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2014/upload/exam1-2013-1-6-unlocked.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2014/upload/exam1-2013-solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2013,
+    "title": "Semi-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2013.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2013-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2012,
+    "title": "Day 1 · the United Kingdom",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo1/",
+    "url": "https://www.egmo.org/egmos/egmo1/paper-day1-English.pdf",
+    "translations": [
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Arabic.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-French.pdf"
+      },
+      {
+        "language": "French (Swiss)",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-FrenchSwiss.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Hungarian.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Italian.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Latvian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Serbian.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day1-Ukrainian.pdf"
+      }
+    ],
+    "material": "Official paper"
+  },
+  {
+    "exam": "egmo",
+    "year": 2012,
+    "title": "Day 2 · the United Kingdom",
+    "publisher": "EGMO",
+    "sourceUrl": "https://www.egmo.org/egmos/egmo1/",
+    "url": "https://www.egmo.org/egmos/egmo1/paper-day2-English.pdf",
+    "translations": [
+      {
+        "language": "Arabic",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Arabic.pdf"
+      },
+      {
+        "language": "Bulgarian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Bulgarian.pdf"
+      },
+      {
+        "language": "Dutch",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Dutch.pdf"
+      },
+      {
+        "language": "Finnish",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Finnish.pdf"
+      },
+      {
+        "language": "French",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-French.pdf"
+      },
+      {
+        "language": "French (Swiss)",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-FrenchSwiss.pdf"
+      },
+      {
+        "language": "German",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-German.pdf"
+      },
+      {
+        "language": "Hungarian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Hungarian.pdf"
+      },
+      {
+        "language": "Indonesian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Indonesian.pdf"
+      },
+      {
+        "language": "Italian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Italian.pdf"
+      },
+      {
+        "language": "Latvian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Latvian.pdf"
+      },
+      {
+        "language": "Polish",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Polish.pdf"
+      },
+      {
+        "language": "Romanian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Romanian.pdf"
+      },
+      {
+        "language": "Russian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Russian.pdf"
+      },
+      {
+        "language": "Serbian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Serbian.pdf"
+      },
+      {
+        "language": "Turkish",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Turkish.pdf"
+      },
+      {
+        "language": "Ukrainian",
+        "url": "https://www.egmo.org/egmos/egmo1/paper-day2-Ukrainian.pdf"
+      }
+    ],
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2012,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2013/upload/exam1-2012-unlocked.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2013/upload/exam1-2012-unlocked-solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2012,
+    "title": "Semi-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2012.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2012-Solutions-2.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2011,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2012/upload/WebAssign-exam1-2011-1-4.pdf",
+    "key": "https://www.aapt.org/physicsteam/2012/upload/exam1-2011-1-3-answers_1.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2011,
+    "title": "Semi-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2011.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2011-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2010,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2010/upload/2010_Fma.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2010/upload/2010_FmaSolutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2010,
+    "title": "Semi-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2010.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2010-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2009,
+    "title": "F=ma exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2010/upload/2009_F-ma.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2010/upload/2009_F-maSolutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2009,
+    "title": "Quarter-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/2010/upload/2009_QtrFinal.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/2010/upload/2009_QtrFinalSolutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2009,
+    "title": "Semi-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2009.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2009-Solutions.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "aapt",
+    "year": 2008,
+    "title": "Semi-Final exam",
+    "publisher": "AAPT",
+    "sourceUrl": "https://www.aapt.org/physicsteam/PT-exams.cfm",
+    "url": "https://www.aapt.org/physicsteam/upload/USAPhO-2008.pdf",
+    "solutionUrl": "https://www.aapt.org/physicsteam/upload/USAPhO-2008-Solutions.pdf",
+    "material": "Official paper"
+  }
+]

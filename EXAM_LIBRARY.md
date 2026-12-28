@@ -6,7 +6,7 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 The 15 practice tracks share 44 distinct questions. There are 26 original items and 18 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 3,671 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 3,743 primary document links, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
@@ -25,7 +25,7 @@ All 15 tracks have links. The 672 additions include 549 third-party copies, 87 s
 
 ## International archive pilot
 
-Choose Paper archive and filter by the country of the organizer. A country entry does not establish national coverage. The US collection currently contains SAT practice tests only. New entries are external links without locally graded questions.
+Choose Paper archive and filter by the country of the organizer. A country entry does not establish national coverage. The US collection includes SAT practice tests and administered physics papers. EGMO is grouped under Europe with the host shown for each edition. New entries are external links without locally graded questions.
 
 | Organizer and listing | Years represented | Papers | Related links |
 | --- | --- | ---: | --- |
@@ -52,6 +52,14 @@ Save the Japanese page as ap-jp and each Australian page as vce-SLUG using AU an
 - These 93 papers reference 72 distinct solution documents and one answer key. English and Hindi versions sometimes share solutions. All 166 distinct URLs returned PDF headers during the initial check. This does not validate every solution.
 
 Save the two official listings as hbc2 and otago in a local directory. Run `python scripts/index_olympiads.py /path/to/listings --verify > /tmp/olympiads.json` and review differences against frontend/src/lib/exams/olympiads.json. Test with `backend/.venv/bin/python -m pytest scripts/test_index*.py`.
+
+## Europe and North America
+
+- [AAPT](https://www.aapt.org/physicsteam/PT-exams.cfm) contributes 42 US physics competition papers from 2008–2026, with 39 solution documents and three answer files. The archive includes F=ma variants and USAPhO rounds. The importer requires paired links from the same list entry and skips training camp material.
+- [European Girls’ Mathematical Olympiad](https://www.egmo.org/egmos/) contributes two days per year from 2012–2026. Select Paper language to open an edition in another language. The 930 alternate links are excluded from the primary document count. Twelve editions have shared solution documents. The importer found no matching solutions.pdf for 2012, 2014 and 2019.
+- The 72 primary papers, 51 distinct solution files and three answer files returned PDF headers. Alternate language links are taken from the official edition pages. Only the two 2025 French papers were sampled among those translations.
+
+Save the AAPT listing as eu-usa and the EGMO edition pages as egmo1 through egmo15. Run `python scripts/index_atlantic.py /path/to/listings --verify > /tmp/atlantic.json`. Compare with frontend/src/lib/exams/atlantic.json before updating. The optional check covers the primary documents and associated answers. Use the existing importer test command above.
 
 ## Explain a pasted problem
 
