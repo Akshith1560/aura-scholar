@@ -6,7 +6,7 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 The 14 practice tracks share 40 distinct questions. There are 26 original items and 14 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 3,448 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 3,578 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
@@ -36,6 +36,14 @@ Choose Paper archive and filter by the country of the organizer. A country entry
 To reproduce the first batch, save the Oxford and Waterloo landing pages as mat and cemc in a local directory. Save each Inep yearly page as br/YYYY under it. Run `python scripts/index_world.py /path/to/directory > /tmp/candidates.json`. Review differences against frontend/src/lib/exams/world.json before updating it. Retain older records when rolling listings change. Never replace a full history with a single page. The parser pairs matching contest filenames and groups ENEM papers with keys from the same listing block and year. It skips ambiguous groups. A 2012 listing pointed to a 2011 key and that key is excluded.
 
 Only the first Waterloo page is indexed. The Oxford list excludes specimens and supplementary papers. ENEM includes booklet variants and resits. Sample 2025 Oxford and Waterloo paper and solution PDFs opened. The sampled Inep PDF host returned HTTP 503 during review. Use the linked year page if a download fails. Individual links and contents require further review.
+
+## Asia and Oceania
+
+- [Study in Japan](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html) lists 72 MEXT scholarship papers from 2022–2025. They reference 26 distinct answer documents. Some keys cover multiple subjects.
+- [VCAA](https://www.vcaa.vic.edu.au/assessment/vce/examination-specifications-past-examinations-and-examination-reports/mathematical-methods) provides the Victorian VCE archive. The first batch contains 58 papers across six subjects from selected years between 2003 and 2024. Each row links to its subject listing.
+- The 130 paper URLs and 26 answer URLs returned PDF headers during inspection. This checks file type only. Another 224 Australian candidates need rechecking after access failures, including maintenance responses. Assessment reports are excluded. Filter by Published answer key or Worked solution document across the entire archive.
+
+Save the Japanese page as ap-jp and each Australian page as vce-SLUG using AU and SUBJECTS in scripts/index_pacific.py. Run `python scripts/index_pacific.py /path/to/listings --verify > /tmp/pacific.json`. Omit --verify for all candidates. Review changes before updating frontend/src/lib/exams/pacific.json. Availability can change. Run `backend/.venv/bin/python -m pytest scripts/test_index_pacific.py` for grouping and filtering checks.
 
 ## Explain a pasted problem
 

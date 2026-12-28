@@ -129,21 +129,49 @@ test("all mental arithmetic examples give the advertised result", () => {
 
 test("international archive keeps publisher keys and solutions separate", () => {
   for (const [country, exam] of [
+    ["Japan", "mext"],
+    ["Australia", "vce"],
     ["Canada", "bcc"],
     ["United Kingdom", "mat"],
     ["Brazil", "enem"],
   ]) {
     const result = searchPapers(
       archive,
-      new URLSearchParams({ country, year: "2025" }),
+      new URLSearchParams({
+        country,
+        year: country === "Australia" ? "2024" : "2025",
+      }),
     );
     expect(result.total).toBeGreaterThan(0);
     expect(result.rows.every((p) => p.exam === exam)).toBe(true);
   }
   for (const p of archive.filter((p) => p.sourceUrl)) {
     expect(new URL(p.sourceUrl!).protocol).toBe("https:");
-    if (p.exam === "enem") {
+    if (p.exam === "vce") {
+      expect(p.title).not.toMatch(/report|sample|answer/i);
+      expect(p.url).toMatch(/^https:\/\/www\.vcaa\.vic\.edu\.au\//);
+    } else if (p.exam === "mext") {
+      const [year, category, subject] = p.url
+        .split("/")
+        .pop()!
+        .slice(0, -4)
+        .split("_");
+      const key = p.key!.split("/").pop()!.split("_");
+      expect(key.slice(0, 2)).toEqual([year, category]);
+      expect(key.slice(2, -1)).toContain(subject);
+    } else if (p.exam === "enem") {
       if (p.key) expect(p.key).toContain(String(p.year));
     } else expect(new URL(p.solutionUrl!).host).toBe(new URL(p.url).host);
+  }
+});
+
+test("paper filters distinguish key links from solution documents", () => {
+  for (const [kind, field] of [
+    ["key", "key"],
+    ["solutions", "solutionUrl"],
+  ] as const) {
+    const result = searchPapers(archive, new URLSearchParams({ kind }));
+    expect(result.total).toBe(archive.filter((p) => p[field]).length);
+    expect(result.rows.every((p) => p[field])).toBe(true);
   }
 });

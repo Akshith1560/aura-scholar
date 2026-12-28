@@ -33,6 +33,8 @@ export const bank: Practice[] = [
 export const archiveOnly: Record<string, string> = {
   enem: "ENEM · Exame Nacional do Ensino Médio",
   mat: "Oxford MAT",
+  vce: "VCE · Victorian Certificate of Education",
+  mext: "MEXT · Japanese Government Scholarships",
   bcc: "Beaver Computing Challenge",
   cds: "Combined Defence Services",
   ese: "Engineering Services",
@@ -68,6 +70,8 @@ export const countries: Record<string, string> = {
   enem: "Brazil",
   mat: "United Kingdom",
   bcc: "Canada",
+  mext: "Japan",
+  vce: "Australia",
   sat: "United States",
 };
 export function searchPapers(papers: Paper[], params: URLSearchParams) {
@@ -86,12 +90,7 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
       (!country || countries[p.exam] === country) &&
       (!exam || p.exam === exam) &&
       (!year || String(p.year) === year) &&
-      (!kind ||
-        (kind === "indexed"
-          ? !!p.answers
-          : kind === "practice"
-            ? p.material === "Similar practice" || p.exam === "sat"
-            : kind === p.material)) &&
+      matchesKind(p, kind) &&
       words.every((w) =>
         [countries[p.exam], labels[p.exam], p.title, p.material, p.publisher]
           .join(" ")
@@ -101,4 +100,22 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
   );
   const offset = Math.max(0, parseInt(params.get("offset") ?? "0", 10) || 0);
   return { total: found.length, rows: found.slice(offset, offset + 15) };
+}
+
+function matchesKind(p: Paper, kind: string | null) {
+  switch (kind) {
+    case null:
+    case "":
+      return true;
+    case "indexed":
+      return !!p.answers;
+    case "key":
+      return !!p.key;
+    case "solutions":
+      return !!p.solutionUrl;
+    case "practice":
+      return p.material === "Similar practice" || p.exam === "sat";
+    default:
+      return kind === p.material;
+  }
 }

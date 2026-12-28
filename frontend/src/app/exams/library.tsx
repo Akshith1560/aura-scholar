@@ -415,6 +415,8 @@ function Archive({
           <option value="Official paper">
             Official international additions
           </option>
+          <option value="key">Published answer key</option>
+          <option value="solutions">Worked solution document</option>
           <option value="indexed">Interactive answer checks</option>
           <option value="Third-party copy">Third-party copies</option>
           <option value="Memory-based">Memory-based</option>
