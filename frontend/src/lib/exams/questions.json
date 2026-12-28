@@ -564,5 +564,193 @@
       "number": 4,
       "url": "https://www.careerpower.in/2021/neet-2020-question-paper.pdf#page=2"
     }
+  },
+  {
+    "id": "otago-scaling-31",
+    "exams": [
+      "otago"
+    ],
+    "topic": "Scaling",
+    "stem": "A milk label lists 3.3 g of protein per 100 mL. How much protein is in 500 mL?",
+    "options": [
+      "6.6 g",
+      "13.2 g",
+      "16.5 g",
+      "33 g"
+    ],
+    "answer": 2,
+    "shortcut": "For a factor of five, multiply by ten and halve.",
+    "solution": "The bottle holds five 100 mL portions. Multiplying 3.3 by ten gives 33. Halving gives 16.5 g.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 1,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "id": "otago-unit-profit-32",
+    "exams": [
+      "otago"
+    ],
+    "topic": "Unit profit",
+    "stem": "A seller earns $10 per 400 g jar, $8 per 300 g jar or $6 per 200 g jar. If 120 kg is sold in each size, which size earns the greatest profit and how much?",
+    "options": [
+      "400 g · $3,000",
+      "300 g · $3,200",
+      "200 g · $3,600",
+      "400 g · $4,000"
+    ],
+    "answer": 2,
+    "shortcut": "Compare profits for 1,200 g, the smallest common multiple of all three jar sizes.",
+    "solution": "For 1,200 g the profits are 3 × $10 = $30, 4 × $8 = $32 and 6 × $6 = $36. There are 100 such lots in 120 kg, so the 200 g jars earn $3,600.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 2,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "id": "otago-balanced-primes-33",
+    "exams": [
+      "otago"
+    ],
+    "topic": "Balanced primes",
+    "stem": "Which prime lies exactly halfway between the primes immediately before and after it?",
+    "options": [
+      "51",
+      "53",
+      "57",
+      "59"
+    ],
+    "answer": 1,
+    "shortcut": "Eliminate multiples of three by summing digits. Then compare gaps instead of computing means.",
+    "solution": "51 and 57 are divisible by three. The neighbors of 53 are 47 and 59, both six away. The neighbors of 59 are 53 and 61, at distances six and two.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 3,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "id": "otago-cycles-34",
+    "exams": [
+      "otago"
+    ],
+    "topic": "Cycles",
+    "stem": "A pentagon has corners 1 through 5 clockwise. From corner n, move n edges clockwise in one turn. Starting at 2, where do you finish after ten turns?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "shortcut": "Stop tracing as soon as the starting corner repeats. Divide the turn count by the cycle length and keep the remainder.",
+    "solution": "The path is 2 → 4 → 3 → 1 → 2. Each four turns return you to 2. Ten turns give two full cycles plus two turns, ending at 3.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 4,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "id": "nsc-zero-product-35",
+    "exams": [
+      "nsc"
+    ],
+    "topic": "Zero product",
+    "stem": "Which list contains all solutions to x(x − 3) = 0?",
+    "options": [
+      "3 only",
+      "0 and 3",
+      "0 and −3",
+      "−3 and 3"
+    ],
+    "answer": 1,
+    "shortcut": "Set each factor equal to zero. Dividing by x would lose a root.",
+    "solution": "A product is zero if at least one factor is zero. The first gives x = 0 and the second gives x = 3. Substituting either value makes the product zero.",
+    "source": {
+      "year": 2024,
+      "paper": "NSC Mathematics P1",
+      "number": 1,
+      "part": "1.1",
+      "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8W2dAxBUTQA%3d&tabid=5193&portalid=0&mid=13724#page=3"
+    }
+  },
+  {
+    "id": "nsc-completing-the-square-36",
+    "exams": [
+      "nsc"
+    ],
+    "topic": "Completing the square",
+    "stem": "Find both roots of 2x² − 4x + 1 = 0, rounded to two decimal places.",
+    "options": [
+      "−1.71 and −0.29",
+      "0.50 and 1.50",
+      "0.29 and 1.71",
+      "0.71 and 1.29"
+    ],
+    "answer": 2,
+    "shortcut": "Halve the equation first. The first two terms then match the start of (x − 1)².",
+    "solution": "Divide by two to get x² − 2x + 0.5 = 0. Completing the square gives (x − 1)² = 0.5. The roots 1 ± √0.5 round to 0.29 and 1.71. Their sum is 2.",
+    "source": {
+      "year": 2024,
+      "paper": "NSC Mathematics P1",
+      "number": 1,
+      "part": "1.2",
+      "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8W2dAxBUTQA%3d&tabid=5193&portalid=0&mid=13724#page=3"
+    }
+  },
+  {
+    "id": "nsc-quadratic-inequalities-37",
+    "exams": [
+      "nsc"
+    ],
+    "topic": "Quadratic inequalities",
+    "stem": "For which real values of x is x² − 2x − 3 strictly positive?",
+    "options": [
+      "−1 < x < 3",
+      "x ≤ −1 or x ≥ 3",
+      "x < −3 or x > 1",
+      "x < −1 or x > 3"
+    ],
+    "answer": 3,
+    "shortcut": "An upward-opening quadratic with two different real roots is positive outside them. Strict inequalities exclude the roots.",
+    "solution": "Factor as (x + 1)(x − 3). Both factors are negative below −1 and positive above 3. Between the roots their signs differ, so the product is negative.",
+    "source": {
+      "year": 2024,
+      "paper": "NSC Mathematics P1",
+      "number": 1,
+      "part": "1.3",
+      "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8W2dAxBUTQA%3d&tabid=5193&portalid=0&mid=13724#page=3"
+    }
+  },
+  {
+    "id": "nsc-arithmetic-series-38",
+    "exams": [
+      "nsc"
+    ],
+    "topic": "Arithmetic series",
+    "stem": "An arithmetic sequence begins at 7 and increases by 5 each time. What is the sum of its first 20 terms?",
+    "options": [
+      "1,000",
+      "1,040",
+      "1,090",
+      "1,140"
+    ],
+    "answer": 2,
+    "shortcut": "Pair the first and last terms. Each of the ten pairs has exactly the same sum.",
+    "solution": "There are 19 gaps, so the final term is 7 + 19 × 5 = 102. The endpoints add to 109. Moving inward adds 5 at one end and subtracts 5 at the other, giving 10 × 109 = 1,090.",
+    "source": {
+      "year": 2024,
+      "paper": "NSC Mathematics P1",
+      "number": 2,
+      "part": "1.1",
+      "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8W2dAxBUTQA%3d&tabid=5193&portalid=0&mid=13724#page=3"
+    }
   }
 ]

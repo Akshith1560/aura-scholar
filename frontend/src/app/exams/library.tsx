@@ -13,6 +13,7 @@ import {
   Search,
 } from "lucide-react";
 import {
+  countries,
   bank,
   labels,
   type Practice,
@@ -237,7 +238,8 @@ function Drill({
         {q.source ? (
           <a href={q.source.url} target="_blank" rel="noreferrer">
             {local ? "Local" : "Adapted"} · {q.source.paper} {q.source.year} Q
-            {q.source.number} ↗
+            {q.source.number}
+            {q.source.part && "." + q.source.part} ↗
           </a>
         ) : (
           <span>Original practice</span>
@@ -316,6 +318,7 @@ function Archive({
   indexed: number;
 }) {
   const [exam, setExam] = useState(initial);
+  const [country, setCountry] = useState("");
   const [kind, setKind] = useState("");
   const [year, setYear] = useState("");
   const [q, search] = useState("");
@@ -324,6 +327,7 @@ function Archive({
   const params = new URLSearchParams({
     exam,
     year,
+    country,
     kind,
     q,
     offset: String(offset),
@@ -364,6 +368,20 @@ function Archive({
       </p>
       <div className="paper-filters">
         <select
+          aria-label="Exam country"
+          value={country}
+          onChange={(e) => {
+            setCountry(e.target.value);
+            setExam("");
+            change();
+          }}
+        >
+          <option value="">All countries and regions</option>
+          {[...new Set(Object.values(countries))].sort().map((name) => (
+            <option key={name}>{name}</option>
+          ))}
+        </select>
+        <select
           aria-label="Paper exam"
           value={exam}
           onChange={(e) => {
@@ -372,11 +390,13 @@ function Archive({
           }}
         >
           <option value="">All exams</option>
-          {Object.entries(labels).map(([id, label]) => (
-            <option value={id} key={id}>
-              {label}
-            </option>
-          ))}
+          {Object.entries(labels)
+            .filter(([id]) => !country || countries[id] === country)
+            .map(([id, label]) => (
+              <option value={id} key={id}>
+                {label}
+              </option>
+            ))}
         </select>
         <select
           aria-label="Paper year"
@@ -400,6 +420,10 @@ function Archive({
           }}
         >
           <option value="">All paper types</option>
+          <option value="Official paper">Official international papers</option>
+          <option value="key">Published answer key</option>
+          <option value="memo">Marking guidelines</option>
+          <option value="solutions">Worked solution document</option>
           <option value="indexed">Interactive answer checks</option>
           <option value="Third-party copy">Third-party copies</option>
           <option value="Memory-based">Memory-based</option>
@@ -408,7 +432,7 @@ function Archive({
         <input
           type="search"
           aria-label="Paper subject"
-          placeholder="Subject, paper or publisher"
+          placeholder="Subject, language or publisher"
           value={q}
           onChange={(e) => {
             search(e.target.value);
@@ -435,21 +459,47 @@ function Archive({
           {result.rows.map((p) => (
             <article key={p.url}>
               <small>
-                {labels[p.exam]} {p.year || "· Practice"}
+                {countries[p.exam]} · {labels[p.exam]} {p.year || "· Practice"}
               </small>
               <h3>{p.title}</h3>
-              {p.publisher && (
+              {p.notice && (
                 <p>
-                  {p.publisher} · {p.material} · check against the exam
-                  authority
+                  <strong>Publisher note</strong> · {p.notice}
                 </p>
               )}
-              <a href={p.url} target="_blank" rel="noreferrer">
-                Open PDF ↗
-              </a>
+              {p.sourceUrl ? (
+                <p>
+                  <a href={p.sourceUrl} target="_blank" rel="noreferrer">
+                    {p.publisher} archive ↗
+                  </a>{" "}
+                  · {p.material}{" "}
+                  {p.exam === "enem" && (
+                    <span>· {p.url.split("/").pop()?.replace(".pdf", "")}</span>
+                  )}
+                </p>
+              ) : (
+                p.publisher && (
+                  <p>
+                    {p.publisher} · {p.material} · check against the exam
+                    authority
+                  </p>
+                )
+              )}
+              {p.translations ? (
+                <TranslatedPaper paper={p} />
+              ) : (
+                <a href={p.url} target="_blank" rel="noreferrer">
+                  Open PDF ↗
+                </a>
+              )}
               {p.key && (
                 <a href={p.key} target="_blank" rel="noreferrer">
                   Answer key ↗
+                </a>
+              )}
+              {p.solutionUrl && (
+                <a href={p.solutionUrl} target="_blank" rel="noreferrer">
+                  Worked solutions ↗
                 </a>
               )}
               {p.answers && <KeyCheck paper={p} />}
@@ -489,5 +539,45 @@ function Archive({
         </>
       )}
     </section>
+  );
+}
+
+function TranslatedPaper({ paper }: { paper: Paper }) {
+  const [language, choose] = useState("English");
+  const { url, memo, book, insert } =
+    paper.translations?.find((t) => t.language === language) ?? paper;
+  return (
+    <div className="paper-language">
+      <label>
+        Paper language
+        <select
+          value={language}
+          onChange={(event) => choose(event.target.value)}
+        >
+          <option>English</option>
+          {paper.translations?.map((t) => (
+            <option key={t.language}>{t.language}</option>
+          ))}
+        </select>
+      </label>
+      <a href={url} target="_blank" rel="noreferrer">
+        Open {language} PDF ↗
+      </a>
+      {memo && (
+        <a href={memo} target="_blank" rel="noreferrer">
+          Marking guidelines ↗
+        </a>
+      )}
+      {book && (
+        <a href={book} target="_blank" rel="noreferrer">
+          Blank answer book ↗
+        </a>
+      )}
+      {insert && (
+        <a href={insert} target="_blank" rel="noreferrer">
+          Addendum ↗
+        </a>
+      )}
+    </div>
   );
 }

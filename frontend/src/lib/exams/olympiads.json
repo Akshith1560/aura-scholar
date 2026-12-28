@@ -1,0 +1,934 @@
+[
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part one · Year 10",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Year10PartOneQuestions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Year10PartOneSolutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part one · Year 11",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Year11PartOneQuestions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Year11PartOneSolutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part one · Year 12",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Year12PartOneQuestions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Year12PartOneSolutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part one · Year 9",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Year9PartOneQuestions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Year9PartOneSolutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part two · Year 10",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/2026/Year10Questions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/2026/Year10Solutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part two · Year 11",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/2026/Year11Questions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/2026/Year11Solutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part two · Year 12",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/2026/Year12Questions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/2026/Year12Solutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2026,
+    "title": "Part two · Year 9",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/2026/Year9Questions2026.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/2026/Year9Solutions2026.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2025,
+    "title": "INAO · Astronomy · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2025-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO-Solutions-20250221.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2025,
+    "title": "INAO · Astronomy · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2025-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO-Solutions-20250221.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2025,
+    "title": "INBO · Biology · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2025-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2025-Solution-20250219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2025,
+    "title": "INBO · Biology · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2025-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2025-Solution-20250219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2025,
+    "title": "INChO · Chemistry · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2025-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2025-Solution-20250219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2025,
+    "title": "INChO · Chemistry · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2025-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2025-Solution-20250219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2025,
+    "title": "Part two",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Solutions2025.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INAO · Astronomy · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2024-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INAO · Astronomy · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2024-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INBO · Biology · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2024-Question-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INBO · Biology · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2024-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INChO · Chemistry · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2024-Question-1.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INChO · Chemistry · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2024-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INPhO · Physics · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPHO2024-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2024,
+    "title": "INPhO · Physics · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPHO2024-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2024-Solution-20240220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2024,
+    "title": "Part two",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2024.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Solutions2024.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INAO · Astronomy · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2023-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INAO · Astronomy · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2023-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INBO · Biology · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2023-Questions-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2023-Solutions-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INBO · Biology · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2023-Questions-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2023-Solutions-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INChO · Chemistry · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2023-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INJSO · Junior Science · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2023-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INJSO · Junior Science · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2023-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INPhO · Physics · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2023-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2023,
+    "title": "INPhO · Physics · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2023-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2023-Solution-20230215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2023,
+    "title": "Part two",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2023.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Solutions2023.pdf",
+    "notice": "Otago reports an error in the published solution to question 8(b).",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2022,
+    "title": "Part two",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2022.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Solutions2022.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INAO · Astronomy · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2020-Questions-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INAO · Astronomy · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2020-Questions-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INBO · Biology · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2020-Questions-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INBO · Biology · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2020-Questions-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INChO · Chemistry · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2020-Questions-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INChO · Chemistry · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2020-Questions-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INJSO · Junior Science · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2020-Questions-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INJSO · Junior Science · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2020-Questions-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INPhO · Physics · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPHO2020-Questions-en.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPHO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2020,
+    "title": "INPhO · Physics · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2020-Questions-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPHO2020-Solutions-20200220.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INAO · Astronomy · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2019-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2019-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INBO · Biology · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2019-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INBO · Biology · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2019-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INChO · Chemistry · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2019-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2019-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INChO · Chemistry · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INCHO2019-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2019-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INJSO · Junior Science · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2019-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INJSO · Junior Science · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2019-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INPhO · Physics · QP (English)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2019-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2019-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2019,
+    "title": "INPhO · Physics · QP (Hindi)",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2019-Question-hi.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2019-Solution-20190219.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2018,
+    "title": "INAO · Astronomy · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2018-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INAO2018-Solution-20180213.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2018,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2018-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2018-Solution-20180213.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2018,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2018-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2018-Solution-20180213.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2018,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2018-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2018-Solution-20180228.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2018,
+    "title": "INPhO · Physics · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2018-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INPhO2018-Solution-20180213.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2017,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2017-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INBO2017-Solution-20170215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2017,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2017-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO2017-Solution-20170215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2017,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2017-Question.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INJSO2017-Solution-20170215.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2016,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2016-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2016-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2016,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO-2016.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/Frozen-solutions-INChO-2016.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2016,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2015,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2015-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2015-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2015,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2015-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2015-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2015,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2014,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2014-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2014-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2014,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2014-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2014-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2014,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2014-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2013,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2013-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2013-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2013,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2013-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2013-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2013,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2013-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2013,
+    "title": "INPhO · Physics · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2013-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2013-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2013,
+    "title": "Part two",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2013.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Solutions2013.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2012,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2012-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2012-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2012,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2012-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2012-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2012,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2012-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2012,
+    "title": "INPhO · Physics · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2012-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2012-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2011,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/Theory_Paper-INBO2011.pdf",
+    "key": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/Answerkey-INBO-2011.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2011,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO-2011.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/Frozen-solutions-INChO-2011.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2011,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2010,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2010-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2010-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2010,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2010-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2010-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2010,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2010,
+    "title": "INPhO · Physics · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2010-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2010-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2009,
+    "title": "INBO · Biology · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2009-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inbo2009-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2009,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INCHO-2009-paper.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/incho2009-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2009,
+    "title": "INJSO · Junior Science · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2009,
+    "title": "INPhO · Physics · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2009-Q.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inpho2009-S.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "ino",
+    "year": 2008,
+    "title": "INChO · Chemistry · Question Paper",
+    "publisher": "HBCSE",
+    "sourceUrl": "https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/",
+    "url": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/INChO-2008.pdf",
+    "solutionUrl": "https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/Solutions-INChO-2008.pdf",
+    "material": "Official paper"
+  },
+  {
+    "exam": "otago",
+    "year": 2007,
+    "title": "Part two",
+    "publisher": "University of Otago",
+    "sourceUrl": "https://www.maths.otago.ac.nz/jmc/previous/",
+    "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2007.pdf",
+    "solutionUrl": "https://www.maths.otago.ac.nz/jmc/previous/solutions/Solutions2007.pdf",
+    "notice": "Otago has removed some content from these files.",
+    "material": "Official paper"
+  }
+]

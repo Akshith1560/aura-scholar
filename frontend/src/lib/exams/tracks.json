@@ -96,5 +96,19 @@
     "focus": "Diploma engineering · selected 2025 examples",
     "aliases": "Telangana TS ECET",
     "site": "https://ecet.tgche.ac.in/"
+  },
+  {
+    "id": "otago",
+    "name": "Otago Junior Mathematics Competition",
+    "aliases": "New Zealand JMC",
+    "focus": "Ratios, prime numbers and patterns",
+    "site": "https://www.maths.otago.ac.nz/jmc/"
+  },
+  {
+    "id": "nsc",
+    "name": "South Africa · National Senior Certificate",
+    "aliases": "NSC grade 12 matric DBE",
+    "site": "https://www.education.gov.za/2024NSCNovemberpastpapers.aspx",
+    "focus": "Mathematics Paper 1 · quadratic equations and inequalities"
   }
 ]

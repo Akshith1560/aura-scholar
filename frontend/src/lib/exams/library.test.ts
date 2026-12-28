@@ -1,6 +1,7 @@
 import { expect, test } from "vitest";
 import {
   bank,
+  countries,
   labels,
   searchPapers,
   type Paper,
@@ -8,7 +9,7 @@ import {
   type Practice,
 } from "./library";
 import { readPack } from "./import";
-import archive from "./archive.json";
+import archive from "./papers";
 import tracks from "./tracks.json";
 import questions from "./questions.json";
 
@@ -30,6 +31,7 @@ test("archive URLs and page maps are internally consistent", () => {
   expect(new Set(papers.map((p) => p.url)).size).toBe(papers.length);
   for (const p of papers) {
     if (
+      !countries[p.exam] ||
       !labels[p.exam] ||
       !p.title ||
       new URL(p.url).protocol !== "https:" ||
@@ -134,6 +136,139 @@ test("all mental arithmetic examples give the advertised result", () => {
   });
 });
 
+test("international archive keeps publisher keys and solutions separate", () => {
+  for (const [country, exam] of [
+    ["Europe · multiple hosts", "egmo"],
+    ["New Zealand", "otago"],
+    ["Japan", "mext"],
+    ["Australia", "vce"],
+    ["Canada", "bcc"],
+    ["United Kingdom", "mat"],
+    ["Brazil", "enem"],
+    ["Brazil", "obm"],
+    ["Türkiye", "tubitak"],
+    ["South Africa", "samf"],
+  ]) {
+    const result = searchPapers(
+      archive,
+      new URLSearchParams({
+        country,
+        exam,
+        year: country === "Australia" ? "2024" : "2025",
+      }),
+    );
+    expect(result.total).toBeGreaterThan(0);
+    expect(result.rows.every((p) => p.exam === exam)).toBe(true);
+  }
+  for (const p of archive.filter((p) => p.sourceUrl)) {
+    expect(new URL(p.sourceUrl!).protocol).toBe("https:");
+    if (p.exam === "nsc") {
+      expect(p.translations?.[0].language).toBe("Afrikaans");
+      for (const variant of [p, ...(p.translations ?? [])]) {
+        expect(variant.memo).toBeTruthy();
+        expect(variant.memo).not.toBe(variant.url);
+        for (const link of [
+          variant.url,
+          variant.memo,
+          variant.book,
+          variant.insert,
+        ]) {
+          if (link)
+            expect(new URL(link).origin).toBe("https://www.education.gov.za");
+        }
+      }
+    } else if (p.exam === "tubitak" || p.exam === "obm" || p.exam === "samf") {
+      for (const link of [
+        p.url,
+        p.key,
+        p.solutionUrl,
+        ...(p.translations ?? []).map((t) => t.url),
+      ]) {
+        if (link)
+          expect(new URL(link).origin).toBe(new URL(p.sourceUrl!).origin);
+      }
+    } else if (p.exam === "egmo") {
+      expect(p.translations?.length).toBeGreaterThan(0);
+      for (const t of p.translations ?? []) {
+        expect(t.url.split("paper-day")[0]).toBe(p.sourceUrl);
+        expect(t.url.split("paper-day")[1][0]).toBe(p.title[4]);
+      }
+    } else if (p.exam === "aapt") {
+      expect(new URL(p.key ?? p.solutionUrl!).host).toBe("www.aapt.org");
+    } else if (p.exam === "vce") {
+      expect(p.title).not.toMatch(/report|sample|answer/i);
+      expect(p.url).toMatch(/^https:\/\/www\.vcaa\.vic\.edu\.au\//);
+    } else if (p.exam === "mext") {
+      const [year, category, subject] = p.url
+        .split("/")
+        .pop()!
+        .slice(0, -4)
+        .split("_");
+      const key = p.key!.split("/").pop()!.split("_");
+      expect(key.slice(0, 2)).toEqual([year, category]);
+      expect(key.slice(2, -1)).toContain(subject);
+    } else if (p.exam === "ino") {
+      expect(p.key ?? p.solutionUrl).toContain(String(p.year));
+      expect(p.url).toContain(String(p.year));
+    } else if (p.exam === "enem") {
+      if (p.key) expect(p.key).toContain(String(p.year));
+    } else expect(new URL(p.solutionUrl!).host).toBe(new URL(p.url).host);
+  }
+});
+
+test("paper filters distinguish key links from solution documents", () => {
+  for (const [kind, field] of [
+    ["key", "key"],
+    ["solutions", "solutionUrl"],
+    ["memo", "memo"],
+  ] as const) {
+    const result = searchPapers(archive, new URLSearchParams({ kind }));
+    expect(result.total).toBe(archive.filter((p) => p[field]).length);
+    expect(result.rows.every((p) => p[field])).toBe(true);
+  }
+});
+
+test("US practice filter excludes administered physics papers", () => {
+  const rows = searchPapers(
+    archive,
+    new URLSearchParams({ country: "United States", kind: "practice" }),
+  ).rows;
+  expect(rows.length).toBeGreaterThan(0);
+  expect(rows.every((p) => p.exam === "sat")).toBe(true);
+  const results = searchPapers(
+    archive,
+    new URLSearchParams({ exam: "egmo", year: "2025", q: "French" }),
+  );
+  expect(results.total).toBe(2);
+});
+
+test("Brazil includes both olympiad and entrance exam papers", () => {
+  const brazil = searchPapers(
+    archive,
+    new URLSearchParams({ country: "Brazil" }),
+  );
+  expect(brazil.total).toBe(
+    archive.filter((p) => ["obm", "enem"].includes(p.exam)).length,
+  );
+  expect(
+    searchPapers(
+      archive,
+      new URLSearchParams({ country: "Brazil", exam: "samf" }),
+    ).total,
+  ).toBe(0);
+});
+
+test("paper searches accept unaccented names and Turkish dotted letters", () => {
+  for (const [q, exam] of [
+    ["tubitak fizik", "tubitak"],
+    ["olimpiada brasileira", "obm"],
+  ]) {
+    const result = searchPapers(archive, new URLSearchParams({ q }));
+    expect(result.total).toBeGreaterThan(0);
+    expect(result.rows.every((p) => p.exam === exam)).toBe(true);
+  }
+});
+
 function baseQuestion(overrides: Partial<Practice> = {}): Practice {
   return {
     id: "q-base",
@@ -148,10 +283,10 @@ function baseQuestion(overrides: Partial<Practice> = {}): Practice {
   };
 }
 
-test("dataset integrity: all 30 questions, unique stable ids, valid options/answers, intact provenance", () => {
-  expect(questions).toHaveLength(30);
+test("dataset integrity: all 38 questions, unique stable ids, valid options/answers, intact provenance", () => {
+  expect(questions).toHaveLength(38);
   const ids = questions.map((q) => q.id);
-  expect(new Set(ids).size).toBe(30);
+  expect(new Set(ids).size).toBe(38);
   for (const q of questions) {
     expect(typeof q.id).toBe("string");
     expect(q.id.trim().length).toBeGreaterThan(0);
@@ -171,7 +306,7 @@ test("dataset integrity: all 30 questions, unique stable ids, valid options/answ
     expect(q.solution.length).toBeGreaterThan(15);
   }
   const sourced = questions.filter((q) => q.source);
-  expect(sourced.length).toBe(4);
+  expect(sourced.length).toBe(12);
   for (const q of sourced) {
     expect(q.source!.url).toMatch(/^https:/);
     expect(typeof q.source!.year).toBe("number");

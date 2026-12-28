@@ -18,6 +18,32 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-28 · South African NSC
+
+Continued PR #20 from 99b40ff. Added a Grade 12 mathematics practice track and 44 bilingual archive entries. The language selector changes all attached documents together. See [source checks and rebuilding](EXAM_LIBRARY.md#south-african-national-senior-certificate) and scripts/test_index_nsc.py. Use feature/world-papers until merged or handoff/nsc-papers for this snapshot. Next review the five excluded pairs and extend the subject and year selection.
+
+## 2026-12-28 · Türkiye, South Africa and Brazil
+
+Continued PR #20 from 9421af6 on feature/world-papers. Added scripts/index_regional.py, regional.json, accent-insensitive paper search and tests for multilingual selection and source matching. Read [rebuild and coverage notes](EXAM_LIBRARY.md#türkiye-south-africa-and-brazil). The latest snapshot is on handoff/regional-papers. Next retry the eight SAMF translations and cover additional African and Middle Eastern entrance exams. Continue to distinguish linked documents from locally worked questions.
+
+## 2026-12-28 · European mathematics and US physics
+
+Continued PR #20 from 02faf0e. scripts/index_atlantic.py matches AAPT paper and answer links within each entry and groups EGMO translations by edition and day. The archive searches language names and keeps the PDF selector local to each paper. See [verification and source notes](EXAM_LIBRARY.md#europe-and-north-america). The latest package branch is handoff/atlantic-papers. Next check alternate language downloads and expand to additional regions, including Africa and the Middle East.
+
+## 2026-12-28 · New Zealand and Indian olympiads
+
+PR #20 now includes the Otago practice track, HBCSE paper archive, publisher notices and verification of linked solution PDFs. The importer reads saved listings and shares PDF checks with index_pacific.py. See [source and reproduction notes](EXAM_LIBRARY.md#science-olympiads-and-junior-mathematics). Use feature/world-papers until merged, or handoff/olympiad-papers for this snapshot. Next review IOQ Part II variants and the unavailable VCE papers before expanding to more authorities.
+
+## 2026-12-28 · Japan and Australia
+
+Continued PR #20 on feature/world-papers. Added 72 MEXT and 58 VCE paper links, shared key matching, document filters and scripts/index_pacific.py. See [rebuild and review instructions](EXAM_LIBRARY.md#asia-and-oceania). The handoff/pacific-papers snapshot supersedes handoff/world-papers. Retry 224 VCE candidates and review actual content before adding question-level grading. The counts describe documents, not unique sittings.
+
+## 2026-12-28 · International archive pilot
+
+Started feature/world-papers from c6aa215 after PRs #17 and #18. Use /exams → Paper archive → Exam country. scripts/index_world.py reads local official listings. The server combines world.json and archive.json through papers.ts. No migration or new dependencies. See [sources, verification and rebuild steps](EXAM_LIBRARY.md#international-archive-pilot).
+
+Next check Inep download availability and unmatched keys, index earlier Waterloo pages, then expand to additional authorities. Keep a separate count of linked documents, individually indexed questions and reviewed solutions. The previous handoff ZIP predates this change. Use the Git branch directly.
+
 ## 2026-12-27 · Paper coverage and shortcuts
 
 PRs #15 and #16 are on main at 6b0813e. Until merged, use feature/paper-coverage for this work. The handoff/paper-coverage branch holds the source ZIP, Git bundle and SHA256SUMS.txt for this snapshot.
