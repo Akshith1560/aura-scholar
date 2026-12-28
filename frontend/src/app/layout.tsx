@@ -1,8 +1,11 @@
 import "./style.css";
+import { MetaNavbar } from "../components/meta/meta-navbar";
+import { MetaFooter } from "../components/meta/meta-footer";
+
 export const metadata = {
   description:
     "Plan your TG ECET study time by exam weight and browse engineering syllabus units.",
-  title: "TG ECET · Aura Scholar",
+  title: "TG ECET – Aura Scholar",
 };
 export const viewport = {
   width: "device-width",
@@ -20,7 +23,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: restore }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <MetaNavbar />
+        {children}
+        <MetaFooter />
+      </body>
     </html>
   );
 }
