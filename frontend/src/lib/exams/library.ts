@@ -31,6 +31,9 @@ export const bank: Practice[] = [
   })),
 ];
 export const archiveOnly: Record<string, string> = {
+  enem: "ENEM · Exame Nacional do Ensino Médio",
+  mat: "Oxford MAT",
+  bcc: "Beaver Computing Challenge",
   cds: "Combined Defence Services",
   ese: "Engineering Services",
   capf: "CAPF",
@@ -49,14 +52,28 @@ export type Paper = {
   title: string;
   url: string;
   key?: string;
+  solutionUrl?: string;
+  sourceUrl?: string;
   publisher?: string;
   material?: string;
   pages?: number[];
   answers?: (string | null)[];
 };
+export const countries: Record<string, string> = {
+  ...Object.fromEntries(
+    "ssc gate rrb neet nda tg ap upsc jee advanced cat bank ecet cds ese capf geo cms ifs ies"
+      .split(" ")
+      .map((id) => [id, "India"]),
+  ),
+  enem: "Brazil",
+  mat: "United Kingdom",
+  bcc: "Canada",
+  sat: "United States",
+};
 export function searchPapers(papers: Paper[], params: URLSearchParams) {
   const exam = params.get("exam"),
     year = params.get("year");
+  const country = params.get("country");
   const kind = params.get("kind");
   const words = (params.get("q") ?? "")
     .trim()
@@ -66,6 +83,7 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
     .slice(0, 8);
   const found = papers.filter(
     (p) =>
+      (!country || countries[p.exam] === country) &&
       (!exam || p.exam === exam) &&
       (!year || String(p.year) === year) &&
       (!kind ||
@@ -75,7 +93,7 @@ export function searchPapers(papers: Paper[], params: URLSearchParams) {
             ? p.material === "Similar practice" || p.exam === "sat"
             : kind === p.material)) &&
       words.every((w) =>
-        [labels[p.exam], p.title, p.material, p.publisher]
+        [countries[p.exam], labels[p.exam], p.title, p.material, p.publisher]
           .join(" ")
           .toLowerCase()
           .includes(w),

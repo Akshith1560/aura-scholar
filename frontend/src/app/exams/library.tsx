@@ -13,6 +13,7 @@ import {
   Search,
 } from "lucide-react";
 import {
+  countries,
   bank,
   labels,
   type Practice,
@@ -309,6 +310,7 @@ function Archive({
   indexed: number;
 }) {
   const [exam, setExam] = useState(initial);
+  const [country, setCountry] = useState("");
   const [kind, setKind] = useState("");
   const [year, setYear] = useState("");
   const [q, search] = useState("");
@@ -317,6 +319,7 @@ function Archive({
   const params = new URLSearchParams({
     exam,
     year,
+    country,
     kind,
     q,
     offset: String(offset),
@@ -357,6 +360,20 @@ function Archive({
       </p>
       <div className="paper-filters">
         <select
+          aria-label="Exam country"
+          value={country}
+          onChange={(e) => {
+            setCountry(e.target.value);
+            setExam("");
+            change();
+          }}
+        >
+          <option value="">All countries</option>
+          {[...new Set(Object.values(countries))].sort().map((name) => (
+            <option key={name}>{name}</option>
+          ))}
+        </select>
+        <select
           aria-label="Paper exam"
           value={exam}
           onChange={(e) => {
@@ -365,11 +382,13 @@ function Archive({
           }}
         >
           <option value="">All exams</option>
-          {Object.entries(labels).map(([id, label]) => (
-            <option value={id} key={id}>
-              {label}
-            </option>
-          ))}
+          {Object.entries(labels)
+            .filter(([id]) => !country || countries[id] === country)
+            .map(([id, label]) => (
+              <option value={id} key={id}>
+                {label}
+              </option>
+            ))}
         </select>
         <select
           aria-label="Paper year"
@@ -393,6 +412,9 @@ function Archive({
           }}
         >
           <option value="">All paper types</option>
+          <option value="Official paper">
+            Official international additions
+          </option>
           <option value="indexed">Interactive answer checks</option>
           <option value="Third-party copy">Third-party copies</option>
           <option value="Memory-based">Memory-based</option>
@@ -428,14 +450,26 @@ function Archive({
           {result.rows.map((p) => (
             <article key={p.url}>
               <small>
-                {labels[p.exam]} {p.year || "· Practice"}
+                {countries[p.exam]} · {labels[p.exam]} {p.year || "· Practice"}
               </small>
               <h3>{p.title}</h3>
-              {p.publisher && (
+              {p.sourceUrl ? (
                 <p>
-                  {p.publisher} · {p.material} · check against the exam
-                  authority
+                  <a href={p.sourceUrl} target="_blank" rel="noreferrer">
+                    {p.publisher} archive ↗
+                  </a>{" "}
+                  · {p.material}{" "}
+                  {p.exam === "enem" && (
+                    <span>· {p.url.split("/").pop()?.replace(".pdf", "")}</span>
+                  )}
                 </p>
+              ) : (
+                p.publisher && (
+                  <p>
+                    {p.publisher} · {p.material} · check against the exam
+                    authority
+                  </p>
+                )
               )}
               <a href={p.url} target="_blank" rel="noreferrer">
                 Open PDF ↗
@@ -443,6 +477,11 @@ function Archive({
               {p.key && (
                 <a href={p.key} target="_blank" rel="noreferrer">
                   Answer key ↗
+                </a>
+              )}
+              {p.solutionUrl && (
+                <a href={p.solutionUrl} target="_blank" rel="noreferrer">
+                  Worked solutions ↗
                 </a>
               )}
               {p.answers && <KeyCheck paper={p} />}

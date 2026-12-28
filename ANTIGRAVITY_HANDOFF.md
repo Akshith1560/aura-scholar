@@ -18,6 +18,12 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-28 · International archive pilot
+
+Started feature/world-papers from c6aa215 after PRs #17 and #18. Use /exams → Paper archive → Exam country. scripts/index_world.py reads local official listings. The server combines world.json and archive.json through papers.ts. No migration or new dependencies. See [sources, verification and rebuild steps](EXAM_LIBRARY.md#international-archive-pilot).
+
+Next check Inep download availability and unmatched keys, index earlier Waterloo pages, then expand to additional authorities. Keep a separate count of linked documents, individually indexed questions and reviewed solutions. The previous handoff ZIP predates this change. Use the Git branch directly.
+
 ## 2026-12-27 · Paper coverage and shortcuts
 
 PRs #15 and #16 are on main at 6b0813e. Until merged, use feature/paper-coverage for this work. The handoff/paper-coverage branch holds the source ZIP, Git bundle and SHA256SUMS.txt for this snapshot.

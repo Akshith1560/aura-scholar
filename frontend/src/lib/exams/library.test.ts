@@ -1,7 +1,7 @@
 import { expect, test } from "vitest";
-import { bank, labels, searchPapers, type Paper } from "./library";
+import { bank, countries, labels, searchPapers, type Paper } from "./library";
 import { readPack } from "./import";
-import archive from "./archive.json";
+import archive from "./papers";
 import tracks from "./tracks.json";
 
 test("each practice track has worked questions and a valid answer", () => {
@@ -22,6 +22,7 @@ test("archive URLs and page maps are internally consistent", () => {
   expect(new Set(papers.map((p) => p.url)).size).toBe(papers.length);
   for (const p of papers) {
     if (
+      !countries[p.exam] ||
       !labels[p.exam] ||
       !p.title ||
       new URL(p.url).protocol !== "https:" ||
@@ -124,4 +125,25 @@ test("all mental arithmetic examples give the advertised result", () => {
       expect(value).toBe(expected);
     }
   });
+});
+
+test("international archive keeps publisher keys and solutions separate", () => {
+  for (const [country, exam] of [
+    ["Canada", "bcc"],
+    ["United Kingdom", "mat"],
+    ["Brazil", "enem"],
+  ]) {
+    const result = searchPapers(
+      archive,
+      new URLSearchParams({ country, year: "2025" }),
+    );
+    expect(result.total).toBeGreaterThan(0);
+    expect(result.rows.every((p) => p.exam === exam)).toBe(true);
+  }
+  for (const p of archive.filter((p) => p.sourceUrl)) {
+    expect(new URL(p.sourceUrl!).protocol).toBe("https:");
+    if (p.exam === "enem") {
+      if (p.key) expect(p.key).toContain(String(p.year));
+    } else expect(new URL(p.solutionUrl!).host).toBe(new URL(p.url).host);
+  }
 });

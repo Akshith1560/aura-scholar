@@ -83,3 +83,19 @@ test("mental maths trainer explains carrying", async ({ page }) => {
   await expect(page.getByRole("status")).toContainText("Correct");
   await expect(page.getByRole("status")).toContainText("6 hundreds");
 });
+
+test("country filter finds Oxford papers and solution links", async ({
+  page,
+}) => {
+  await page.goto("/exams");
+  await page.getByRole("button", { name: "Paper archive" }).click();
+  await page.getByLabel("Exam country").selectOption("United Kingdom");
+  await page.getByLabel("Paper year").selectOption("2025");
+  await expect(
+    page.getByRole("link", { name: /Worked solutions/ }),
+  ).toHaveAttribute("href", /websolutions25\.pdf$/);
+  await page.getByLabel("Exam country").selectOption("Brazil");
+  await expect(
+    page.getByRole("link", { name: /Inep archive/ }).first(),
+  ).toHaveAttribute("href", /gabaritos\/2025$/);
+});

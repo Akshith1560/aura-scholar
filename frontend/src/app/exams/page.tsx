@@ -1,5 +1,5 @@
 import { env } from "../../lib/env";
-import papers from "../../lib/exams/archive.json";
+import papers from "../../lib/exams/papers";
 import Library from "./library";
 import "./exams.css";
 
