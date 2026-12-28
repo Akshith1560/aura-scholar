@@ -33,6 +33,7 @@ export const bank: Practice[] = [
 export const archiveOnly: Record<string, string> = {
   enem: "ENEM · Exame Nacional do Ensino Médio",
   mat: "Oxford MAT",
+  ino: "Indian National Olympiads",
   vce: "VCE · Victorian Certificate of Education",
   mext: "MEXT · Japanese Government Scholarships",
   bcc: "Beaver Computing Challenge",
@@ -56,6 +57,7 @@ export type Paper = {
   key?: string;
   solutionUrl?: string;
   sourceUrl?: string;
+  notice?: string;
   publisher?: string;
   material?: string;
   pages?: number[];
@@ -72,6 +74,8 @@ export const countries: Record<string, string> = {
   bcc: "Canada",
   mext: "Japan",
   vce: "Australia",
+  ino: "India",
+  otago: "New Zealand",
   sat: "United States",
 };
 export function searchPapers(papers: Paper[], params: URLSearchParams) {

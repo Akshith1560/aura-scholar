@@ -4,9 +4,9 @@ Visit /exams or choose Explore all exams on the home page. This library works wi
 
 ## Coverage on 2026-12-28
 
-The 14 practice tracks share 40 distinct questions. There are 26 original items and 14 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
+The 15 practice tracks share 44 distinct questions. There are 26 original items and 18 adapted examples. An adapted example links to its source. Original questions are labeled. Each has a quick method, answer and worked explanation. For arithmetic practice, the six mental maths techniques each offer 19 examples. The shortcut explains the conditions for using it.
 
-The archive indexes 3,578 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
+The archive indexes 3,671 external documents, including eight SAT practice tests. A document can be one subject, shift or language version. These counts do not represent unique exam sittings or locally reproduced questions. The app provides question navigation for 111 GATE papers with consecutive numbers 1–65. Of those 7,215 entries, 7,156 have automatic response checks, 58 are marked MTA and one requires manual checking. Key and page extraction is mechanical. The linked paper and official key take precedence. In particular, a matching key does not establish that a student used a valid method.
 
 | Collection | Source |
 | --- | --- |
@@ -21,7 +21,7 @@ The archive indexes 3,578 external documents, including eight SAT practice tests
 | CAT | [2IIM](https://online.2iim.com/CAT-question-paper/) |
 | TG EAPCET | [CollegeDekho](https://www.collegedekho.com/exam/ts-eamcet/previous-year-question-papers) |
 
-All 14 tracks have links. The 672 additions include 549 third-party copies, 87 similar practice documents and 36 memory-based documents. Labels and years are derived from publisher listings and filenames and may reflect recruitment years. Verify individual copies against the exam authority. The paper type filter can isolate practice material, memory-based questions, third-party copies or interactive checks. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
+All 15 tracks have links. The 672 additions include 549 third-party copies, 87 similar practice documents and 36 memory-based documents. Labels and years are derived from publisher listings and filenames and may reflect recruitment years. Verify individual copies against the exam authority. The paper type filter can isolate practice material, memory-based questions, third-party copies or interactive checks. The AP and TG EAPCET tracks focus on engineering. The UPSC practice track focuses on Civil Services prelims. Paper coverage varies by year. The app does not automatically ingest new releases. External links can move or expire.
 
 ## International archive pilot
 
@@ -44,6 +44,14 @@ Only the first Waterloo page is indexed. The Oxford list excludes specimens and 
 - The 130 paper URLs and 26 answer URLs returned PDF headers during inspection. This checks file type only. Another 224 Australian candidates need rechecking after access failures, including maintenance responses. Assessment reports are excluded. Filter by Published answer key or Worked solution document across the entire archive.
 
 Save the Japanese page as ap-jp and each Australian page as vce-SLUG using AU and SUBJECTS in scripts/index_pacific.py. Run `python scripts/index_pacific.py /path/to/listings --verify > /tmp/pacific.json`. Omit --verify for all candidates. Review changes before updating frontend/src/lib/exams/pacific.json. Availability can change. Run `backend/.venv/bin/python -m pytest scripts/test_index_pacific.py` for grouping and filtering checks.
+
+## Science olympiads and junior mathematics
+
+- [HBCSE](https://olympiads.hbcse.tifr.res.in/how-to-prepare/past-papers/) contributes 79 Indian National Olympiad papers across astronomy, biology, chemistry, junior science and physics from selected years between 2008 and 2025. The importer matches subject and year within a single table row. It skips mismatched identifiers, including IOQ Part II variants, and excludes blank answer booklets.
+- [University of Otago](https://www.maths.otago.ac.nz/jmc/previous/) contributes 14 New Zealand Junior Mathematics Competition papers. The app flags the publisher’s 2023 Q8(b) solution error and 2007 omissions. Four multiple-choice adaptations of the 2025 paper's first four problems include shortcuts and explanations. Original open-response scoring does not apply.
+- These 93 papers reference 72 distinct solution documents and one answer key. English and Hindi versions sometimes share solutions. All 166 distinct URLs returned PDF headers during the initial check. This does not validate every solution.
+
+Save the two official listings as hbc2 and otago in a local directory. Run `python scripts/index_olympiads.py /path/to/listings --verify > /tmp/olympiads.json` and review differences against frontend/src/lib/exams/olympiads.json. Test with `backend/.venv/bin/python -m pytest scripts/test_index*.py`.
 
 ## Explain a pasted problem
 

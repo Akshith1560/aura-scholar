@@ -99,3 +99,19 @@ test("country filter finds Oxford papers and solution links", async ({
     page.getByRole("link", { name: /Inep archive/ }).first(),
   ).toHaveAttribute("href", /gabaritos\/2025$/);
 });
+
+test("Otago practice links to the archive and flags an official correction", async ({
+  page,
+}) => {
+  await page.goto("/exams");
+  await page.getByLabel("Find an exam").fill("New Zealand");
+  await page.getByRole("button", { name: /Otago Junior/ }).click();
+  await page.getByText("Show quick method").click();
+  await expect(page.getByText(/multiply by ten and halve/)).toBeVisible();
+  await page.getByRole("button", { name: "Paper archive" }).click();
+  await page.getByLabel("Paper year").selectOption("2023");
+  await expect(page.getByText(/Otago reports an error/)).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: /Worked solutions/ }),
+  ).toHaveAttribute("href", /Solutions2023.pdf$/);
+});

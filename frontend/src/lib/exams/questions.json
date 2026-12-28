@@ -534,5 +534,93 @@
       "number": 4,
       "url": "https://www.careerpower.in/2021/neet-2020-question-paper.pdf#page=2"
     }
+  },
+  {
+    "exams": [
+      "otago"
+    ],
+    "topic": "Scaling",
+    "stem": "A milk label lists 3.3 g of protein per 100 mL. How much protein is in 500 mL?",
+    "options": [
+      "6.6 g",
+      "13.2 g",
+      "16.5 g",
+      "33 g"
+    ],
+    "answer": 2,
+    "shortcut": "For a factor of five, multiply by ten and halve.",
+    "solution": "The bottle holds five 100 mL portions. Multiplying 3.3 by ten gives 33. Halving gives 16.5 g.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 1,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "otago"
+    ],
+    "topic": "Unit profit",
+    "stem": "A seller earns $10 per 400 g jar, $8 per 300 g jar or $6 per 200 g jar. If 120 kg is sold in each size, which size earns the greatest profit and how much?",
+    "options": [
+      "400 g · $3,000",
+      "300 g · $3,200",
+      "200 g · $3,600",
+      "400 g · $4,000"
+    ],
+    "answer": 2,
+    "shortcut": "Compare profits for 1,200 g, the smallest common multiple of all three jar sizes.",
+    "solution": "For 1,200 g the profits are 3 × $10 = $30, 4 × $8 = $32 and 6 × $6 = $36. There are 100 such lots in 120 kg, so the 200 g jars earn $3,600.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 2,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "otago"
+    ],
+    "topic": "Balanced primes",
+    "stem": "Which prime lies exactly halfway between the primes immediately before and after it?",
+    "options": [
+      "51",
+      "53",
+      "57",
+      "59"
+    ],
+    "answer": 1,
+    "shortcut": "Eliminate multiples of three by summing digits. Then compare gaps instead of computing means.",
+    "solution": "51 and 57 are divisible by three. The neighbors of 53 are 47 and 59, both six away. The neighbors of 59 are 53 and 61, at distances six and two.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 3,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
+  },
+  {
+    "exams": [
+      "otago"
+    ],
+    "topic": "Cycles",
+    "stem": "A pentagon has corners 1 through 5 clockwise. From corner n, move n edges clockwise in one turn. Starting at 2, where do you finish after ten turns?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "shortcut": "Stop tracing as soon as the starting corner repeats. Divide the turn count by the cycle length and keep the remainder.",
+    "solution": "The path is 2 → 4 → 3 → 1 → 2. Each four turns return you to 2. Ten turns give two full cycles plus two turns, ending at 3.",
+    "source": {
+      "year": 2025,
+      "paper": "Otago JMC",
+      "number": 4,
+      "url": "https://www.maths.otago.ac.nz/jmc/previous/questions/Questions2025.pdf#page=2"
+    }
   }
 ]

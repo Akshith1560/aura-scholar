@@ -18,6 +18,10 @@ GitHub hosts the source, data, migrations, tests and reproducible dependency man
 
 Open http://localhost:3000. Demo mode requires no API or keys. Use a second terminal for the API. See [README](README.md) for Docker, CI, Vercel and Render instructions.
 
+## 2026-12-28 · New Zealand and Indian olympiads
+
+PR #20 now includes the Otago practice track, HBCSE paper archive, publisher notices and verification of linked solution PDFs. The importer reads saved listings and shares PDF checks with index_pacific.py. See [source and reproduction notes](EXAM_LIBRARY.md#science-olympiads-and-junior-mathematics). Use feature/world-papers until merged, or handoff/olympiad-papers for this snapshot. Next review IOQ Part II variants and the unavailable VCE papers before expanding to more authorities.
+
 ## 2026-12-28 · Japan and Australia
 
 Continued PR #20 on feature/world-papers. Added 72 MEXT and 58 VCE paper links, shared key matching, document filters and scripts/index_pacific.py. See [rebuild and review instructions](EXAM_LIBRARY.md#asia-and-oceania). The handoff/pacific-papers snapshot supersedes handoff/world-papers. Retry 224 VCE candidates and review actual content before adding question-level grading. The counts describe documents, not unique sittings.

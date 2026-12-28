@@ -107,11 +107,12 @@ def pdf(url):
 
 
 def verified(rows):
-    urls = sorted({r[field] for r in rows for field in ("url", "key") if field in r})
+    fields = ("url", "key", "solutionUrl")
+    urls = sorted({r[field] for r in rows for field in fields if field in r})
     with ThreadPoolExecutor(4) as pool:
         good = {u for u, ok in zip(urls, pool.map(pdf, urls)) if ok}
     for row in rows:
-        if row["url"] in good and ("key" not in row or row["key"] in good):
+        if all(row[f] in good for f in fields if f in row):
             yield row
         else:
             print("Review", row["url"], file=sys.stderr)

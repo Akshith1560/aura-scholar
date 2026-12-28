@@ -455,6 +455,11 @@ function Archive({
                 {countries[p.exam]} · {labels[p.exam]} {p.year || "· Practice"}
               </small>
               <h3>{p.title}</h3>
+              {p.notice && (
+                <p>
+                  <strong>Publisher note</strong> · {p.notice}
+                </p>
+              )}
               {p.sourceUrl ? (
                 <p>
                   <a href={p.sourceUrl} target="_blank" rel="noreferrer">

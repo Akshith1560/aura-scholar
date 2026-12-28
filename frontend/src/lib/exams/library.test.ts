@@ -129,6 +129,7 @@ test("all mental arithmetic examples give the advertised result", () => {
 
 test("international archive keeps publisher keys and solutions separate", () => {
   for (const [country, exam] of [
+    ["New Zealand", "otago"],
     ["Japan", "mext"],
     ["Australia", "vce"],
     ["Canada", "bcc"],
@@ -159,6 +160,9 @@ test("international archive keeps publisher keys and solutions separate", () => 
       const key = p.key!.split("/").pop()!.split("_");
       expect(key.slice(0, 2)).toEqual([year, category]);
       expect(key.slice(2, -1)).toContain(subject);
+    } else if (p.exam === "ino") {
+      expect(p.key ?? p.solutionUrl).toContain(String(p.year));
+      expect(p.url).toContain(String(p.year));
     } else if (p.exam === "enem") {
       if (p.key) expect(p.key).toContain(String(p.year));
     } else expect(new URL(p.solutionUrl!).host).toBe(new URL(p.url).host);
