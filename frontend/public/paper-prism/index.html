@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>aura-scholar · Tactile Paper & Warm Prism</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<header>
+  <div><small>aura-scholar // unique studio 04</small><h1>Tactile Paper &amp; Warm Prism</h1></div>
+  <button id="theme-btn" type="button">Espresso Mode</button>
+</header>
+<main>
+  <section class="panel" aria-label="3D FSRS Flashcard Deck">
+    <div style="display:flex;justify-content:space-between;margin-bottom:10px"><small>FSRS Spaced-Repetition Card</small><small id="card-count">1 / 3</small></div>
+    <div class="deck-stage">
+      <div class="flashcard" id="fc" role="button" tabindex="0" aria-label="Flip flashcard">
+        <div class="face front"><small>Prompt</small><h2 id="q-text"></h2><small>Click or press Space to reveal answer</small></div>
+        <div class="face back"><small>Answer</small><h2 id="a-text"></h2><small>Rate recall below to advance deck</small></div>
+      </div>
+    </div>
+    <div class="fsrs">
+      <button data-q="1">Again</button><button data-q="2">Hard</button><button data-q="3">Good</button><button data-q="4">Easy</button>
+    </div>
+    <p id="fsrs-out" role="status" style="font-size:12px;color:var(--muted);margin:10px 0 0">Ready for active recall session.</p>
+  </section>
+  <section class="panel" aria-label="Focus timer and mastery heatmap">
+    <div style="display:flex;justify-content:space-between"><small>Focus Ring</small><button id="timer-btn" type="button">Start 25:00</button></div>
+    <div class="ring-wrap">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="var(--line)" stroke-width="8"/><circle id="p-arc" cx="60" cy="60" r="50" fill="none" stroke="var(--terra)" stroke-width="8" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="0"/></svg>
+      <span class="ring-time" id="t-label">25:00</span>
+    </div>
+    <small>28-Day Mastery Heatmap</small>
+    <div class="heat" id="heat"></div>
+  </section>
+</main>
+<footer>aura-scholar · Tactile Paper &amp; Warm Prism (offline, zero-dependency study studio)</footer>
+<script src="./app.js"></script>
+</body></html>
