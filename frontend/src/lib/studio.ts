@@ -20,6 +20,8 @@ export type Job = {
   exam_id: string;
   error?: string;
 };
+export class SessionExpired extends Error {}
+
 export function client(api: string) {
   const base = api.replace(/\/$/, "") + "/api/v1";
   let refresh: Promise<Response> | undefined;
@@ -56,10 +58,17 @@ export function client(api: string) {
       }).finally(() => {
         refresh = undefined;
       });
-      if ((await refresh).ok) r = await send();
+      const renewal = await refresh;
+      if (renewal.ok) r = await send();
+      else if (renewal.status !== 401) {
+        throw Error("Unable to verify your session. Please reconnect.");
+      }
     }
     if (!r.ok) {
       const error = await r.json().catch(() => ({}));
+      if (path === "/auth/me" && r.status === 401) {
+        throw new SessionExpired("Sign in to study");
+      }
       throw Error(
         typeof error.detail === "string"
           ? error.detail

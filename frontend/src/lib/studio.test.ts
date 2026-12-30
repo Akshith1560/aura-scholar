@@ -1,5 +1,5 @@
 import { expect, test, vi, afterEach } from "vitest";
-import { client, readReply } from "./studio";
+import { client, readReply, SessionExpired } from "./studio";
 afterEach(() => {
   vi.unstubAllGlobals();
 });
@@ -47,4 +47,17 @@ test("concurrent private requests share one refresh", async () => {
   expect(
     send.mock.calls.filter(([url]) => url.endsWith("refresh")),
   ).toHaveLength(1);
+});
+
+test.each([403, 429, 503])("refresh %i keeps the reconnect path", async status => {
+  const send = vi.fn()
+    .mockResolvedValueOnce(Response.json({}, { status: 401 }))
+    .mockResolvedValueOnce(Response.json({}, { status }));
+  vi.stubGlobal("fetch", send);
+  await expect(client("")("/auth/me")).rejects.toThrow("reconnect");
+});
+
+test("confirmed session expiry returns to login", async () => {
+  vi.stubGlobal("fetch", async () => Response.json({}, {status: 401}));
+  await expect(client("")("/auth/me")).rejects.toBeInstanceOf(SessionExpired);
 });

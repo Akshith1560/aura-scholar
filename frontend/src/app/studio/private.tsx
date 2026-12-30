@@ -2,6 +2,7 @@
 import { useState, useEffect, useMemo, useRef, type FormEvent } from "react";
 import {
   client,
+  SessionExpired,
   readReply,
   type Message,
   type Thread,
@@ -66,8 +67,9 @@ export function PrivateStudio({
       setExam(selected.id);
       try {
         const me = await (await request("/auth/me", undefined, signal)).json();
-        setName(me.name);
-      } catch {
+        if (!signal.aborted) setName(me.name);
+      } catch (error) {
+        if (!(error instanceof SessionExpired)) throw error;
         if (!signal.aborted) setName(null);
       }
     }
