@@ -207,7 +207,7 @@ requires-dist = [
     { name = "boto3", specifier = ">=1.45.5" },
     { name = "email-validator", specifier = ">=2.4.0" },
     { name = "fastapi", specifier = "<1" },
-    { name = "fsrs", specifier = ">=5,<6" },
+    { name = "fsrs", specifier = ">=5,<7" },
     { name = "httpx", specifier = ">=0.29.0" },
     { name = "pgvector", specifier = ">=0.5.1" },
     { name = "pillow", specifier = ">=13.0.0" },
@@ -519,11 +519,14 @@ wheels = [
 
 [[package]]
 name = "fsrs"
-version = "5.1.3"
+version = "6.3.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ae/9f/3dd4e95a381f1ff57ff7977cb43001c5f0a162a5082453639b0d0324101e/fsrs-5.1.3.tar.gz", hash = "sha256:cfbf178ace3adee7d45b4a755bef17df9c0161b8aea249e86506492123d5dbb7", size = 24553, upload-time = "2025-03-29T17:16:26.449Z" }
+dependencies = [
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b0/d2/d4b869ed8fddc55c57b71241afe608612bb60f0870c4022abf987fee0ca3/fsrs-6.3.4.tar.gz", hash = "sha256:2ae58beaac16143688510a91ea1ece3ee37bcf3b5daab10b063905b5139b7719", size = 34108, upload-time = "2026-11-29T02:55:46.661Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2b/14/a82ec7f5129568248429e3e81c8cba93d2e535408068913c6611b8e4da30/fsrs-5.1.3-py3-none-any.whl", hash = "sha256:242616570261d79318b3a9af22de93e97806b9813cc7194c2a0d844959d36726", size = 17486, upload-time = "2025-03-29T17:16:25.407Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/e7/7c277fdd9265bffbfa9160ab4a757b5ee797575b2c58e595b3c2e12044f6/fsrs-6.3.4-py3-none-any.whl", hash = "sha256:53c9f3fa971cbb7cc8e16e920b7cb83720e82e9139d0b622a3954cd2444e36b1", size = 22993, upload-time = "2026-11-29T02:55:45.489Z" },
 ]
 
 [[package]]
