@@ -553,3 +553,9 @@ p svg, i { flex-shrink: 0; }
 @media (prefers-reduced-motion: no-preference) {
   .study-ribbon span { transition: flex-grow 250ms ease-out; }
 }
+
+.time-stepper { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; gap:8px; align-items:center; }
+.time-stepper input { min-width:0; width:100%; }
+.time-stepper button { border:1px solid var(--edge); background:var(--surface); color:var(--ink-deep); font-size:22px; border-radius:10px; }
+.time-stepper button:enabled:active { background:var(--ink-deep); color:var(--canvas); }
+.time-stepper button:disabled { opacity:.45; }

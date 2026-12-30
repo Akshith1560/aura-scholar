@@ -119,6 +119,9 @@ export function Planner({ config }: { config: typeof env }) {
           <label htmlFor="time">
             Study time<b>{minutes} min</b>
           </label>
+          <div className="time-stepper">
+            <button type="button" aria-label="Subtract 8 minutes" disabled={minutes <= 24}
+              onClick={() => setMinutes(t => Math.max(24, t - 8))}>−</button>
           <input
             id="time"
             type="range"
@@ -128,6 +131,9 @@ export function Planner({ config }: { config: typeof env }) {
             value={minutes}
             onChange={(e) => setMinutes(Number(e.target.value))}
           />
+            <button type="button" aria-label="Add 8 minutes" disabled={minutes >= 240}
+              onClick={() => setMinutes(t => Math.min(240, t + 8))}>+</button>
+          </div>
           <div className="study-ribbon" aria-hidden="true">
             {plan.map(({ name, time, color }) => (
               <span key={name} title={name + " · " + time + " min"}
