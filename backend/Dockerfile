@@ -1,7 +1,7 @@
-FROM python:3.12-slim
+FROM python:3.13-slim
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
-COPY --from=ghcr.io/astral-sh/uv:0.9.30 /uv /bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /bin/uv
 WORKDIR /srv
 COPY pyproject.toml uv.lock ./
 RUN --mount=type=secret,id=ca,target=/run/secrets/ca.pem \
