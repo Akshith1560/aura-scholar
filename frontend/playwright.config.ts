@@ -4,7 +4,7 @@ export default defineConfig({
   testMatch:
     process.env.TEST_PRIVATE === "1"
       ? "**/live.spec.ts"
-      : ["**/break-ui.spec.ts", "**/studio.spec.ts"],
+      : ["**/break-ui.spec.ts", "**/studio.spec.ts", "**/paper-prism.spec.ts"],
   workers: 1,
   timeout: 60000,
   use: {
