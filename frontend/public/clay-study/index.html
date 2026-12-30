@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aura Scholar · Claymorphism Study Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="head">
+      <h1>Aura Scholar · Claymorphism</h1>
+      <p>Soft inflated 3D pastel learning screens — answer the live recall card on Phone 3.</p>
+    </header>
+
+    <div class="phones">
+      <!-- Phone 1: Ready to Learn -->
+      <article class="phone p-cream">
+        <div class="clay-pill">🔥 <span id="streakNum">7</span>-day streak</div>
+        <div class="mascot">🧠</div>
+        <h2>Ready to<br>Learn?</h2>
+        <p class="p-sub">14 spaced-repetition cards queued for today.</p>
+        <div class="chip-grid">
+          <span class="chip c-mint">Physics</span>
+          <span class="chip c-lav">ML Core</span>
+          <span class="chip c-peach">Systems</span>
+          <span class="chip c-sky">Math</span>
+        </div>
+        <button id="jumpQuiz" class="clay-btn btn-purple" type="button">Start Recall →</button>
+      </article>
+
+      <!-- Phone 2: Topic World -->
+      <article class="phone p-mint">
+        <div class="top-row"><strong>Topic Worlds</strong><span>FSRS v5</span></div>
+        <div class="world-card wc-lav">
+          <span class="wc-ico">⚡</span>
+          <div><strong>Algorithms</strong><small>92% retained</small></div>
+        </div>
+        <div class="world-card wc-peach">
+          <span class="wc-ico">🧩</span>
+          <div><strong>Neural Nets</strong><small>4 due now</small></div>
+        </div>
+        <div class="world-card wc-sky">
+          <span class="wc-ico">📐</span>
+          <div><strong>Linear Algebra</strong><small>Mastered</small></div>
+        </div>
+        <div class="meter-box">
+          <div class="meter-lbl"><span>Daily mastery</span><strong id="pctTxt">68%</strong></div>
+          <div class="meter-track"><div id="meterFill" class="meter-fill" style="width:68%"></div></div>
+        </div>
+      </article>
+
+      <!-- Phone 3: Interactive Clay Quiz -->
+      <article class="phone p-lav" id="quizPhone">
+        <div class="top-row"><strong id="qStep">Q 1 / 3</strong><span id="qScore">Score: 0</span></div>
+        <div class="quiz-prompt" id="qText">Which scheduling algorithm prevents starvation using aging?</div>
+        <div id="qOptions" class="q-options"></div>
+        <div id="qFeedback" class="q-feedback" aria-live="polite"></div>
+        <button id="nextQ" class="clay-btn btn-orange" type="button" hidden>Next card →</button>
+      </article>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
