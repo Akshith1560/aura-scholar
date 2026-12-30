@@ -128,6 +128,12 @@ export function Planner({ config }: { config: typeof env }) {
             value={minutes}
             onChange={(e) => setMinutes(Number(e.target.value))}
           />
+          <div className="study-ribbon" aria-hidden="true">
+            {plan.map(({ name, time, color }) => (
+              <span key={name} title={name + " · " + time + " min"}
+                style={{ flexGrow: time, backgroundColor: color }} />
+            ))}
+          </div>
           {plan.map(({ name, color, Icon, time }) => (
             <p className="row" key={name}>
               <Icon color={color} />
