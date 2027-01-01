@@ -13,9 +13,9 @@ from app.database import database_url
 from app.models import Base, Chapter, Exam, Question, Subject, Subtopic
 
 ROOT = Path(__file__).parent
-DATA = json.loads((ROOT / "syllabus.json").read_text())
-QUESTIONS = json.loads((ROOT / "questions.json").read_text())
-PRACTICE = json.loads((ROOT / "practice.json").read_text())
+DATA = json.loads((ROOT / "syllabus.json").read_text(encoding="utf-8"))
+QUESTIONS = json.loads((ROOT / "questions.json").read_text(encoding="utf-8"))
+PRACTICE = json.loads((ROOT / "practice.json").read_text(encoding="utf-8"))
 COMMON = {"Mathematics": 50, "Physics": 25, "Chemistry": 25}
 
 
