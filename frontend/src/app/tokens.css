@@ -17,10 +17,10 @@
   --link: #0064E0;
   --hero-band: #0064E0;
   --accent: #0064E0;
-  /* --- Surfaces --- */
+  /* --- Surfaces (Meta canvas white + alternating soft bands) --- */
   --canvas: #FFFFFF;
-  --surface: #F4F6F8;
-  --surface-soft: #F1F4F7;
+  --surface: #F0F2F5;
+  --surface-soft: #F5F6F7;
   --surface-blue: rgba(0, 100, 224, 0.06);
   --elevated: #FFFFFF;
   /* --- Text --- */
@@ -49,8 +49,9 @@
   --red: #E41E3F;
   --teal: #14B8A6;
   --yellow: #EAB308;
-  /* --- Geometry & elevation --- */
-  --radius: 28px;
+  /* --- Geometry & elevation (16px / 24px Meta card radii) --- */
+  --radius: 24px;
+  --radius-tight: 16px;
   --inset: 12px;
   --shadow-soft: 0 1px 3px rgba(10, 19, 23, 0.08), 0 0 1px rgba(10, 19, 23, 0.06);
   /* --- Glass --- */

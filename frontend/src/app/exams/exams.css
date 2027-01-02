@@ -138,7 +138,7 @@
 .exam-card,
 .paper-shelf article {
   border: 1px solid var(--edge-soft);
-  border-radius: 28px;
+  border-radius: 24px;
   padding: 24px;
   background: var(--surface);
   box-shadow: var(--shadow-soft);
